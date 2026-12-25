@@ -1,0 +1,355 @@
+{
+ "lesson": "l010",
+ "items": [
+  {
+   "id": 1,
+   "en": "camera",
+   "fa": "دوربین",
+   "emoji": "📷",
+   "pos": "n"
+  },
+  {
+   "id": 2,
+   "en": "photo",
+   "fa": "عکس",
+   "emoji": "🖼️",
+   "pos": "n"
+  },
+  {
+   "id": 3,
+   "en": "picture",
+   "fa": "تصویر",
+   "emoji": "🌄",
+   "pos": "n"
+  },
+  {
+   "id": 4,
+   "en": "selfie",
+   "fa": "سلفی",
+   "emoji": "🤳",
+   "pos": "n"
+  },
+  {
+   "id": 5,
+   "en": "selfie stick",
+   "fa": "مونوپاد",
+   "emoji": "🪄",
+   "pos": "n"
+  },
+  {
+   "id": 6,
+   "en": "tripod",
+   "fa": "سه‌پایه",
+   "emoji": "📐",
+   "pos": "n"
+  },
+  {
+   "id": 7,
+   "en": "lens",
+   "fa": "لنز",
+   "emoji": "🔭",
+   "pos": "n"
+  },
+  {
+   "id": 8,
+   "en": "flash",
+   "fa": "فلاش",
+   "emoji": "⚡",
+   "pos": "n"
+  },
+  {
+   "id": 9,
+   "en": "zoom",
+   "fa": "بزرگ‌نمایی",
+   "emoji": "🔎",
+   "pos": "n"
+  },
+  {
+   "id": 10,
+   "en": "focus",
+   "fa": "فوکوس",
+   "emoji": "🎯",
+   "pos": "n"
+  },
+  {
+   "id": 11,
+   "en": "blurry",
+   "fa": "تار",
+   "emoji": "🌫️",
+   "pos": "adj"
+  },
+  {
+   "id": 12,
+   "en": "panorama",
+   "fa": "پانوراما",
+   "emoji": "🏞️",
+   "pos": "n"
+  },
+  {
+   "id": 13,
+   "en": "video",
+   "fa": "ویدیو",
+   "emoji": "🎥",
+   "pos": "n"
+  },
+  {
+   "id": 14,
+   "en": "drone",
+   "fa": "پهپاد",
+   "emoji": "🛸",
+   "pos": "n"
+  },
+  {
+   "id": 15,
+   "en": "memory card",
+   "fa": "کارت حافظه",
+   "emoji": "💾",
+   "pos": "n"
+  },
+  {
+   "id": 16,
+   "en": "charger",
+   "fa": "شارژر",
+   "emoji": "🔌",
+   "pos": "n"
+  },
+  {
+   "id": 17,
+   "en": "album",
+   "fa": "آلبوم",
+   "emoji": "📔",
+   "pos": "n"
+  },
+  {
+   "id": 18,
+   "en": "frame",
+   "fa": "قاب",
+   "emoji": "🖼️",
+   "pos": "n"
+  },
+  {
+   "id": 19,
+   "en": "print",
+   "fa": "چاپ کردن",
+   "emoji": "🖨️",
+   "pos": "v"
+  },
+  {
+   "id": 20,
+   "en": "edit",
+   "fa": "ویرایش کردن",
+   "emoji": "✂️",
+   "pos": "v"
+  },
+  {
+   "id": 21,
+   "en": "delete",
+   "fa": "پاک کردن",
+   "emoji": "🗑️",
+   "pos": "v"
+  },
+  {
+   "id": 22,
+   "en": "share",
+   "fa": "به اشتراک گذاشتن",
+   "emoji": "📤",
+   "pos": "v"
+  },
+  {
+   "id": 23,
+   "en": "post",
+   "fa": "منتشر کردن",
+   "emoji": "📮",
+   "pos": "v"
+  },
+  {
+   "id": 24,
+   "en": "tag",
+   "fa": "تگ کردن",
+   "emoji": "🏷️",
+   "pos": "v"
+  },
+  {
+   "id": 25,
+   "en": "cloud",
+   "fa": "فضای ابری",
+   "emoji": "☁️",
+   "pos": "n"
+  },
+  {
+   "id": 26,
+   "en": "backup",
+   "fa": "پشتیبان",
+   "emoji": "💽",
+   "pos": "n"
+  },
+  {
+   "id": 27,
+   "en": "postcard",
+   "fa": "کارت‌پستال",
+   "emoji": "💌",
+   "pos": "n"
+  },
+  {
+   "id": 28,
+   "en": "magnet",
+   "fa": "آهن‌ربای یخچالی",
+   "emoji": "🧲",
+   "pos": "n"
+  },
+  {
+   "id": 29,
+   "en": "handmade",
+   "fa": "دست‌ساز",
+   "emoji": "🧶",
+   "pos": "adj"
+  },
+  {
+   "id": 30,
+   "en": "craft",
+   "fa": "صنایع دستی",
+   "emoji": "🧵",
+   "pos": "n"
+  },
+  {
+   "id": 31,
+   "en": "traditional",
+   "fa": "سنتی",
+   "emoji": "🏺",
+   "pos": "adj"
+  },
+  {
+   "id": 32,
+   "en": "fragile",
+   "fa": "شکستنی",
+   "emoji": "🥚",
+   "pos": "adj"
+  },
+  {
+   "id": 33,
+   "en": "wrap",
+   "fa": "کادو کردن",
+   "emoji": "🎀",
+   "pos": "v"
+  },
+  {
+   "id": 34,
+   "en": "memory",
+   "fa": "خاطره",
+   "emoji": "💭",
+   "pos": "n"
+  },
+  {
+   "id": 35,
+   "en": "moment",
+   "fa": "لحظه",
+   "emoji": "⏳",
+   "pos": "n"
+  },
+  {
+   "id": 36,
+   "en": "sunset",
+   "fa": "غروب",
+   "emoji": "🌇",
+   "pos": "n"
+  },
+  {
+   "id": 37,
+   "en": "sunrise",
+   "fa": "طلوع",
+   "emoji": "🌅",
+   "pos": "n"
+  },
+  {
+   "id": 38,
+   "en": "bright",
+   "fa": "روشن",
+   "emoji": "☀️",
+   "pos": "adj"
+  },
+  {
+   "id": 39,
+   "en": "dark",
+   "fa": "تاریک",
+   "emoji": "🌑",
+   "pos": "adj"
+  },
+  {
+   "id": 40,
+   "en": "colour",
+   "fa": "رنگ",
+   "emoji": "🎨",
+   "pos": "n"
+  },
+  {
+   "id": 41,
+   "en": "angle",
+   "fa": "زاویه",
+   "emoji": "📏",
+   "pos": "n"
+  },
+  {
+   "id": 42,
+   "en": "pose",
+   "fa": "ژست",
+   "emoji": "🧍",
+   "pos": "n"
+  },
+  {
+   "id": 43,
+   "en": "smile",
+   "fa": "لبخند",
+   "emoji": "😊",
+   "pos": "n"
+  },
+  {
+   "id": 44,
+   "en": "background",
+   "fa": "پس‌زمینه",
+   "emoji": "🏔️",
+   "pos": "n"
+  },
+  {
+   "id": 45,
+   "en": "portrait",
+   "fa": "پرتره",
+   "emoji": "🧑‍🎨",
+   "pos": "n"
+  },
+  {
+   "id": 46,
+   "en": "landscape",
+   "fa": "چشم‌انداز",
+   "emoji": "🌄",
+   "pos": "n"
+  },
+  {
+   "id": 47,
+   "en": "journal",
+   "fa": "دفترچه خاطرات",
+   "emoji": "📓",
+   "pos": "n"
+  },
+  {
+   "id": 48,
+   "en": "keepsake",
+   "fa": "یادگاری",
+   "emoji": "🧸",
+   "pos": "n"
+  },
+  {
+   "id": 49,
+   "en": "filter",
+   "fa": "فیلتر",
+   "emoji": "🎞️",
+   "pos": "n"
+  },
+  {
+   "id": 50,
+   "en": "screen",
+   "fa": "صفحه نمایش",
+   "emoji": "📱",
+   "pos": "n"
+  }
+ ]
+}

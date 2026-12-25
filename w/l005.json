@@ -1,0 +1,355 @@
+{
+ "lesson": "l005",
+ "items": [
+  {
+   "id": 1,
+   "en": "taxi",
+   "fa": "تاکسی",
+   "emoji": "🚕",
+   "pos": "n"
+  },
+  {
+   "id": 2,
+   "en": "driver",
+   "fa": "راننده",
+   "emoji": "🧑‍✈️",
+   "pos": "n"
+  },
+  {
+   "id": 3,
+   "en": "fare",
+   "fa": "کرایه",
+   "emoji": "💰",
+   "pos": "n"
+  },
+  {
+   "id": 4,
+   "en": "meter",
+   "fa": "کرایه‌سنج",
+   "emoji": "⏲️",
+   "pos": "n"
+  },
+  {
+   "id": 5,
+   "en": "trunk",
+   "fa": "صندوق عقب",
+   "emoji": "🧳",
+   "pos": "n"
+  },
+  {
+   "id": 6,
+   "en": "ride",
+   "fa": "سفر کوتاه با وسیله",
+   "emoji": "🛺",
+   "pos": "n"
+  },
+  {
+   "id": 7,
+   "en": "tip",
+   "fa": "انعام",
+   "emoji": "💵",
+   "pos": "n"
+  },
+  {
+   "id": 8,
+   "en": "receipt",
+   "fa": "رسید",
+   "emoji": "🧾",
+   "pos": "n"
+  },
+  {
+   "id": 9,
+   "en": "app",
+   "fa": "اپلیکیشن",
+   "emoji": "📱",
+   "pos": "n"
+  },
+  {
+   "id": 10,
+   "en": "journey",
+   "fa": "مسیر سفر",
+   "emoji": "🛣️",
+   "pos": "n"
+  },
+  {
+   "id": 11,
+   "en": "traffic",
+   "fa": "ترافیک",
+   "emoji": "🚦",
+   "pos": "n"
+  },
+  {
+   "id": 12,
+   "en": "rush hour",
+   "fa": "ساعت اوج ترافیک",
+   "emoji": "⏰",
+   "pos": "n"
+  },
+  {
+   "id": 13,
+   "en": "metro",
+   "fa": "مترو",
+   "emoji": "🚇",
+   "pos": "n"
+  },
+  {
+   "id": 14,
+   "en": "line",
+   "fa": "خط (مترو)",
+   "emoji": "〰️",
+   "pos": "n"
+  },
+  {
+   "id": 15,
+   "en": "carriage",
+   "fa": "واگن",
+   "emoji": "🚃",
+   "pos": "n"
+  },
+  {
+   "id": 16,
+   "en": "queue",
+   "fa": "صف",
+   "emoji": "🧍",
+   "pos": "n"
+  },
+  {
+   "id": 17,
+   "en": "transfer",
+   "fa": "تعویض خط",
+   "emoji": "🔁",
+   "pos": "n"
+  },
+  {
+   "id": 18,
+   "en": "exit",
+   "fa": "خروجی",
+   "emoji": "🚪",
+   "pos": "n"
+  },
+  {
+   "id": 19,
+   "en": "entrance",
+   "fa": "ورودی",
+   "emoji": "⬇️",
+   "pos": "n"
+  },
+  {
+   "id": 20,
+   "en": "ticket machine",
+   "fa": "دستگاه بلیت‌فروشی",
+   "emoji": "🏧",
+   "pos": "n"
+  },
+  {
+   "id": 21,
+   "en": "ticket",
+   "fa": "بلیت",
+   "emoji": "🎫",
+   "pos": "n"
+  },
+  {
+   "id": 22,
+   "en": "metro card",
+   "fa": "کارت مترو",
+   "emoji": "💳",
+   "pos": "n"
+  },
+  {
+   "id": 23,
+   "en": "top up",
+   "fa": "شارژ کردن",
+   "emoji": "➕",
+   "pos": "v"
+  },
+  {
+   "id": 24,
+   "en": "balance",
+   "fa": "موجودی",
+   "emoji": "🧮",
+   "pos": "n"
+  },
+  {
+   "id": 25,
+   "en": "turnstile",
+   "fa": "گیت ورودی",
+   "emoji": "🚧",
+   "pos": "n"
+  },
+  {
+   "id": 26,
+   "en": "escalator",
+   "fa": "پله‌برقی",
+   "emoji": "🛗",
+   "pos": "n"
+  },
+  {
+   "id": 27,
+   "en": "elevator",
+   "fa": "آسانسور",
+   "emoji": "🛗",
+   "pos": "n"
+  },
+  {
+   "id": 28,
+   "en": "stairs",
+   "fa": "پله‌ها",
+   "emoji": "🪜",
+   "pos": "n"
+  },
+  {
+   "id": 29,
+   "en": "handrail",
+   "fa": "دستگیره",
+   "emoji": "🤝",
+   "pos": "n"
+  },
+  {
+   "id": 30,
+   "en": "crowded",
+   "fa": "شلوغ",
+   "emoji": "👥",
+   "pos": "adj"
+  },
+  {
+   "id": 31,
+   "en": "seat",
+   "fa": "صندلی",
+   "emoji": "💺",
+   "pos": "n"
+  },
+  {
+   "id": 32,
+   "en": "door",
+   "fa": "در",
+   "emoji": "🚪",
+   "pos": "n"
+  },
+  {
+   "id": 33,
+   "en": "stop",
+   "fa": "ایستگاه (توقف)",
+   "emoji": "🛑",
+   "pos": "n"
+  },
+  {
+   "id": 34,
+   "en": "delay",
+   "fa": "تأخیر",
+   "emoji": "⏱️",
+   "pos": "n"
+  },
+  {
+   "id": 35,
+   "en": "schedule",
+   "fa": "برنامه زمانی",
+   "emoji": "📅",
+   "pos": "n"
+  },
+  {
+   "id": 36,
+   "en": "first train",
+   "fa": "اولین قطار",
+   "emoji": "🌅",
+   "pos": "n"
+  },
+  {
+   "id": 37,
+   "en": "last train",
+   "fa": "آخرین قطار",
+   "emoji": "🌙",
+   "pos": "n"
+  },
+  {
+   "id": 38,
+   "en": "inspector",
+   "fa": "بازرس",
+   "emoji": "🕵️",
+   "pos": "n"
+  },
+  {
+   "id": 39,
+   "en": "fine",
+   "fa": "جریمه",
+   "emoji": "📄",
+   "pos": "n"
+  },
+  {
+   "id": 40,
+   "en": "monthly pass",
+   "fa": "بلیت ماهانه",
+   "emoji": "🗓️",
+   "pos": "n"
+  },
+  {
+   "id": 41,
+   "en": "single ticket",
+   "fa": "بلیت یک‌طرفه",
+   "emoji": "🎟️",
+   "pos": "n"
+  },
+  {
+   "id": 42,
+   "en": "return ticket",
+   "fa": "بلیت رفت و برگشت",
+   "emoji": "🔄",
+   "pos": "n"
+  },
+  {
+   "id": 43,
+   "en": "wheelchair",
+   "fa": "ویلچر",
+   "emoji": "♿",
+   "pos": "n"
+  },
+  {
+   "id": 44,
+   "en": "elderly",
+   "fa": "سالمند",
+   "emoji": "👵",
+   "pos": "adj"
+  },
+  {
+   "id": 45,
+   "en": "free",
+   "fa": "رایگان",
+   "emoji": "🆓",
+   "pos": "adj"
+  },
+  {
+   "id": 46,
+   "en": "cheap",
+   "fa": "ارزان",
+   "emoji": "🪙",
+   "pos": "adj"
+  },
+  {
+   "id": 47,
+   "en": "expensive",
+   "fa": "گران",
+   "emoji": "💎",
+   "pos": "adj"
+  },
+  {
+   "id": 48,
+   "en": "fast",
+   "fa": "سریع",
+   "emoji": "⚡",
+   "pos": "adj"
+  },
+  {
+   "id": 49,
+   "en": "slow",
+   "fa": "کند",
+   "emoji": "🐢",
+   "pos": "adj"
+  },
+  {
+   "id": 50,
+   "en": "passenger",
+   "fa": "مسافر",
+   "emoji": "🧍",
+   "pos": "n"
+  }
+ ]
+}

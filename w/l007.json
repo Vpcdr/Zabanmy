@@ -1,0 +1,355 @@
+{
+ "lesson": "l007",
+ "items": [
+  {
+   "id": 1,
+   "en": "rental",
+   "fa": "اجاره",
+   "emoji": "🔑",
+   "pos": "n"
+  },
+  {
+   "id": 2,
+   "en": "rent",
+   "fa": "اجاره کردن",
+   "emoji": "🤝",
+   "pos": "v"
+  },
+  {
+   "id": 3,
+   "en": "driving licence",
+   "fa": "گواهینامه رانندگی",
+   "emoji": "🪪",
+   "pos": "n"
+  },
+  {
+   "id": 4,
+   "en": "licence plate",
+   "fa": "پلاک خودرو",
+   "emoji": "🔢",
+   "pos": "n"
+  },
+  {
+   "id": 5,
+   "en": "insurance",
+   "fa": "بیمه",
+   "emoji": "🛡️",
+   "pos": "n"
+  },
+  {
+   "id": 6,
+   "en": "excess",
+   "fa": "فرانشیز",
+   "emoji": "💶",
+   "pos": "n"
+  },
+  {
+   "id": 7,
+   "en": "mileage",
+   "fa": "کیلومتر طی‌شده",
+   "emoji": "📟",
+   "pos": "n"
+  },
+  {
+   "id": 8,
+   "en": "fuel",
+   "fa": "سوخت",
+   "emoji": "⛽",
+   "pos": "n"
+  },
+  {
+   "id": 9,
+   "en": "petrol",
+   "fa": "بنزین",
+   "emoji": "🛢️",
+   "pos": "n"
+  },
+  {
+   "id": 10,
+   "en": "diesel",
+   "fa": "گازوئیل",
+   "emoji": "🚛",
+   "pos": "n"
+  },
+  {
+   "id": 11,
+   "en": "electric car",
+   "fa": "ماشین برقی",
+   "emoji": "🔌",
+   "pos": "n"
+  },
+  {
+   "id": 12,
+   "en": "tank",
+   "fa": "باک",
+   "emoji": "🪣",
+   "pos": "n"
+  },
+  {
+   "id": 13,
+   "en": "automatic",
+   "fa": "اتوماتیک",
+   "emoji": "⚙️",
+   "pos": "adj"
+  },
+  {
+   "id": 14,
+   "en": "manual",
+   "fa": "دنده‌ای",
+   "emoji": "🕹️",
+   "pos": "adj"
+  },
+  {
+   "id": 15,
+   "en": "gearbox",
+   "fa": "گیربکس",
+   "emoji": "🔧",
+   "pos": "n"
+  },
+  {
+   "id": 16,
+   "en": "engine",
+   "fa": "موتور",
+   "emoji": "🏎️",
+   "pos": "n"
+  },
+  {
+   "id": 17,
+   "en": "battery",
+   "fa": "باتری",
+   "emoji": "🔋",
+   "pos": "n"
+  },
+  {
+   "id": 18,
+   "en": "tyre",
+   "fa": "لاستیک",
+   "emoji": "🛞",
+   "pos": "n"
+  },
+  {
+   "id": 19,
+   "en": "spare tyre",
+   "fa": "لاستیک زاپاس",
+   "emoji": "⭕",
+   "pos": "n"
+  },
+  {
+   "id": 20,
+   "en": "jack",
+   "fa": "جک",
+   "emoji": "🏗️",
+   "pos": "n"
+  },
+  {
+   "id": 21,
+   "en": "brakes",
+   "fa": "ترمز",
+   "emoji": "🛑",
+   "pos": "n"
+  },
+  {
+   "id": 22,
+   "en": "handbrake",
+   "fa": "ترمز دستی",
+   "emoji": "✋",
+   "pos": "n"
+  },
+  {
+   "id": 23,
+   "en": "steering wheel",
+   "fa": "فرمان",
+   "emoji": "🎡",
+   "pos": "n"
+  },
+  {
+   "id": 24,
+   "en": "headlights",
+   "fa": "چراغ جلو",
+   "emoji": "💡",
+   "pos": "n"
+  },
+  {
+   "id": 25,
+   "en": "mirror",
+   "fa": "آینه",
+   "emoji": "🪞",
+   "pos": "n"
+  },
+  {
+   "id": 26,
+   "en": "hood",
+   "fa": "کاپوت",
+   "emoji": "🚘",
+   "pos": "n"
+  },
+  {
+   "id": 27,
+   "en": "bumper",
+   "fa": "سپر",
+   "emoji": "🚗",
+   "pos": "n"
+  },
+  {
+   "id": 28,
+   "en": "windscreen",
+   "fa": "شیشه جلو",
+   "emoji": "🪟",
+   "pos": "n"
+  },
+  {
+   "id": 29,
+   "en": "wipers",
+   "fa": "برف‌پاک‌کن",
+   "emoji": "🌧️",
+   "pos": "n"
+  },
+  {
+   "id": 30,
+   "en": "horn",
+   "fa": "بوق",
+   "emoji": "📯",
+   "pos": "n"
+  },
+  {
+   "id": 31,
+   "en": "child seat",
+   "fa": "صندلی کودک",
+   "emoji": "👶",
+   "pos": "n"
+  },
+  {
+   "id": 32,
+   "en": "GPS",
+   "fa": "جی‌پی‌اس",
+   "emoji": "🛰️",
+   "pos": "n"
+  },
+  {
+   "id": 33,
+   "en": "roof rack",
+   "fa": "باربند",
+   "emoji": "🧳",
+   "pos": "n"
+  },
+  {
+   "id": 34,
+   "en": "scratch",
+   "fa": "خط‌وخش",
+   "emoji": "✏️",
+   "pos": "n"
+  },
+  {
+   "id": 35,
+   "en": "dent",
+   "fa": "فرورفتگی",
+   "emoji": "🔨",
+   "pos": "n"
+  },
+  {
+   "id": 36,
+   "en": "damage",
+   "fa": "خسارت",
+   "emoji": "💥",
+   "pos": "n"
+  },
+  {
+   "id": 37,
+   "en": "accident",
+   "fa": "تصادف",
+   "emoji": "🚑",
+   "pos": "n"
+  },
+  {
+   "id": 38,
+   "en": "mechanic",
+   "fa": "مکانیک",
+   "emoji": "👨‍🔧",
+   "pos": "n"
+  },
+  {
+   "id": 39,
+   "en": "speed limit",
+   "fa": "سرعت مجاز",
+   "emoji": "🔟",
+   "pos": "n"
+  },
+  {
+   "id": 40,
+   "en": "speed camera",
+   "fa": "دوربین سرعت‌سنج",
+   "emoji": "📷",
+   "pos": "n"
+  },
+  {
+   "id": 41,
+   "en": "motorway",
+   "fa": "بزرگراه",
+   "emoji": "🛣️",
+   "pos": "n"
+  },
+  {
+   "id": 42,
+   "en": "parking ticket",
+   "fa": "جریمه پارک",
+   "emoji": "🎫",
+   "pos": "n"
+  },
+  {
+   "id": 43,
+   "en": "car wash",
+   "fa": "کارواش",
+   "emoji": "🧼",
+   "pos": "n"
+  },
+  {
+   "id": 44,
+   "en": "contract",
+   "fa": "قرارداد",
+   "emoji": "📝",
+   "pos": "n"
+  },
+  {
+   "id": 45,
+   "en": "return",
+   "fa": "تحویل دادن",
+   "emoji": "↩️",
+   "pos": "v"
+  },
+  {
+   "id": 46,
+   "en": "extend",
+   "fa": "تمدید کردن",
+   "emoji": "⏩",
+   "pos": "v"
+  },
+  {
+   "id": 47,
+   "en": "upgrade",
+   "fa": "ارتقا دادن",
+   "emoji": "⬆️",
+   "pos": "v"
+  },
+  {
+   "id": 48,
+   "en": "flat tyre",
+   "fa": "لاستیک پنچر",
+   "emoji": "😞",
+   "pos": "n"
+  },
+  {
+   "id": 49,
+   "en": "tow truck",
+   "fa": "جرثقیل خودروبر",
+   "emoji": "🚚",
+   "pos": "n"
+  },
+  {
+   "id": 50,
+   "en": "repair",
+   "fa": "تعمیر",
+   "emoji": "🛠️",
+   "pos": "n"
+  }
+ ]
+}
