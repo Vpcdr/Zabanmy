@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>قوانین و مقررات — 1000 جمله کاربردی انگلیسی</title>
+<link rel="manifest" href="manifest.json">
+<link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@400;600;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="theme.css">
+<style>
+.wrap{max-width:640px;margin:0 auto;padding:16px 14px 40px}
+.hero{background:var(--primary);color:var(--primaryText);border-radius:20px;padding:20px;margin-bottom:14px;text-align:center;box-shadow:0 8px 20px rgba(0,0,0,.25)}
+.hero h1{margin:0 0 4px;font-size:21px}.hero p{margin:0;font-size:13px;opacity:.9}
+.terms{max-height:52vh;overflow:auto;font-size:14.5px}
+.terms ol{margin:0;padding:0 20px 0 0}.terms li{margin-bottom:10px}
+.terms b{color:var(--primary)}
+.agree{display:flex;gap:10px;align-items:center;margin:16px 4px;font-size:15px;font-weight:700;cursor:pointer}
+.agree input{width:24px;height:24px;accent-color:var(--primary);flex:none}
+.go{width:100%}
+.foot{text-align:center;font-size:12px;margin-top:14px}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="hero">
+    <h1>قوانین و مقررات استفاده</h1>
+    <p>1000 جمله کاربردی انگلیسی · ver114Meta</p>
+  </div>
+
+  <div class="card terms" tabindex="0">
+    <p>پیش از استفاده از برنامه، لطفاً موارد زیر را با دقت بخوانید.</p>
+    <ol>
+      <li><b>محدودیت مسئولیت سازنده:</b> این برنامه «به همان صورتی که هست» ارائه می‌شود. سازنده هیچ تضمینی درباره دقت کامل محتوا، دسترس‌پذیری بی‌وقفه یا تناسب با هدف خاص کاربر ندارد و در برابر هرگونه خسارت مستقیم یا غیرمستقیم ناشی از استفاده یا عدم امکان استفاده مسئول نیست.</li>
+      <li><b>کپی‌رایت:</b> تمامی حقوق مادی و معنوی این برنامه، طراحی، کدها، ساختار و محتوا متعلق به <b>VPCDR Soft</b> و <b>V GOLDYPOIR</b> است.</li>
+      <li><b>ممنوعیت کپی و بهره‌برداری تجاری:</b> هرگونه کپی، بازنشر، توزیع مجدد، مهندسی معکوس یا بهره‌برداری تجاری از برنامه یا بخشی از آن بدون اجازه کتبی سازنده ممنوع است.</li>
+      <li><b>قوانین حاکم:</b> استفاده از برنامه تابع قوانین جمهوری اسلامی ایران است.</li>
+      <li><b>سلب مسئولیت از نحوه استفاده:</b> نحوه استفاده از برنامه و تمام پیامدهای آن، به‌طور کامل بر عهده کاربر است و سازنده هیچ مسئولیتی در این باره ندارد.</li>
+    </ol>
+  </div>
+
+  <label class="agree card" for="chk">
+    <input type="checkbox" id="chk">
+    <span>قوانین را خواندم و می‌پذیرم</span>
+  </label>
+
+  <button class="btn3d go" id="go" disabled>پذیرش و ورود</button>
+  <p class="foot muted">© VPCDR Soft — V GOLDYPOIR</p>
+</div>
+
+<script>
+(function(){
+  var TERMS_KEY='eng3000_terms', THEME_KEY='eng3000_theme';
+  try{var t=localStorage.getItem(THEME_KEY); if(t) document.documentElement.setAttribute('data-theme',t);}catch(e){}
+
+  var chk=document.getElementById('chk'), go=document.getElementById('go');
+  chk.addEventListener('change',function(){ go.disabled=!chk.checked; });
+
+  go.addEventListener('click',function(){
+    if(!chk.checked) return;
+    var d=new Date(), pad=function(n){return String(n).padStart(2,'0');};
+    var rec={
+      accepted:true,
+      at:d.toISOString(),
+      text:d.getFullYear()+'/'+pad(d.getMonth()+1)+'/'+pad(d.getDate())+' — '+pad(d.getHours())+':'+pad(d.getMinutes())+':'+pad(d.getSeconds())
+    };
+    try{ localStorage.setItem(TERMS_KEY,JSON.stringify(rec)); }
+    catch(e){ alert('ذخیره پذیرش ممکن نشد. حالت خصوصی مرورگر را خاموش کنید.'); return; }
+    location.replace('index.html');
+  });
+})();
+</script>
+</body>
+</html>

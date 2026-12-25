@@ -1,0 +1,27 @@
+/* eng3000 ver101Meta — theme.css : 8 themes + 3D tactile style */
+:root,[data-theme="gray"]{--bg:#E9EBED;--bg2:#DDE0E3;--card:#FFFFFF;--cardText:#14181B;--muted:#47515A;--primary:#2E3A44;--primaryText:#FFFFFF;--accent:#5A6670;--btn:#2E3A44;--btnText:#FFFFFF;--tabBg:#FFFFFF;--tabText:#47515A;--border:#C5CBD0;--header1:#FFFFFF;--header2:#FFFFFF;--headerText:#14181B}
+[data-theme="neon"]{--bg:#000;--bg2:#121214;--card:#121214;--cardText:#F2F5F3;--muted:#9AA3A0;--primary:#22E58B;--primaryText:#00130A;--accent:#FF9F1C;--btn:#22E58B;--btnText:#00130A;--tabBg:#0B0B0D;--tabText:#9AA3A0;--border:#26302B;--header1:#000;--header2:#000;--headerText:#F2F5F3}
+[data-theme="light"]{--bg:#EAF4F1;--bg2:#DCEBE6;--card:#fff;--cardText:#1F2A28;--muted:#44524F;--primary:#0b7285;--primaryText:#fff;--accent:#e0a100;--btn:#0b7285;--btnText:#fff;--tabBg:#fff;--tabText:#0b7285;--border:#D4E3DF;--header1:#fff;--header2:#fff;--headerText:#1F2A28}
+[data-theme="dark"]{--bg:#12141c;--bg2:#1a1e2a;--card:#222737;--cardText:#eef0f7;--muted:#a3abc4;--primary:#f5c242;--primaryText:#1b1500;--accent:#f5c242;--btn:#f5c242;--btnText:#1b1500;--tabBg:#1a1e2a;--tabText:#f5c242;--border:#353c52;--header1:#1a1e2a;--header2:#2b3350;--headerText:#fff}
+[data-theme="green"]{--bg:#eef7ee;--bg2:#dcefdc;--card:#fff;--cardText:#14301a;--muted:#4d6b52;--primary:#1f7a3a;--primaryText:#fff;--accent:#c98a00;--btn:#1f7a3a;--btnText:#fff;--tabBg:#fff;--tabText:#1f7a3a;--border:#c3dfc6;--header1:#1f7a3a;--header2:#3fa35c;--headerText:#fff}
+[data-theme="blue"]{--bg:#eaf4fb;--bg2:#d4e8f6;--card:#fff;--cardText:#0f2a40;--muted:#4a6a85;--primary:#0b5c9e;--primaryText:#fff;--accent:#e07b00;--btn:#0b5c9e;--btnText:#fff;--tabBg:#fff;--tabText:#0b5c9e;--border:#bcd8ec;--header1:#0b5c9e;--header2:#2d8fd6;--headerText:#fff}
+[data-theme="pink"]{--bg:#fdf0f5;--bg2:#f9dce8;--card:#fff;--cardText:#3a1425;--muted:#7d4b62;--primary:#b0185a;--primaryText:#fff;--accent:#7a3fc4;--btn:#b0185a;--btnText:#fff;--tabBg:#fff;--tabText:#b0185a;--border:#f0c3d6;--header1:#b0185a;--header2:#e0508a;--headerText:#fff}
+[data-theme="orange"]{--bg:#fff4e8;--bg2:#ffe3c4;--card:#fff;--cardText:#3a2008;--muted:#7a5230;--primary:#b44a00;--primaryText:#fff;--accent:#1f6fb5;--btn:#b44a00;--btnText:#fff;--tabBg:#fff;--tabText:#b44a00;--border:#f2d0a8;--header1:#b44a00;--header2:#e8812a;--headerText:#fff}
+[data-theme="brown"]{--bg:#f3ebe3;--bg2:#e4d6c8;--card:#fffaf5;--cardText:#2e1d12;--muted:#6b5444;--primary:#6b3f1f;--primaryText:#fff;--accent:#b8860b;--btn:#6b3f1f;--btnText:#fff;--tabBg:#fffaf5;--tabText:#6b3f1f;--border:#d6c2ae;--header1:#5a3418;--header2:#8d5a35;--headerText:#fff}
+[data-theme="night"]{--bg:#1a1030;--bg2:#251848;--card:#2d2058;--cardText:#f1ecff;--muted:#b7a9dc;--primary:#c9a8ff;--primaryText:#1a1030;--accent:#ffd166;--btn:#c9a8ff;--btnText:#1a1030;--tabBg:#251848;--tabText:#c9a8ff;--border:#43337a;--header1:#251848;--header2:#4a2f94;--headerText:#fff}
+
+*{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+html,body{margin:0}
+body{font-family:Vazirmatn,Tahoma,"Segoe UI",sans-serif;background:linear-gradient(180deg,var(--bg),var(--bg2));color:var(--cardText);min-height:100vh;line-height:1.8}
+.card{background:var(--card);color:var(--cardText);border:1px solid var(--border);border-radius:18px;padding:16px;box-shadow:0 6px 18px rgba(0,0,0,.10)}
+.muted{color:var(--muted)}
+
+/* Tactile 3D button */
+.btn3d{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:52px;padding:12px 20px;border:0;border-radius:16px;font:700 16px Tahoma,sans-serif;cursor:pointer;
+ color:var(--btnText);opacity:1;
+ background:linear-gradient(180deg,color-mix(in srgb,var(--btn) 78%,#fff),var(--btn));
+ box-shadow:0 6px 0 color-mix(in srgb,var(--btn) 62%,#000),0 10px 16px rgba(0,0,0,.28),inset 1px 2px 0 rgba(255,255,255,.45);
+ transition:transform .08s,box-shadow .08s}
+.btn3d:active{transform:translateY(5px);box-shadow:0 1px 0 color-mix(in srgb,var(--btn) 62%,#000),0 3px 6px rgba(0,0,0,.25),inset 1px 2px 0 rgba(255,255,255,.3)}
+.btn3d:disabled{filter:grayscale(.7) opacity(.55);cursor:not-allowed;transform:none;box-shadow:0 3px 0 color-mix(in srgb,var(--btn) 62%,#000)}
+.btn3d:focus-visible{outline:3px solid var(--accent);outline-offset:3px}
