@@ -1,0 +1,1005 @@
+{
+ "lesson": "l007",
+ "items": [
+  {
+   "id": 601,
+   "en": "I'd like to rent a car for a week.",
+   "fa": "می‌خواهم یک ماشین برای یک هفته کرایه کنم.",
+   "emoji": "🚗",
+   "topic": 0,
+   "lesson": "l007",
+   "category": "اجاره خودرو",
+   "color": "#0b7285"
+  },
+  {
+   "id": 602,
+   "en": "Do you have any cars available?",
+   "fa": "ماشین خالی دارید؟",
+   "emoji": "🚗",
+   "topic": 0,
+   "lesson": "l007",
+   "category": "اجاره خودرو",
+   "color": "#0b7285"
+  },
+  {
+   "id": 603,
+   "en": "What types of cars do you have?",
+   "fa": "چه مدل ماشین‌هایی دارید؟",
+   "emoji": "🚗",
+   "topic": 0,
+   "lesson": "l007",
+   "category": "اجاره خودرو",
+   "color": "#0b7285"
+  },
+  {
+   "id": 604,
+   "en": "I need a small car.",
+   "fa": "یک ماشین کوچک لازم دارم.",
+   "emoji": "🚗",
+   "topic": 0,
+   "lesson": "l007",
+   "category": "اجاره خودرو",
+   "color": "#0b7285"
+  },
+  {
+   "id": 605,
+   "en": "We need a car for five people.",
+   "fa": "برای پنج نفر ماشین لازم داریم.",
+   "emoji": "🚗",
+   "topic": 0,
+   "lesson": "l007",
+   "category": "اجاره خودرو",
+   "color": "#0b7285"
+  },
+  {
+   "id": 606,
+   "en": "Do you have an automatic car?",
+   "fa": "ماشین اتوماتیک دارید؟",
+   "emoji": "🚗",
+   "topic": 0,
+   "lesson": "l007",
+   "category": "اجاره خودرو",
+   "color": "#0b7285"
+  },
+  {
+   "id": 607,
+   "en": "I can only drive a manual.",
+   "fa": "فقط دنده‌ای می‌توانم برانم.",
+   "emoji": "🚗",
+   "topic": 0,
+   "lesson": "l007",
+   "category": "اجاره خودرو",
+   "color": "#0b7285"
+  },
+  {
+   "id": 608,
+   "en": "I'd like an SUV.",
+   "fa": "یک شاسی‌بلند می‌خواهم.",
+   "emoji": "🚗",
+   "topic": 0,
+   "lesson": "l007",
+   "category": "اجاره خودرو",
+   "color": "#0b7285"
+  },
+  {
+   "id": 609,
+   "en": "How much is it per day?",
+   "fa": "روزی چقدر است؟",
+   "emoji": "🚗",
+   "topic": 0,
+   "lesson": "l007",
+   "category": "اجاره خودرو",
+   "color": "#0b7285"
+  },
+  {
+   "id": 610,
+   "en": "Is there a weekly rate?",
+   "fa": "نرخ هفتگی دارید؟",
+   "emoji": "🚗",
+   "topic": 0,
+   "lesson": "l007",
+   "category": "اجاره خودرو",
+   "color": "#0b7285"
+  },
+  {
+   "id": 611,
+   "en": "Is there a discount for longer rentals?",
+   "fa": "برای اجاره بلندمدت تخفیف دارید؟",
+   "emoji": "🚗",
+   "topic": 0,
+   "lesson": "l007",
+   "category": "اجاره خودرو",
+   "color": "#0b7285"
+  },
+  {
+   "id": 612,
+   "en": "What is included in the price?",
+   "fa": "چه چیزی در قیمت لحاظ شده؟",
+   "emoji": "🚗",
+   "topic": 0,
+   "lesson": "l007",
+   "category": "اجاره خودرو",
+   "color": "#0b7285"
+  },
+  {
+   "id": 613,
+   "en": "Is insurance included?",
+   "fa": "بیمه شامل است؟",
+   "emoji": "🚗",
+   "topic": 0,
+   "lesson": "l007",
+   "category": "اجاره خودرو",
+   "color": "#0b7285"
+  },
+  {
+   "id": 614,
+   "en": "I'd like full insurance, please.",
+   "fa": "بیمه کامل می‌خواهم، لطفاً.",
+   "emoji": "🚗",
+   "topic": 0,
+   "lesson": "l007",
+   "category": "اجاره خودرو",
+   "color": "#0b7285"
+  },
+  {
+   "id": 615,
+   "en": "What does the insurance cover?",
+   "fa": "بیمه چه چیزهایی را پوشش می‌دهد؟",
+   "emoji": "🚗",
+   "topic": 0,
+   "lesson": "l007",
+   "category": "اجاره خودرو",
+   "color": "#0b7285"
+  },
+  {
+   "id": 616,
+   "en": "What is the excess?",
+   "fa": "مبلغ فرانشیز چقدر است؟",
+   "emoji": "🚗",
+   "topic": 0,
+   "lesson": "l007",
+   "category": "اجاره خودرو",
+   "color": "#0b7285"
+  },
+  {
+   "id": 617,
+   "en": "Is there a limit on mileage?",
+   "fa": "محدودیت کیلومتر دارد؟",
+   "emoji": "🚗",
+   "topic": 0,
+   "lesson": "l007",
+   "category": "اجاره خودرو",
+   "color": "#0b7285"
+  },
+  {
+   "id": 618,
+   "en": "We offer unlimited mileage.",
+   "fa": "کیلومتر نامحدود ارائه می‌دهیم.",
+   "emoji": "🚗",
+   "topic": 0,
+   "lesson": "l007",
+   "category": "اجاره خودرو",
+   "color": "#0b7285"
+  },
+  {
+   "id": 619,
+   "en": "May I see your driving licence?",
+   "fa": "می‌توانم گواهینامه‌تان را ببینم؟",
+   "emoji": "🚗",
+   "topic": 0,
+   "lesson": "l007",
+   "category": "اجاره خودرو",
+   "color": "#0b7285"
+  },
+  {
+   "id": 620,
+   "en": "Here is my international driving licence.",
+   "fa": "این گواهینامه بین‌المللی من است.",
+   "emoji": "🚗",
+   "topic": 0,
+   "lesson": "l007",
+   "category": "اجاره خودرو",
+   "color": "#0b7285"
+  },
+  {
+   "id": 621,
+   "en": "Do I need an international licence?",
+   "fa": "گواهینامه بین‌المللی لازم دارم؟",
+   "emoji": "🚗",
+   "topic": 0,
+   "lesson": "l007",
+   "category": "اجاره خودرو",
+   "color": "#0b7285"
+  },
+  {
+   "id": 622,
+   "en": "You must be over twenty-five to rent a car.",
+   "fa": "برای اجاره ماشین باید بالای بیست‌وپنج سال باشید.",
+   "emoji": "🚗",
+   "topic": 0,
+   "lesson": "l007",
+   "category": "اجاره خودرو",
+   "color": "#0b7285"
+  },
+  {
+   "id": 623,
+   "en": "Is there a charge for young drivers?",
+   "fa": "برای رانندگان جوان هزینه اضافه دارد؟",
+   "emoji": "🚗",
+   "topic": 0,
+   "lesson": "l007",
+   "category": "اجاره خودرو",
+   "color": "#0b7285"
+  },
+  {
+   "id": 624,
+   "en": "Can I add a second driver?",
+   "fa": "می‌توانم راننده دوم اضافه کنم؟",
+   "emoji": "🚗",
+   "topic": 0,
+   "lesson": "l007",
+   "category": "اجاره خودرو",
+   "color": "#0b7285"
+  },
+  {
+   "id": 625,
+   "en": "How much is an additional driver?",
+   "fa": "راننده اضافه چقدر است؟",
+   "emoji": "🚗",
+   "topic": 0,
+   "lesson": "l007",
+   "category": "اجاره خودرو",
+   "color": "#0b7285"
+  },
+  {
+   "id": 626,
+   "en": "We need a credit card for the deposit.",
+   "fa": "برای ودیعه کارت اعتباری لازم است.",
+   "emoji": "🚗",
+   "topic": 0,
+   "lesson": "l007",
+   "category": "اجاره خودرو",
+   "color": "#0b7285"
+  },
+  {
+   "id": 627,
+   "en": "How much is the deposit?",
+   "fa": "ودیعه چقدر است؟",
+   "emoji": "🚗",
+   "topic": 0,
+   "lesson": "l007",
+   "category": "اجاره خودرو",
+   "color": "#0b7285"
+  },
+  {
+   "id": 628,
+   "en": "When will I get the deposit back?",
+   "fa": "ودیعه کی برمی‌گردد؟",
+   "emoji": "🚗",
+   "topic": 0,
+   "lesson": "l007",
+   "category": "اجاره خودرو",
+   "color": "#0b7285"
+  },
+  {
+   "id": 629,
+   "en": "Please sign here.",
+   "fa": "لطفاً اینجا را امضا کنید.",
+   "emoji": "🚗",
+   "topic": 0,
+   "lesson": "l007",
+   "category": "اجاره خودرو",
+   "color": "#0b7285"
+  },
+  {
+   "id": 630,
+   "en": "Please read the contract carefully.",
+   "fa": "لطفاً قرارداد را با دقت بخوانید.",
+   "emoji": "🚗",
+   "topic": 0,
+   "lesson": "l007",
+   "category": "اجاره خودرو",
+   "color": "#0b7285"
+  },
+  {
+   "id": 631,
+   "en": "Here are the keys.",
+   "fa": "این هم کلیدها.",
+   "emoji": "🚗",
+   "topic": 0,
+   "lesson": "l007",
+   "category": "اجاره خودرو",
+   "color": "#0b7285"
+  },
+  {
+   "id": 632,
+   "en": "Where is the car parked?",
+   "fa": "ماشین کجا پارک شده؟",
+   "emoji": "🚗",
+   "topic": 0,
+   "lesson": "l007",
+   "category": "اجاره خودرو",
+   "color": "#0b7285"
+  },
+  {
+   "id": 633,
+   "en": "Could you show me how it works?",
+   "fa": "می‌توانید نشانم بدهید چطور کار می‌کند؟",
+   "emoji": "🚗",
+   "topic": 0,
+   "lesson": "l007",
+   "category": "اجاره خودرو",
+   "color": "#0b7285"
+  },
+  {
+   "id": 634,
+   "en": "Let's check the car for damage.",
+   "fa": "بیایید ماشین را از نظر خسارت بررسی کنیم.",
+   "emoji": "🚗",
+   "topic": 0,
+   "lesson": "l007",
+   "category": "اجاره خودرو",
+   "color": "#0b7285"
+  },
+  {
+   "id": 635,
+   "en": "There is a scratch on the door.",
+   "fa": "روی در خط افتاده است.",
+   "emoji": "🚗",
+   "topic": 0,
+   "lesson": "l007",
+   "category": "اجاره خودرو",
+   "color": "#0b7285"
+  },
+  {
+   "id": 636,
+   "en": "Please note it on the form.",
+   "fa": "لطفاً در فرم یادداشت کنید.",
+   "emoji": "🚗",
+   "topic": 0,
+   "lesson": "l007",
+   "category": "اجاره خودرو",
+   "color": "#0b7285"
+  },
+  {
+   "id": 637,
+   "en": "There is a dent on the bumper.",
+   "fa": "سپر فرورفتگی دارد.",
+   "emoji": "🚗",
+   "topic": 0,
+   "lesson": "l007",
+   "category": "اجاره خودرو",
+   "color": "#0b7285"
+  },
+  {
+   "id": 638,
+   "en": "The tank is full.",
+   "fa": "باک پر است.",
+   "emoji": "🚗",
+   "topic": 0,
+   "lesson": "l007",
+   "category": "اجاره خودرو",
+   "color": "#0b7285"
+  },
+  {
+   "id": 639,
+   "en": "I'll need to return it with a full tank.",
+   "fa": "باید با باک پر برگردانم.",
+   "emoji": "🚗",
+   "topic": 0,
+   "lesson": "l007",
+   "category": "اجاره خودرو",
+   "color": "#0b7285"
+  },
+  {
+   "id": 640,
+   "en": "What kind of fuel does it use?",
+   "fa": "چه نوع سوختی مصرف می‌کند؟",
+   "emoji": "🚗",
+   "topic": 0,
+   "lesson": "l007",
+   "category": "اجاره خودرو",
+   "color": "#0b7285"
+  },
+  {
+   "id": 641,
+   "en": "It runs on petrol.",
+   "fa": "بنزینی است.",
+   "emoji": "🚗",
+   "topic": 0,
+   "lesson": "l007",
+   "category": "اجاره خودرو",
+   "color": "#0b7285"
+  },
+  {
+   "id": 642,
+   "en": "It's a diesel car.",
+   "fa": "ماشین دیزلی است.",
+   "emoji": "🚗",
+   "topic": 0,
+   "lesson": "l007",
+   "category": "اجاره خودرو",
+   "color": "#0b7285"
+  },
+  {
+   "id": 643,
+   "en": "Is it an electric car?",
+   "fa": "ماشین برقی است؟",
+   "emoji": "🚗",
+   "topic": 0,
+   "lesson": "l007",
+   "category": "اجاره خودرو",
+   "color": "#0b7285"
+  },
+  {
+   "id": 644,
+   "en": "Where can I charge it?",
+   "fa": "کجا می‌توانم شارژش کنم؟",
+   "emoji": "🚗",
+   "topic": 0,
+   "lesson": "l007",
+   "category": "اجاره خودرو",
+   "color": "#0b7285"
+  },
+  {
+   "id": 645,
+   "en": "Does the car have GPS?",
+   "fa": "ماشین جی‌پی‌اس دارد؟",
+   "emoji": "🚗",
+   "topic": 0,
+   "lesson": "l007",
+   "category": "اجاره خودرو",
+   "color": "#0b7285"
+  },
+  {
+   "id": 646,
+   "en": "Could I have a child seat?",
+   "fa": "می‌توانم صندلی کودک بگیرم؟",
+   "emoji": "🚗",
+   "topic": 0,
+   "lesson": "l007",
+   "category": "اجاره خودرو",
+   "color": "#0b7285"
+  },
+  {
+   "id": 647,
+   "en": "Is there a spare tyre?",
+   "fa": "لاستیک زاپاس دارد؟",
+   "emoji": "🚗",
+   "topic": 0,
+   "lesson": "l007",
+   "category": "اجاره خودرو",
+   "color": "#0b7285"
+  },
+  {
+   "id": 648,
+   "en": "Where is the jack?",
+   "fa": "جک کجاست؟",
+   "emoji": "🚗",
+   "topic": 0,
+   "lesson": "l007",
+   "category": "اجاره خودرو",
+   "color": "#0b7285"
+  },
+  {
+   "id": 649,
+   "en": "How do I open the hood?",
+   "fa": "کاپوت را چطور باز کنم؟",
+   "emoji": "🚗",
+   "topic": 0,
+   "lesson": "l007",
+   "category": "اجاره خودرو",
+   "color": "#0b7285"
+  },
+  {
+   "id": 650,
+   "en": "How do I turn on the headlights?",
+   "fa": "چراغ‌ها را چطور روشن کنم؟",
+   "emoji": "🚗",
+   "topic": 0,
+   "lesson": "l007",
+   "category": "اجاره خودرو",
+   "color": "#0b7285"
+  },
+  {
+   "id": 651,
+   "en": "Where is the handbrake?",
+   "fa": "ترمز دستی کجاست؟",
+   "emoji": "🚗",
+   "topic": 0,
+   "lesson": "l007",
+   "category": "اجاره خودرو",
+   "color": "#0b7285"
+  },
+  {
+   "id": 652,
+   "en": "Please adjust the mirror.",
+   "fa": "لطفاً آینه را تنظیم کنید.",
+   "emoji": "🚗",
+   "topic": 0,
+   "lesson": "l007",
+   "category": "اجاره خودرو",
+   "color": "#0b7285"
+  },
+  {
+   "id": 653,
+   "en": "Everyone must wear a seat belt.",
+   "fa": "همه باید کمربند ایمنی ببندند.",
+   "emoji": "🚗",
+   "topic": 0,
+   "lesson": "l007",
+   "category": "اجاره خودرو",
+   "color": "#0b7285"
+  },
+  {
+   "id": 654,
+   "en": "We drive on the right side here.",
+   "fa": "اینجا سمت راست رانندگی می‌کنیم.",
+   "emoji": "🚗",
+   "topic": 0,
+   "lesson": "l007",
+   "category": "اجاره خودرو",
+   "color": "#0b7285"
+  },
+  {
+   "id": 655,
+   "en": "What is the speed limit on the motorway?",
+   "fa": "سرعت مجاز در بزرگراه چقدر است؟",
+   "emoji": "🚗",
+   "topic": 0,
+   "lesson": "l007",
+   "category": "اجاره خودرو",
+   "color": "#0b7285"
+  },
+  {
+   "id": 656,
+   "en": "The speed limit is one hundred and ten.",
+   "fa": "سرعت مجاز صد و ده است.",
+   "emoji": "🚗",
+   "topic": 0,
+   "lesson": "l007",
+   "category": "اجاره خودرو",
+   "color": "#0b7285"
+  },
+  {
+   "id": 657,
+   "en": "Are there speed cameras on this road?",
+   "fa": "در این جاده دوربین سرعت‌سنج هست؟",
+   "emoji": "🚗",
+   "topic": 0,
+   "lesson": "l007",
+   "category": "اجاره خودرو",
+   "color": "#0b7285"
+  },
+  {
+   "id": 658,
+   "en": "Who pays if I get a parking ticket?",
+   "fa": "اگر جریمه پارک شوم چه کسی می‌پردازد؟",
+   "emoji": "🚗",
+   "topic": 0,
+   "lesson": "l007",
+   "category": "اجاره خودرو",
+   "color": "#0b7285"
+  },
+  {
+   "id": 659,
+   "en": "You will be responsible for any fines.",
+   "fa": "مسئولیت هر جریمه‌ای با شماست.",
+   "emoji": "🚗",
+   "topic": 0,
+   "lesson": "l007",
+   "category": "اجاره خودرو",
+   "color": "#0b7285"
+  },
+  {
+   "id": 660,
+   "en": "Can I take the car to another city?",
+   "fa": "می‌توانم ماشین را به شهر دیگری ببرم؟",
+   "emoji": "🚗",
+   "topic": 0,
+   "lesson": "l007",
+   "category": "اجاره خودرو",
+   "color": "#0b7285"
+  },
+  {
+   "id": 661,
+   "en": "Can I drive across the border?",
+   "fa": "می‌توانم از مرز رد شوم؟",
+   "emoji": "🚗",
+   "topic": 0,
+   "lesson": "l007",
+   "category": "اجاره خودرو",
+   "color": "#0b7285"
+  },
+  {
+   "id": 662,
+   "en": "Where should I return the car?",
+   "fa": "ماشین را کجا تحویل بدهم؟",
+   "emoji": "🚗",
+   "topic": 0,
+   "lesson": "l007",
+   "category": "اجاره خودرو",
+   "color": "#0b7285"
+  },
+  {
+   "id": 663,
+   "en": "Can I return it at the airport?",
+   "fa": "می‌توانم در فرودگاه تحویلش بدهم؟",
+   "emoji": "🚗",
+   "topic": 0,
+   "lesson": "l007",
+   "category": "اجاره خودرو",
+   "color": "#0b7285"
+  },
+  {
+   "id": 664,
+   "en": "What time do I need to return it?",
+   "fa": "چه ساعتی باید تحویل بدهم؟",
+   "emoji": "🚗",
+   "topic": 0,
+   "lesson": "l007",
+   "category": "اجاره خودرو",
+   "color": "#0b7285"
+  },
+  {
+   "id": 665,
+   "en": "Is there a late return fee?",
+   "fa": "برای تحویل دیرهنگام جریمه دارد؟",
+   "emoji": "🚗",
+   "topic": 0,
+   "lesson": "l007",
+   "category": "اجاره خودرو",
+   "color": "#0b7285"
+  },
+  {
+   "id": 666,
+   "en": "I'd like to extend the rental by two days.",
+   "fa": "می‌خواهم اجاره را دو روز تمدید کنم.",
+   "emoji": "🚗",
+   "topic": 0,
+   "lesson": "l007",
+   "category": "اجاره خودرو",
+   "color": "#0b7285"
+  },
+  {
+   "id": 667,
+   "en": "I'd like to return the car early.",
+   "fa": "می‌خواهم ماشین را زودتر تحویل بدهم.",
+   "emoji": "🚗",
+   "topic": 0,
+   "lesson": "l007",
+   "category": "اجاره خودرو",
+   "color": "#0b7285"
+  },
+  {
+   "id": 668,
+   "en": "Will I get a refund for the unused days?",
+   "fa": "برای روزهای استفاده‌نشده پول پس می‌دهید؟",
+   "emoji": "🚗",
+   "topic": 0,
+   "lesson": "l007",
+   "category": "اجاره خودرو",
+   "color": "#0b7285"
+  },
+  {
+   "id": 669,
+   "en": "The car has a flat tyre.",
+   "fa": "ماشین پنچر شده است.",
+   "emoji": "🚗",
+   "topic": 0,
+   "lesson": "l007",
+   "category": "اجاره خودرو",
+   "color": "#0b7285"
+  },
+  {
+   "id": 670,
+   "en": "The engine won't start.",
+   "fa": "موتور روشن نمی‌شود.",
+   "emoji": "🚗",
+   "topic": 0,
+   "lesson": "l007",
+   "category": "اجاره خودرو",
+   "color": "#0b7285"
+  },
+  {
+   "id": 671,
+   "en": "The battery is dead.",
+   "fa": "باتری خالی شده است.",
+   "emoji": "🚗",
+   "topic": 0,
+   "lesson": "l007",
+   "category": "اجاره خودرو",
+   "color": "#0b7285"
+  },
+  {
+   "id": 672,
+   "en": "The check engine light is on.",
+   "fa": "چراغ موتور روشن است.",
+   "emoji": "🚗",
+   "topic": 0,
+   "lesson": "l007",
+   "category": "اجاره خودرو",
+   "color": "#0b7285"
+  },
+  {
+   "id": 673,
+   "en": "There's a strange noise from the engine.",
+   "fa": "از موتور صدای عجیبی می‌آید.",
+   "emoji": "🚗",
+   "topic": 0,
+   "lesson": "l007",
+   "category": "اجاره خودرو",
+   "color": "#0b7285"
+  },
+  {
+   "id": 674,
+   "en": "I've run out of petrol.",
+   "fa": "بنزینم تمام شده است.",
+   "emoji": "🚗",
+   "topic": 0,
+   "lesson": "l007",
+   "category": "اجاره خودرو",
+   "color": "#0b7285"
+  },
+  {
+   "id": 675,
+   "en": "Please send a mechanic.",
+   "fa": "لطفاً یک مکانیک بفرستید.",
+   "emoji": "🚗",
+   "topic": 0,
+   "lesson": "l007",
+   "category": "اجاره خودرو",
+   "color": "#0b7285"
+  },
+  {
+   "id": 676,
+   "en": "Is there a breakdown service?",
+   "fa": "خدمات امداد خودرو دارید؟",
+   "emoji": "🚗",
+   "topic": 0,
+   "lesson": "l007",
+   "category": "اجاره خودرو",
+   "color": "#0b7285"
+  },
+  {
+   "id": 677,
+   "en": "What number should I call in an emergency?",
+   "fa": "در شرایط اضطراری با چه شماره‌ای تماس بگیرم؟",
+   "emoji": "🚗",
+   "topic": 0,
+   "lesson": "l007",
+   "category": "اجاره خودرو",
+   "color": "#0b7285"
+  },
+  {
+   "id": 678,
+   "en": "I've had a small accident.",
+   "fa": "تصادف کوچکی کرده‌ام.",
+   "emoji": "🚗",
+   "topic": 0,
+   "lesson": "l007",
+   "category": "اجاره خودرو",
+   "color": "#0b7285"
+  },
+  {
+   "id": 679,
+   "en": "Nobody was hurt.",
+   "fa": "کسی آسیب ندیده است.",
+   "emoji": "🚗",
+   "topic": 0,
+   "lesson": "l007",
+   "category": "اجاره خودرو",
+   "color": "#0b7285"
+  },
+  {
+   "id": 680,
+   "en": "I need to fill in an accident report.",
+   "fa": "باید گزارش تصادف را پر کنم.",
+   "emoji": "🚗",
+   "topic": 0,
+   "lesson": "l007",
+   "category": "اجاره خودرو",
+   "color": "#0b7285"
+  },
+  {
+   "id": 681,
+   "en": "Please call the police.",
+   "fa": "لطفاً به پلیس زنگ بزنید.",
+   "emoji": "🚗",
+   "topic": 0,
+   "lesson": "l007",
+   "category": "اجاره خودرو",
+   "color": "#0b7285"
+  },
+  {
+   "id": 682,
+   "en": "The other driver hit my car.",
+   "fa": "راننده دیگر به ماشین من زد.",
+   "emoji": "🚗",
+   "topic": 0,
+   "lesson": "l007",
+   "category": "اجاره خودرو",
+   "color": "#0b7285"
+  },
+  {
+   "id": 683,
+   "en": "Here is my insurance number.",
+   "fa": "این شماره بیمه من است.",
+   "emoji": "🚗",
+   "topic": 0,
+   "lesson": "l007",
+   "category": "اجاره خودرو",
+   "color": "#0b7285"
+  },
+  {
+   "id": 684,
+   "en": "Can I get a replacement car?",
+   "fa": "می‌توانم ماشین جایگزین بگیرم؟",
+   "emoji": "🚗",
+   "topic": 0,
+   "lesson": "l007",
+   "category": "اجاره خودرو",
+   "color": "#0b7285"
+  },
+  {
+   "id": 685,
+   "en": "I'd like to upgrade to a bigger car.",
+   "fa": "می‌خواهم به ماشین بزرگ‌تر ارتقا بدهم.",
+   "emoji": "🚗",
+   "topic": 0,
+   "lesson": "l007",
+   "category": "اجاره خودرو",
+   "color": "#0b7285"
+  },
+  {
+   "id": 686,
+   "en": "Do you have a cheaper option?",
+   "fa": "گزینه ارزان‌تر دارید؟",
+   "emoji": "🚗",
+   "topic": 0,
+   "lesson": "l007",
+   "category": "اجاره خودرو",
+   "color": "#0b7285"
+  },
+  {
+   "id": 687,
+   "en": "Does the car have air conditioning?",
+   "fa": "ماشین کولر دارد؟",
+   "emoji": "🚗",
+   "topic": 0,
+   "lesson": "l007",
+   "category": "اجاره خودرو",
+   "color": "#0b7285"
+  },
+  {
+   "id": 688,
+   "en": "Does it have a big trunk?",
+   "fa": "صندوق عقبش بزرگ است؟",
+   "emoji": "🚗",
+   "topic": 0,
+   "lesson": "l007",
+   "category": "اجاره خودرو",
+   "color": "#0b7285"
+  },
+  {
+   "id": 689,
+   "en": "Can I put a roof rack on it?",
+   "fa": "می‌توانم باربند روی آن بگذارم؟",
+   "emoji": "🚗",
+   "topic": 0,
+   "lesson": "l007",
+   "category": "اجاره خودرو",
+   "color": "#0b7285"
+  },
+  {
+   "id": 690,
+   "en": "Which fuel station accepts cards?",
+   "fa": "کدام پمپ بنزین کارت قبول می‌کند؟",
+   "emoji": "🚗",
+   "topic": 0,
+   "lesson": "l007",
+   "category": "اجاره خودرو",
+   "color": "#0b7285"
+  },
+  {
+   "id": 691,
+   "en": "Is it safe to park here overnight?",
+   "fa": "پارک شبانه اینجا امن است؟",
+   "emoji": "🚗",
+   "topic": 0,
+   "lesson": "l007",
+   "category": "اجاره خودرو",
+   "color": "#0b7285"
+  },
+  {
+   "id": 692,
+   "en": "Is there a car wash nearby?",
+   "fa": "نزدیک اینجا کارواش هست؟",
+   "emoji": "🚗",
+   "topic": 0,
+   "lesson": "l007",
+   "category": "اجاره خودرو",
+   "color": "#0b7285"
+  },
+  {
+   "id": 693,
+   "en": "I need to buy a road map.",
+   "fa": "باید یک نقشه جاده بخرم.",
+   "emoji": "🚗",
+   "topic": 0,
+   "lesson": "l007",
+   "category": "اجاره خودرو",
+   "color": "#0b7285"
+  },
+  {
+   "id": 694,
+   "en": "Please give me a receipt for the rental.",
+   "fa": "لطفاً برای اجاره رسید بدهید.",
+   "emoji": "🚗",
+   "topic": 0,
+   "lesson": "l007",
+   "category": "اجاره خودرو",
+   "color": "#0b7285"
+  },
+  {
+   "id": 695,
+   "en": "I'd like to pay by card.",
+   "fa": "می‌خواهم با کارت پرداخت کنم.",
+   "emoji": "🚗",
+   "topic": 0,
+   "lesson": "l007",
+   "category": "اجاره خودرو",
+   "color": "#0b7285"
+  },
+  {
+   "id": 696,
+   "en": "There is an extra charge on my bill.",
+   "fa": "روی صورتحسابم هزینه اضافه آمده است.",
+   "emoji": "🚗",
+   "topic": 0,
+   "lesson": "l007",
+   "category": "اجاره خودرو",
+   "color": "#0b7285"
+  },
+  {
+   "id": 697,
+   "en": "I didn't agree to this charge.",
+   "fa": "با این هزینه موافقت نکرده بودم.",
+   "emoji": "🚗",
+   "topic": 0,
+   "lesson": "l007",
+   "category": "اجاره خودرو",
+   "color": "#0b7285"
+  },
+  {
+   "id": 698,
+   "en": "The service was excellent.",
+   "fa": "خدمات عالی بود.",
+   "emoji": "🚗",
+   "topic": 0,
+   "lesson": "l007",
+   "category": "اجاره خودرو",
+   "color": "#0b7285"
+  },
+  {
+   "id": 699,
+   "en": "I would rent from you again.",
+   "fa": "دوباره از شما اجاره می‌کنم.",
+   "emoji": "🚗",
+   "topic": 0,
+   "lesson": "l007",
+   "category": "اجاره خودرو",
+   "color": "#0b7285"
+  },
+  {
+   "id": 700,
+   "en": "Drive safely and enjoy your trip!",
+   "fa": "با احتیاط برانید و از سفرتان لذت ببرید!",
+   "emoji": "🚗",
+   "topic": 0,
+   "lesson": "l007",
+   "category": "اجاره خودرو",
+   "color": "#0b7285"
+  }
+ ]
+}

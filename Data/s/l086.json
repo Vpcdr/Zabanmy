@@ -1,0 +1,115 @@
+{
+ "lesson": "l086",
+ "items": [
+  {
+   "id": 8501,
+   "en": "I am very happy today.",
+   "fa": "امروز خیلی خوشحالم.",
+   "emoji": "😊",
+   "topic": 4,
+   "lesson": "l086",
+   "category": "احساسات",
+   "color": "#1e6bd6"
+  },
+  {
+   "id": 8502,
+   "en": "I feel tired.",
+   "fa": "احساس خستگی می‌کنم.",
+   "emoji": "😊",
+   "topic": 4,
+   "lesson": "l086",
+   "category": "احساسات",
+   "color": "#1e6bd6"
+  },
+  {
+   "id": 8503,
+   "en": "She is angry with me.",
+   "fa": "او از دست من عصبانی است.",
+   "emoji": "😊",
+   "topic": 4,
+   "lesson": "l086",
+   "category": "احساسات",
+   "color": "#1e6bd6"
+  },
+  {
+   "id": 8504,
+   "en": "Don't worry, it's okay.",
+   "fa": "نگران نباش، اشکالی ندارد.",
+   "emoji": "😊",
+   "topic": 4,
+   "lesson": "l086",
+   "category": "احساسات",
+   "color": "#1e6bd6"
+  },
+  {
+   "id": 8505,
+   "en": "I am so excited!",
+   "fa": "خیلی هیجان‌زده‌ام!",
+   "emoji": "😊",
+   "topic": 4,
+   "lesson": "l086",
+   "category": "احساسات",
+   "color": "#1e6bd6"
+  },
+  {
+   "id": 8506,
+   "en": "I miss my friends.",
+   "fa": "دلم برای دوستانم تنگ شده.",
+   "emoji": "😊",
+   "topic": 4,
+   "lesson": "l086",
+   "category": "احساسات",
+   "color": "#1e6bd6"
+  },
+  {
+   "id": 8507,
+   "en": "He looks sad.",
+   "fa": "او غمگین به نظر می‌رسد.",
+   "emoji": "😊",
+   "topic": 4,
+   "lesson": "l086",
+   "category": "احساسات",
+   "color": "#1e6bd6"
+  },
+  {
+   "id": 8508,
+   "en": "I am proud of you.",
+   "fa": "به تو افتخار می‌کنم.",
+   "emoji": "😊",
+   "topic": 4,
+   "lesson": "l086",
+   "category": "احساسات",
+   "color": "#1e6bd6"
+  },
+  {
+   "id": 8509,
+   "en": "I feel nervous.",
+   "fa": "من استرس دارم.",
+   "emoji": "😊",
+   "topic": 4,
+   "lesson": "l086",
+   "category": "احساسات",
+   "color": "#1e6bd6"
+  },
+  {
+   "id": 8510,
+   "en": "That makes me laugh.",
+   "fa": "این مرا می‌خنداند.",
+   "emoji": "😊",
+   "topic": 4,
+   "lesson": "l086",
+   "category": "احساسات",
+   "color": "#1e6bd6"
+  },
+  {
+   "id": 8511,
+   "en": "I am sorry for being late.",
+   "fa": "بابت دیر آمدن متأسفم.",
+   "emoji": "😊",
+   "topic": 4,
+   "lesson": "l086",
+   "category": "احساسات",
+   "color": "#1e6bd6"
+  }
+ ]
+}

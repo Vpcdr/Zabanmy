@@ -1,0 +1,1005 @@
+{
+ "lesson": "l006",
+ "items": [
+  {
+   "id": 501,
+   "en": "I'd like to book a seat on the night train.",
+   "fa": "می‌خواهم یک صندلی در قطار شبانه رزرو کنم.",
+   "emoji": "🚆",
+   "topic": 0,
+   "lesson": "l006",
+   "category": "قطار و اتوبوس",
+   "color": "#0b7285"
+  },
+  {
+   "id": 502,
+   "en": "Is there a sleeper car?",
+   "fa": "واگن خوابدار دارید؟",
+   "emoji": "🚆",
+   "topic": 0,
+   "lesson": "l006",
+   "category": "قطار و اتوبوس",
+   "color": "#0b7285"
+  },
+  {
+   "id": 503,
+   "en": "I'd like a lower berth, please.",
+   "fa": "یک تخت پایین می‌خواهم، لطفاً.",
+   "emoji": "🚆",
+   "topic": 0,
+   "lesson": "l006",
+   "category": "قطار و اتوبوس",
+   "color": "#0b7285"
+  },
+  {
+   "id": 504,
+   "en": "A window seat facing forward, please.",
+   "fa": "یک صندلی کنار پنجره رو به جلو، لطفاً.",
+   "emoji": "🚆",
+   "topic": 0,
+   "lesson": "l006",
+   "category": "قطار و اتوبوس",
+   "color": "#0b7285"
+  },
+  {
+   "id": 505,
+   "en": "Are there any seats left for tomorrow?",
+   "fa": "برای فردا صندلی خالی مانده؟",
+   "emoji": "🚆",
+   "topic": 0,
+   "lesson": "l006",
+   "category": "قطار و اتوبوس",
+   "color": "#0b7285"
+  },
+  {
+   "id": 506,
+   "en": "The train to Mashhad is fully booked.",
+   "fa": "قطار مشهد کاملاً پر است.",
+   "emoji": "🚆",
+   "topic": 0,
+   "lesson": "l006",
+   "category": "قطار و اتوبوس",
+   "color": "#0b7285"
+  },
+  {
+   "id": 507,
+   "en": "Can I reserve a seat in advance?",
+   "fa": "می‌توانم از قبل صندلی رزرو کنم؟",
+   "emoji": "🚆",
+   "topic": 0,
+   "lesson": "l006",
+   "category": "قطار و اتوبوس",
+   "color": "#0b7285"
+  },
+  {
+   "id": 508,
+   "en": "How far in advance can I book?",
+   "fa": "از چند وقت قبل می‌توانم رزرو کنم؟",
+   "emoji": "🚆",
+   "topic": 0,
+   "lesson": "l006",
+   "category": "قطار و اتوبوس",
+   "color": "#0b7285"
+  },
+  {
+   "id": 509,
+   "en": "Here is my e-ticket.",
+   "fa": "این بلیت الکترونیکی من است.",
+   "emoji": "🚆",
+   "topic": 0,
+   "lesson": "l006",
+   "category": "قطار و اتوبوس",
+   "color": "#0b7285"
+  },
+  {
+   "id": 510,
+   "en": "Could you print my ticket for me?",
+   "fa": "می‌توانید بلیتم را چاپ کنید؟",
+   "emoji": "🚆",
+   "topic": 0,
+   "lesson": "l006",
+   "category": "قطار و اتوبوس",
+   "color": "#0b7285"
+  },
+  {
+   "id": 511,
+   "en": "What is the fare for two adults and one child?",
+   "fa": "کرایه دو بزرگسال و یک کودک چقدر است؟",
+   "emoji": "🚆",
+   "topic": 0,
+   "lesson": "l006",
+   "category": "قطار و اتوبوس",
+   "color": "#0b7285"
+  },
+  {
+   "id": 512,
+   "en": "Is there a family compartment?",
+   "fa": "کوپه خانوادگی دارید؟",
+   "emoji": "🚆",
+   "topic": 0,
+   "lesson": "l006",
+   "category": "قطار و اتوبوس",
+   "color": "#0b7285"
+  },
+  {
+   "id": 513,
+   "en": "What time do you board?",
+   "fa": "ساعت چند سوار می‌شوید؟",
+   "emoji": "🚆",
+   "topic": 0,
+   "lesson": "l006",
+   "category": "قطار و اتوبوس",
+   "color": "#0b7285"
+  },
+  {
+   "id": 514,
+   "en": "The train departs from platform four.",
+   "fa": "قطار از سکوی چهار حرکت می‌کند.",
+   "emoji": "🚆",
+   "topic": 0,
+   "lesson": "l006",
+   "category": "قطار و اتوبوس",
+   "color": "#0b7285"
+  },
+  {
+   "id": 515,
+   "en": "Please be at the station thirty minutes early.",
+   "fa": "لطفاً سی دقیقه زودتر در ایستگاه باشید.",
+   "emoji": "🚆",
+   "topic": 0,
+   "lesson": "l006",
+   "category": "قطار و اتوبوس",
+   "color": "#0b7285"
+  },
+  {
+   "id": 516,
+   "en": "Where is the waiting room?",
+   "fa": "سالن انتظار کجاست؟",
+   "emoji": "🚆",
+   "topic": 0,
+   "lesson": "l006",
+   "category": "قطار و اتوبوس",
+   "color": "#0b7285"
+  },
+  {
+   "id": 517,
+   "en": "Is there a place to leave my luggage?",
+   "fa": "جایی برای نگهداری چمدان هست؟",
+   "emoji": "🚆",
+   "topic": 0,
+   "lesson": "l006",
+   "category": "قطار و اتوبوس",
+   "color": "#0b7285"
+  },
+  {
+   "id": 518,
+   "en": "Could you help me lift my suitcase?",
+   "fa": "می‌توانید در بلند کردن چمدانم کمکم کنید؟",
+   "emoji": "🚆",
+   "topic": 0,
+   "lesson": "l006",
+   "category": "قطار و اتوبوس",
+   "color": "#0b7285"
+  },
+  {
+   "id": 519,
+   "en": "Where can I put my luggage?",
+   "fa": "چمدانم را کجا بگذارم؟",
+   "emoji": "🚆",
+   "topic": 0,
+   "lesson": "l006",
+   "category": "قطار و اتوبوس",
+   "color": "#0b7285"
+  },
+  {
+   "id": 520,
+   "en": "Is there a dining car on this train?",
+   "fa": "در این قطار واگن غذاخوری هست؟",
+   "emoji": "🚆",
+   "topic": 0,
+   "lesson": "l006",
+   "category": "قطار و اتوبوس",
+   "color": "#0b7285"
+  },
+  {
+   "id": 521,
+   "en": "Can I buy food on board?",
+   "fa": "می‌توانم در قطار غذا بخرم؟",
+   "emoji": "🚆",
+   "topic": 0,
+   "lesson": "l006",
+   "category": "قطار و اتوبوس",
+   "color": "#0b7285"
+  },
+  {
+   "id": 522,
+   "en": "Is there a power socket near my seat?",
+   "fa": "کنار صندلی پریز برق هست؟",
+   "emoji": "🚆",
+   "topic": 0,
+   "lesson": "l006",
+   "category": "قطار و اتوبوس",
+   "color": "#0b7285"
+  },
+  {
+   "id": 523,
+   "en": "Is there Wi-Fi on the bus?",
+   "fa": "در اتوبوس وای‌فای هست؟",
+   "emoji": "🚆",
+   "topic": 0,
+   "lesson": "l006",
+   "category": "قطار و اتوبوس",
+   "color": "#0b7285"
+  },
+  {
+   "id": 524,
+   "en": "The air conditioning is too cold.",
+   "fa": "کولر خیلی سرد است.",
+   "emoji": "🚆",
+   "topic": 0,
+   "lesson": "l006",
+   "category": "قطار و اتوبوس",
+   "color": "#0b7285"
+  },
+  {
+   "id": 525,
+   "en": "Could you close the window, please?",
+   "fa": "لطفاً پنجره را ببندید؟",
+   "emoji": "🚆",
+   "topic": 0,
+   "lesson": "l006",
+   "category": "قطار و اتوبوس",
+   "color": "#0b7285"
+  },
+  {
+   "id": 526,
+   "en": "Could I borrow a blanket?",
+   "fa": "می‌توانم یک پتو قرض بگیرم؟",
+   "emoji": "🚆",
+   "topic": 0,
+   "lesson": "l006",
+   "category": "قطار و اتوبوس",
+   "color": "#0b7285"
+  },
+  {
+   "id": 527,
+   "en": "How long is the journey?",
+   "fa": "سفر چقدر طول می‌کشد؟",
+   "emoji": "🚆",
+   "topic": 0,
+   "lesson": "l006",
+   "category": "قطار و اتوبوس",
+   "color": "#0b7285"
+  },
+  {
+   "id": 528,
+   "en": "It's a six-hour journey.",
+   "fa": "سفری شش‌ساعته است.",
+   "emoji": "🚆",
+   "topic": 0,
+   "lesson": "l006",
+   "category": "قطار و اتوبوس",
+   "color": "#0b7285"
+  },
+  {
+   "id": 529,
+   "en": "We will arrive at noon.",
+   "fa": "ظهر می‌رسیم.",
+   "emoji": "🚆",
+   "topic": 0,
+   "lesson": "l006",
+   "category": "قطار و اتوبوس",
+   "color": "#0b7285"
+  },
+  {
+   "id": 530,
+   "en": "Does the bus make any stops on the way?",
+   "fa": "اتوبوس در راه توقف دارد؟",
+   "emoji": "🚆",
+   "topic": 0,
+   "lesson": "l006",
+   "category": "قطار و اتوبوس",
+   "color": "#0b7285"
+  },
+  {
+   "id": 531,
+   "en": "We'll stop for fifteen minutes at the rest area.",
+   "fa": "پانزده دقیقه در استراحتگاه توقف می‌کنیم.",
+   "emoji": "🚆",
+   "topic": 0,
+   "lesson": "l006",
+   "category": "قطار و اتوبوس",
+   "color": "#0b7285"
+  },
+  {
+   "id": 532,
+   "en": "Please be back on the bus by eight.",
+   "fa": "لطفاً تا ساعت هشت به اتوبوس برگردید.",
+   "emoji": "🚆",
+   "topic": 0,
+   "lesson": "l006",
+   "category": "قطار و اتوبوس",
+   "color": "#0b7285"
+  },
+  {
+   "id": 533,
+   "en": "Where is the bus terminal?",
+   "fa": "ترمینال اتوبوس کجاست؟",
+   "emoji": "🚆",
+   "topic": 0,
+   "lesson": "l006",
+   "category": "قطار و اتوبوس",
+   "color": "#0b7285"
+  },
+  {
+   "id": 534,
+   "en": "Which gate does the bus to Shiraz leave from?",
+   "fa": "اتوبوس شیراز از کدام درب حرکت می‌کند؟",
+   "emoji": "🚆",
+   "topic": 0,
+   "lesson": "l006",
+   "category": "قطار و اتوبوس",
+   "color": "#0b7285"
+  },
+  {
+   "id": 535,
+   "en": "When is the first bus in the morning?",
+   "fa": "اولین اتوبوس صبح چه ساعتی است؟",
+   "emoji": "🚆",
+   "topic": 0,
+   "lesson": "l006",
+   "category": "قطار و اتوبوس",
+   "color": "#0b7285"
+  },
+  {
+   "id": 536,
+   "en": "How often do buses leave for Tabriz?",
+   "fa": "اتوبوس‌های تبریز هر چند وقت حرکت می‌کنند؟",
+   "emoji": "🚆",
+   "topic": 0,
+   "lesson": "l006",
+   "category": "قطار و اتوبوس",
+   "color": "#0b7285"
+  },
+  {
+   "id": 537,
+   "en": "Is it a direct bus or does it stop?",
+   "fa": "اتوبوس مستقیم است یا توقف دارد؟",
+   "emoji": "🚆",
+   "topic": 0,
+   "lesson": "l006",
+   "category": "قطار و اتوبوس",
+   "color": "#0b7285"
+  },
+  {
+   "id": 538,
+   "en": "This bus has reclining seats.",
+   "fa": "این اتوبوس صندلی‌های تخت‌شو دارد.",
+   "emoji": "🚆",
+   "topic": 0,
+   "lesson": "l006",
+   "category": "قطار و اتوبوس",
+   "color": "#0b7285"
+  },
+  {
+   "id": 539,
+   "en": "My seat number is twelve.",
+   "fa": "شماره صندلی من دوازده است.",
+   "emoji": "🚆",
+   "topic": 0,
+   "lesson": "l006",
+   "category": "قطار و اتوبوس",
+   "color": "#0b7285"
+  },
+  {
+   "id": 540,
+   "en": "Excuse me, you are in my seat.",
+   "fa": "ببخشید، شما روی صندلی من نشسته‌اید.",
+   "emoji": "🚆",
+   "topic": 0,
+   "lesson": "l006",
+   "category": "قطار و اتوبوس",
+   "color": "#0b7285"
+  },
+  {
+   "id": 541,
+   "en": "May I put my bag under the seat?",
+   "fa": "می‌توانم کیفم را زیر صندلی بگذارم؟",
+   "emoji": "🚆",
+   "topic": 0,
+   "lesson": "l006",
+   "category": "قطار و اتوبوس",
+   "color": "#0b7285"
+  },
+  {
+   "id": 542,
+   "en": "The driver will announce each stop.",
+   "fa": "راننده هر ایستگاه را اعلام می‌کند.",
+   "emoji": "🚆",
+   "topic": 0,
+   "lesson": "l006",
+   "category": "قطار و اتوبوس",
+   "color": "#0b7285"
+  },
+  {
+   "id": 543,
+   "en": "Please keep your belongings with you.",
+   "fa": "لطفاً وسایلتان را همراه خود نگه دارید.",
+   "emoji": "🚆",
+   "topic": 0,
+   "lesson": "l006",
+   "category": "قطار و اتوبوس",
+   "color": "#0b7285"
+  },
+  {
+   "id": 544,
+   "en": "Keep an eye on your bag.",
+   "fa": "حواستان به کیفتان باشد.",
+   "emoji": "🚆",
+   "topic": 0,
+   "lesson": "l006",
+   "category": "قطار و اتوبوس",
+   "color": "#0b7285"
+  },
+  {
+   "id": 545,
+   "en": "Excuse me, is anyone sitting here?",
+   "fa": "ببخشید، اینجا کسی نشسته؟",
+   "emoji": "🚆",
+   "topic": 0,
+   "lesson": "l006",
+   "category": "قطار و اتوبوس",
+   "color": "#0b7285"
+  },
+  {
+   "id": 546,
+   "en": "I get carsick on long trips.",
+   "fa": "در سفرهای طولانی حالت تهوع ماشین می‌گیرم.",
+   "emoji": "🚆",
+   "topic": 0,
+   "lesson": "l006",
+   "category": "قطار و اتوبوس",
+   "color": "#0b7285"
+  },
+  {
+   "id": 547,
+   "en": "Could you open the window a little?",
+   "fa": "می‌توانید پنجره را کمی باز کنید؟",
+   "emoji": "🚆",
+   "topic": 0,
+   "lesson": "l006",
+   "category": "قطار و اتوبوس",
+   "color": "#0b7285"
+  },
+  {
+   "id": 548,
+   "en": "I'd like to sleep for a while.",
+   "fa": "می‌خواهم کمی بخوابم.",
+   "emoji": "🚆",
+   "topic": 0,
+   "lesson": "l006",
+   "category": "قطار و اتوبوس",
+   "color": "#0b7285"
+  },
+  {
+   "id": 549,
+   "en": "Could you wake me up at the next station?",
+   "fa": "می‌توانید در ایستگاه بعد بیدارم کنید؟",
+   "emoji": "🚆",
+   "topic": 0,
+   "lesson": "l006",
+   "category": "قطار و اتوبوس",
+   "color": "#0b7285"
+  },
+  {
+   "id": 550,
+   "en": "We are running two hours late.",
+   "fa": "دو ساعت تأخیر داریم.",
+   "emoji": "🚆",
+   "topic": 0,
+   "lesson": "l006",
+   "category": "قطار و اتوبوس",
+   "color": "#0b7285"
+  },
+  {
+   "id": 551,
+   "en": "There has been a technical problem.",
+   "fa": "مشکل فنی پیش آمده است.",
+   "emoji": "🚆",
+   "topic": 0,
+   "lesson": "l006",
+   "category": "قطار و اتوبوس",
+   "color": "#0b7285"
+  },
+  {
+   "id": 552,
+   "en": "The bus broke down.",
+   "fa": "اتوبوس خراب شد.",
+   "emoji": "🚆",
+   "topic": 0,
+   "lesson": "l006",
+   "category": "قطار و اتوبوس",
+   "color": "#0b7285"
+  },
+  {
+   "id": 553,
+   "en": "We are waiting for another bus.",
+   "fa": "منتظر اتوبوس دیگری هستیم.",
+   "emoji": "🚆",
+   "topic": 0,
+   "lesson": "l006",
+   "category": "قطار و اتوبوس",
+   "color": "#0b7285"
+  },
+  {
+   "id": 554,
+   "en": "The road is blocked by snow.",
+   "fa": "جاده با برف بسته شده است.",
+   "emoji": "🚆",
+   "topic": 0,
+   "lesson": "l006",
+   "category": "قطار و اتوبوس",
+   "color": "#0b7285"
+  },
+  {
+   "id": 555,
+   "en": "The train was cancelled because of the weather.",
+   "fa": "قطار به‌خاطر وضع هوا لغو شد.",
+   "emoji": "🚆",
+   "topic": 0,
+   "lesson": "l006",
+   "category": "قطار و اتوبوس",
+   "color": "#0b7285"
+  },
+  {
+   "id": 556,
+   "en": "Will I get my money back?",
+   "fa": "پولم برگردانده می‌شود؟",
+   "emoji": "🚆",
+   "topic": 0,
+   "lesson": "l006",
+   "category": "قطار و اتوبوس",
+   "color": "#0b7285"
+  },
+  {
+   "id": 557,
+   "en": "Can I change my ticket to a later train?",
+   "fa": "می‌توانم بلیتم را برای قطار دیرتر تغییر دهم؟",
+   "emoji": "🚆",
+   "topic": 0,
+   "lesson": "l006",
+   "category": "قطار و اتوبوس",
+   "color": "#0b7285"
+  },
+  {
+   "id": 558,
+   "en": "Is there a fee for changing the date?",
+   "fa": "برای تغییر تاریخ هزینه دارد؟",
+   "emoji": "🚆",
+   "topic": 0,
+   "lesson": "l006",
+   "category": "قطار و اتوبوس",
+   "color": "#0b7285"
+  },
+  {
+   "id": 559,
+   "en": "I'd like to cancel my ticket.",
+   "fa": "می‌خواهم بلیتم را کنسل کنم.",
+   "emoji": "🚆",
+   "topic": 0,
+   "lesson": "l006",
+   "category": "قطار و اتوبوس",
+   "color": "#0b7285"
+  },
+  {
+   "id": 560,
+   "en": "I missed the last bus.",
+   "fa": "آخرین اتوبوس را از دست دادم.",
+   "emoji": "🚆",
+   "topic": 0,
+   "lesson": "l006",
+   "category": "قطار و اتوبوس",
+   "color": "#0b7285"
+  },
+  {
+   "id": 561,
+   "en": "Is there a night bus?",
+   "fa": "اتوبوس شبانه هست؟",
+   "emoji": "🚆",
+   "topic": 0,
+   "lesson": "l006",
+   "category": "قطار و اتوبوس",
+   "color": "#0b7285"
+  },
+  {
+   "id": 562,
+   "en": "Where can I get a taxi from the station?",
+   "fa": "از ایستگاه کجا می‌توانم تاکسی بگیرم؟",
+   "emoji": "🚆",
+   "topic": 0,
+   "lesson": "l006",
+   "category": "قطار و اتوبوس",
+   "color": "#0b7285"
+  },
+  {
+   "id": 563,
+   "en": "Is there a bus from the bus station to the hotel?",
+   "fa": "از ترمینال به هتل اتوبوس هست؟",
+   "emoji": "🚆",
+   "topic": 0,
+   "lesson": "l006",
+   "category": "قطار و اتوبوس",
+   "color": "#0b7285"
+  },
+  {
+   "id": 564,
+   "en": "How do I get to the other bus station?",
+   "fa": "چطور به ترمینال دیگر بروم؟",
+   "emoji": "🚆",
+   "topic": 0,
+   "lesson": "l006",
+   "category": "قطار و اتوبوس",
+   "color": "#0b7285"
+  },
+  {
+   "id": 565,
+   "en": "Which station should I get off at?",
+   "fa": "در کدام ایستگاه پیاده شوم؟",
+   "emoji": "🚆",
+   "topic": 0,
+   "lesson": "l006",
+   "category": "قطار و اتوبوس",
+   "color": "#0b7285"
+  },
+  {
+   "id": 566,
+   "en": "We're approaching the station.",
+   "fa": "به ایستگاه نزدیک می‌شویم.",
+   "emoji": "🚆",
+   "topic": 0,
+   "lesson": "l006",
+   "category": "قطار و اتوبوس",
+   "color": "#0b7285"
+  },
+  {
+   "id": 567,
+   "en": "Please collect your luggage.",
+   "fa": "لطفاً چمدان‌هایتان را بردارید.",
+   "emoji": "🚆",
+   "topic": 0,
+   "lesson": "l006",
+   "category": "قطار و اتوبوس",
+   "color": "#0b7285"
+  },
+  {
+   "id": 568,
+   "en": "Make sure you don't leave anything behind.",
+   "fa": "مطمئن شوید چیزی جا نمی‌گذارید.",
+   "emoji": "🚆",
+   "topic": 0,
+   "lesson": "l006",
+   "category": "قطار و اتوبوس",
+   "color": "#0b7285"
+  },
+  {
+   "id": 569,
+   "en": "Thank you for travelling with us.",
+   "fa": "از اینکه با ما سفر کردید ممنونیم.",
+   "emoji": "🚆",
+   "topic": 0,
+   "lesson": "l006",
+   "category": "قطار و اتوبوس",
+   "color": "#0b7285"
+  },
+  {
+   "id": 570,
+   "en": "I'm travelling alone.",
+   "fa": "تنها سفر می‌کنم.",
+   "emoji": "🚆",
+   "topic": 0,
+   "lesson": "l006",
+   "category": "قطار و اتوبوس",
+   "color": "#0b7285"
+  },
+  {
+   "id": 571,
+   "en": "I'm travelling with a large group.",
+   "fa": "با یک گروه بزرگ سفر می‌کنم.",
+   "emoji": "🚆",
+   "topic": 0,
+   "lesson": "l006",
+   "category": "قطار و اتوبوس",
+   "color": "#0b7285"
+  },
+  {
+   "id": 572,
+   "en": "Do you offer a group discount?",
+   "fa": "برای گروه تخفیف دارید؟",
+   "emoji": "🚆",
+   "topic": 0,
+   "lesson": "l006",
+   "category": "قطار و اتوبوس",
+   "color": "#0b7285"
+  },
+  {
+   "id": 573,
+   "en": "Is there a discount for seniors?",
+   "fa": "برای سالمندان تخفیف هست؟",
+   "emoji": "🚆",
+   "topic": 0,
+   "lesson": "l006",
+   "category": "قطار و اتوبوس",
+   "color": "#0b7285"
+  },
+  {
+   "id": 574,
+   "en": "Children under five travel free.",
+   "fa": "کودکان زیر پنج سال رایگان سفر می‌کنند.",
+   "emoji": "🚆",
+   "topic": 0,
+   "lesson": "l006",
+   "category": "قطار و اتوبوس",
+   "color": "#0b7285"
+  },
+  {
+   "id": 575,
+   "en": "Please show your ID at the entrance.",
+   "fa": "لطفاً کارت شناسایی را در ورودی نشان دهید.",
+   "emoji": "🚆",
+   "topic": 0,
+   "lesson": "l006",
+   "category": "قطار و اتوبوس",
+   "color": "#0b7285"
+  },
+  {
+   "id": 576,
+   "en": "The ticket is valid for three months.",
+   "fa": "بلیت سه ماه اعتبار دارد.",
+   "emoji": "🚆",
+   "topic": 0,
+   "lesson": "l006",
+   "category": "قطار و اتوبوس",
+   "color": "#0b7285"
+  },
+  {
+   "id": 577,
+   "en": "This ticket is not refundable.",
+   "fa": "این بلیت قابل استرداد نیست.",
+   "emoji": "🚆",
+   "topic": 0,
+   "lesson": "l006",
+   "category": "قطار و اتوبوس",
+   "color": "#0b7285"
+  },
+  {
+   "id": 578,
+   "en": "Can I buy a ticket online?",
+   "fa": "می‌توانم بلیت را آنلاین بخرم؟",
+   "emoji": "🚆",
+   "topic": 0,
+   "lesson": "l006",
+   "category": "قطار و اتوبوس",
+   "color": "#0b7285"
+  },
+  {
+   "id": 579,
+   "en": "I booked through a travel agency.",
+   "fa": "از طریق آژانس مسافرتی رزرو کردم.",
+   "emoji": "🚆",
+   "topic": 0,
+   "lesson": "l006",
+   "category": "قطار و اتوبوس",
+   "color": "#0b7285"
+  },
+  {
+   "id": 580,
+   "en": "The agency gave me the wrong date.",
+   "fa": "آژانس تاریخ را اشتباه داد.",
+   "emoji": "🚆",
+   "topic": 0,
+   "lesson": "l006",
+   "category": "قطار و اتوبوس",
+   "color": "#0b7285"
+  },
+  {
+   "id": 581,
+   "en": "What is the quickest way to get to Yazd?",
+   "fa": "سریع‌ترین راه رسیدن به یزد چیست؟",
+   "emoji": "🚆",
+   "topic": 0,
+   "lesson": "l006",
+   "category": "قطار و اتوبوس",
+   "color": "#0b7285"
+  },
+  {
+   "id": 582,
+   "en": "Is it better to go by train or by bus?",
+   "fa": "بهتر است با قطار بروم یا با اتوبوس؟",
+   "emoji": "🚆",
+   "topic": 0,
+   "lesson": "l006",
+   "category": "قطار و اتوبوس",
+   "color": "#0b7285"
+  },
+  {
+   "id": 583,
+   "en": "The train is more comfortable than the bus.",
+   "fa": "قطار از اتوبوس راحت‌تر است.",
+   "emoji": "🚆",
+   "topic": 0,
+   "lesson": "l006",
+   "category": "قطار و اتوبوس",
+   "color": "#0b7285"
+  },
+  {
+   "id": 584,
+   "en": "The bus is cheaper but slower.",
+   "fa": "اتوبوس ارزان‌تر ولی کندتر است.",
+   "emoji": "🚆",
+   "topic": 0,
+   "lesson": "l006",
+   "category": "قطار و اتوبوس",
+   "color": "#0b7285"
+  },
+  {
+   "id": 585,
+   "en": "I prefer to travel by train.",
+   "fa": "ترجیح می‌دهم با قطار سفر کنم.",
+   "emoji": "🚆",
+   "topic": 0,
+   "lesson": "l006",
+   "category": "قطار و اتوبوس",
+   "color": "#0b7285"
+  },
+  {
+   "id": 586,
+   "en": "I like to watch the view from the window.",
+   "fa": "دوست دارم از پنجره بیرون را تماشا کنم.",
+   "emoji": "🚆",
+   "topic": 0,
+   "lesson": "l006",
+   "category": "قطار و اتوبوس",
+   "color": "#0b7285"
+  },
+  {
+   "id": 587,
+   "en": "The scenery is beautiful here.",
+   "fa": "منظره اینجا زیباست.",
+   "emoji": "🚆",
+   "topic": 0,
+   "lesson": "l006",
+   "category": "قطار و اتوبوس",
+   "color": "#0b7285"
+  },
+  {
+   "id": 588,
+   "en": "Could you take a photo of me by the window?",
+   "fa": "می‌توانید کنار پنجره از من عکس بگیرید؟",
+   "emoji": "🚆",
+   "topic": 0,
+   "lesson": "l006",
+   "category": "قطار و اتوبوس",
+   "color": "#0b7285"
+  },
+  {
+   "id": 589,
+   "en": "We are crossing the mountains.",
+   "fa": "داریم از کوه‌ها عبور می‌کنیم.",
+   "emoji": "🚆",
+   "topic": 0,
+   "lesson": "l006",
+   "category": "قطار و اتوبوس",
+   "color": "#0b7285"
+  },
+  {
+   "id": 590,
+   "en": "The conductor is checking the tickets.",
+   "fa": "مأمور قطار بلیت‌ها را بررسی می‌کند.",
+   "emoji": "🚆",
+   "topic": 0,
+   "lesson": "l006",
+   "category": "قطار و اتوبوس",
+   "color": "#0b7285"
+  },
+  {
+   "id": 591,
+   "en": "Excuse me, may I see your ticket?",
+   "fa": "ببخشید، می‌توانم بلیتتان را ببینم؟",
+   "emoji": "🚆",
+   "topic": 0,
+   "lesson": "l006",
+   "category": "قطار و اتوبوس",
+   "color": "#0b7285"
+  },
+  {
+   "id": 592,
+   "en": "Here is my ticket and my ID.",
+   "fa": "این بلیت و کارت شناسایی من است.",
+   "emoji": "🚆",
+   "topic": 0,
+   "lesson": "l006",
+   "category": "قطار و اتوبوس",
+   "color": "#0b7285"
+  },
+  {
+   "id": 593,
+   "en": "Is this carriage number five?",
+   "fa": "این واگن شماره پنج است؟",
+   "emoji": "🚆",
+   "topic": 0,
+   "lesson": "l006",
+   "category": "قطار و اتوبوس",
+   "color": "#0b7285"
+  },
+  {
+   "id": 594,
+   "en": "Is this the right train for Ahvaz?",
+   "fa": "این قطار درست اهواز است؟",
+   "emoji": "🚆",
+   "topic": 0,
+   "lesson": "l006",
+   "category": "قطار و اتوبوس",
+   "color": "#0b7285"
+  },
+  {
+   "id": 595,
+   "en": "What is the next stop?",
+   "fa": "ایستگاه بعدی کجاست؟",
+   "emoji": "🚆",
+   "topic": 0,
+   "lesson": "l006",
+   "category": "قطار و اتوبوس",
+   "color": "#0b7285"
+  },
+  {
+   "id": 596,
+   "en": "Where are we now on the route?",
+   "fa": "الان در مسیر کجا هستیم؟",
+   "emoji": "🚆",
+   "topic": 0,
+   "lesson": "l006",
+   "category": "قطار و اتوبوس",
+   "color": "#0b7285"
+  },
+  {
+   "id": 597,
+   "en": "How many hours until we arrive?",
+   "fa": "تا رسیدن چند ساعت مانده؟",
+   "emoji": "🚆",
+   "topic": 0,
+   "lesson": "l006",
+   "category": "قطار و اتوبوس",
+   "color": "#0b7285"
+  },
+  {
+   "id": 598,
+   "en": "I'll call you when I arrive.",
+   "fa": "وقتی رسیدم زنگ می‌زنم.",
+   "emoji": "🚆",
+   "topic": 0,
+   "lesson": "l006",
+   "category": "قطار و اتوبوس",
+   "color": "#0b7285"
+  },
+  {
+   "id": 599,
+   "en": "Someone is waiting for me at the station.",
+   "fa": "کسی در ایستگاه منتظر من است.",
+   "emoji": "🚆",
+   "topic": 0,
+   "lesson": "l006",
+   "category": "قطار و اتوبوس",
+   "color": "#0b7285"
+  },
+  {
+   "id": 600,
+   "en": "Safe travels, and see you soon!",
+   "fa": "سفر به‌خیر و به‌زودی می‌بینمت!",
+   "emoji": "🚆",
+   "topic": 0,
+   "lesson": "l006",
+   "category": "قطار و اتوبوس",
+   "color": "#0b7285"
+  }
+ ]
+}

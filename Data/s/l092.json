@@ -1,0 +1,115 @@
+{
+ "lesson": "l092",
+ "items": [
+  {
+   "id": 9101,
+   "en": "What time is it?",
+   "fa": "ساعت چند است؟",
+   "emoji": "⏰",
+   "topic": 4,
+   "lesson": "l092",
+   "category": "زمان و تاریخ",
+   "color": "#1e6bd6"
+  },
+  {
+   "id": 9102,
+   "en": "It is half past six.",
+   "fa": "ساعت شش و نیم است.",
+   "emoji": "⏰",
+   "topic": 4,
+   "lesson": "l092",
+   "category": "زمان و تاریخ",
+   "color": "#1e6bd6"
+  },
+  {
+   "id": 9103,
+   "en": "I wake up at seven.",
+   "fa": "ساعت هفت بیدار می‌شوم.",
+   "emoji": "⏰",
+   "topic": 4,
+   "lesson": "l092",
+   "category": "زمان و تاریخ",
+   "color": "#1e6bd6"
+  },
+  {
+   "id": 9104,
+   "en": "See you next week.",
+   "fa": "هفته بعد می‌بینمت.",
+   "emoji": "⏰",
+   "topic": 4,
+   "lesson": "l092",
+   "category": "زمان و تاریخ",
+   "color": "#1e6bd6"
+  },
+  {
+   "id": 9105,
+   "en": "Today is Monday.",
+   "fa": "امروز دوشنبه است.",
+   "emoji": "⏰",
+   "topic": 4,
+   "lesson": "l092",
+   "category": "زمان و تاریخ",
+   "color": "#1e6bd6"
+  },
+  {
+   "id": 9106,
+   "en": "I am free this evening.",
+   "fa": "امشب آزادم.",
+   "emoji": "⏰",
+   "topic": 4,
+   "lesson": "l092",
+   "category": "زمان و تاریخ",
+   "color": "#1e6bd6"
+  },
+  {
+   "id": 9107,
+   "en": "The shop opens at nine.",
+   "fa": "مغازه ساعت نه باز می‌شود.",
+   "emoji": "⏰",
+   "topic": 4,
+   "lesson": "l092",
+   "category": "زمان و تاریخ",
+   "color": "#1e6bd6"
+  },
+  {
+   "id": 9108,
+   "en": "I was born in spring.",
+   "fa": "من در بهار متولد شدم.",
+   "emoji": "⏰",
+   "topic": 4,
+   "lesson": "l092",
+   "category": "زمان و تاریخ",
+   "color": "#1e6bd6"
+  },
+  {
+   "id": 9109,
+   "en": "Wait a minute, please.",
+   "fa": "لطفاً یک دقیقه صبر کنید.",
+   "emoji": "⏰",
+   "topic": 4,
+   "lesson": "l092",
+   "category": "زمان و تاریخ",
+   "color": "#1e6bd6"
+  },
+  {
+   "id": 9110,
+   "en": "It is already late.",
+   "fa": "الان دیر شده است.",
+   "emoji": "⏰",
+   "topic": 4,
+   "lesson": "l092",
+   "category": "زمان و تاریخ",
+   "color": "#1e6bd6"
+  },
+  {
+   "id": 9111,
+   "en": "Winter is very cold here.",
+   "fa": "زمستان اینجا خیلی سرد است.",
+   "emoji": "⏰",
+   "topic": 4,
+   "lesson": "l092",
+   "category": "زمان و تاریخ",
+   "color": "#1e6bd6"
+  }
+ ]
+}
