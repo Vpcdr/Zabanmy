@@ -1,0 +1,1005 @@
+{
+ "lesson": "l012",
+ "items": [
+  {
+   "id": 1101,
+   "en": "We're going camping this weekend.",
+   "fa": "آخر هفته می‌رویم کمپینگ.",
+   "emoji": "⛺",
+   "topic": 0,
+   "lesson": "l012",
+   "category": "کوه و کمپینگ",
+   "color": "#0b7285"
+  },
+  {
+   "id": 1102,
+   "en": "Is there a campsite nearby?",
+   "fa": "نزدیک اینجا کمپ هست؟",
+   "emoji": "⛺",
+   "topic": 0,
+   "lesson": "l012",
+   "category": "کوه و کمپینگ",
+   "color": "#0b7285"
+  },
+  {
+   "id": 1103,
+   "en": "How much is a pitch for one night?",
+   "fa": "یک شب جا برای چادر چقدر است؟",
+   "emoji": "⛺",
+   "topic": 0,
+   "lesson": "l012",
+   "category": "کوه و کمپینگ",
+   "color": "#0b7285"
+  },
+  {
+   "id": 1104,
+   "en": "Do you have any free pitches?",
+   "fa": "جای خالی برای چادر دارید؟",
+   "emoji": "⛺",
+   "topic": 0,
+   "lesson": "l012",
+   "category": "کوه و کمپینگ",
+   "color": "#0b7285"
+  },
+  {
+   "id": 1105,
+   "en": "We'd like a spot near the water.",
+   "fa": "یک جای نزدیک آب می‌خواهیم.",
+   "emoji": "⛺",
+   "topic": 0,
+   "lesson": "l012",
+   "category": "کوه و کمپینگ",
+   "color": "#0b7285"
+  },
+  {
+   "id": 1106,
+   "en": "Where can we pitch the tent?",
+   "fa": "چادر را کجا بزنیم؟",
+   "emoji": "⛺",
+   "topic": 0,
+   "lesson": "l012",
+   "category": "کوه و کمپینگ",
+   "color": "#0b7285"
+  },
+  {
+   "id": 1107,
+   "en": "Can you help me put up the tent?",
+   "fa": "می‌توانید در برپا کردن چادر کمکم کنید؟",
+   "emoji": "⛺",
+   "topic": 0,
+   "lesson": "l012",
+   "category": "کوه و کمپینگ",
+   "color": "#0b7285"
+  },
+  {
+   "id": 1108,
+   "en": "Hammer the pegs into the ground.",
+   "fa": "میخ‌ها را در زمین بکوبید.",
+   "emoji": "⛺",
+   "topic": 0,
+   "lesson": "l012",
+   "category": "کوه و کمپینگ",
+   "color": "#0b7285"
+  },
+  {
+   "id": 1109,
+   "en": "The tent is waterproof.",
+   "fa": "چادر ضدآب است.",
+   "emoji": "⛺",
+   "topic": 0,
+   "lesson": "l012",
+   "category": "کوه و کمپینگ",
+   "color": "#0b7285"
+  },
+  {
+   "id": 1110,
+   "en": "We need a bigger tent.",
+   "fa": "چادر بزرگ‌تری لازم داریم.",
+   "emoji": "⛺",
+   "topic": 0,
+   "lesson": "l012",
+   "category": "کوه و کمپینگ",
+   "color": "#0b7285"
+  },
+  {
+   "id": 1111,
+   "en": "Is there a toilet block on the site?",
+   "fa": "در محل سرویس بهداشتی هست؟",
+   "emoji": "⛺",
+   "topic": 0,
+   "lesson": "l012",
+   "category": "کوه و کمپینگ",
+   "color": "#0b7285"
+  },
+  {
+   "id": 1112,
+   "en": "Are there hot showers?",
+   "fa": "دوش آب گرم دارد؟",
+   "emoji": "⛺",
+   "topic": 0,
+   "lesson": "l012",
+   "category": "کوه و کمپینگ",
+   "color": "#0b7285"
+  },
+  {
+   "id": 1113,
+   "en": "Where can I get drinking water?",
+   "fa": "آب آشامیدنی را از کجا بگیرم؟",
+   "emoji": "⛺",
+   "topic": 0,
+   "lesson": "l012",
+   "category": "کوه و کمپینگ",
+   "color": "#0b7285"
+  },
+  {
+   "id": 1114,
+   "en": "Is there electricity on site?",
+   "fa": "برق دارد؟",
+   "emoji": "⛺",
+   "topic": 0,
+   "lesson": "l012",
+   "category": "کوه و کمپینگ",
+   "color": "#0b7285"
+  },
+  {
+   "id": 1115,
+   "en": "Where can I charge my phone?",
+   "fa": "کجا می‌توانم گوشی‌ام را شارژ کنم؟",
+   "emoji": "⛺",
+   "topic": 0,
+   "lesson": "l012",
+   "category": "کوه و کمپینگ",
+   "color": "#0b7285"
+  },
+  {
+   "id": 1116,
+   "en": "Quiet hours start at ten p.m.",
+   "fa": "ساعات سکوت از ده شب شروع می‌شود.",
+   "emoji": "⛺",
+   "topic": 0,
+   "lesson": "l012",
+   "category": "کوه و کمپینگ",
+   "color": "#0b7285"
+  },
+  {
+   "id": 1117,
+   "en": "Where do we put the rubbish?",
+   "fa": "زباله را کجا بریزیم؟",
+   "emoji": "⛺",
+   "topic": 0,
+   "lesson": "l012",
+   "category": "کوه و کمپینگ",
+   "color": "#0b7285"
+  },
+  {
+   "id": 1118,
+   "en": "Can we make a campfire?",
+   "fa": "می‌توانیم آتش کمپ روشن کنیم؟",
+   "emoji": "⛺",
+   "topic": 0,
+   "lesson": "l012",
+   "category": "کوه و کمپینگ",
+   "color": "#0b7285"
+  },
+  {
+   "id": 1119,
+   "en": "Where can I find firewood?",
+   "fa": "هیزم را از کجا بیاورم؟",
+   "emoji": "⛺",
+   "topic": 0,
+   "lesson": "l012",
+   "category": "کوه و کمپینگ",
+   "color": "#0b7285"
+  },
+  {
+   "id": 1120,
+   "en": "Be careful with the fire.",
+   "fa": "مراقب آتش باشید.",
+   "emoji": "⛺",
+   "topic": 0,
+   "lesson": "l012",
+   "category": "کوه و کمپینگ",
+   "color": "#0b7285"
+  },
+  {
+   "id": 1121,
+   "en": "Put out the fire before you sleep.",
+   "fa": "قبل از خواب آتش را خاموش کنید.",
+   "emoji": "⛺",
+   "topic": 0,
+   "lesson": "l012",
+   "category": "کوه و کمپینگ",
+   "color": "#0b7285"
+  },
+  {
+   "id": 1122,
+   "en": "Let's cook dinner on the camping stove.",
+   "fa": "بیا شام را روی چراغ‌گاز کمپینگ بپزیم.",
+   "emoji": "⛺",
+   "topic": 0,
+   "lesson": "l012",
+   "category": "کوه و کمپینگ",
+   "color": "#0b7285"
+  },
+  {
+   "id": 1123,
+   "en": "We ran out of gas.",
+   "fa": "گازمان تمام شد.",
+   "emoji": "⛺",
+   "topic": 0,
+   "lesson": "l012",
+   "category": "کوه و کمپینگ",
+   "color": "#0b7285"
+  },
+  {
+   "id": 1124,
+   "en": "Pass me the matches, please.",
+   "fa": "لطفاً کبریت را بدهید.",
+   "emoji": "⛺",
+   "topic": 0,
+   "lesson": "l012",
+   "category": "کوه و کمپینگ",
+   "color": "#0b7285"
+  },
+  {
+   "id": 1125,
+   "en": "Do you have a torch?",
+   "fa": "چراغ‌قوه دارید؟",
+   "emoji": "⛺",
+   "topic": 0,
+   "lesson": "l012",
+   "category": "کوه و کمپینگ",
+   "color": "#0b7285"
+  },
+  {
+   "id": 1126,
+   "en": "The batteries are dead.",
+   "fa": "باتری‌ها خالی‌اند.",
+   "emoji": "⛺",
+   "topic": 0,
+   "lesson": "l012",
+   "category": "کوه و کمپینگ",
+   "color": "#0b7285"
+  },
+  {
+   "id": 1127,
+   "en": "It gets very cold at night.",
+   "fa": "شب‌ها خیلی سرد می‌شود.",
+   "emoji": "⛺",
+   "topic": 0,
+   "lesson": "l012",
+   "category": "کوه و کمپینگ",
+   "color": "#0b7285"
+  },
+  {
+   "id": 1128,
+   "en": "I need a warmer sleeping bag.",
+   "fa": "کیسه‌خواب گرم‌تری لازم دارم.",
+   "emoji": "⛺",
+   "topic": 0,
+   "lesson": "l012",
+   "category": "کوه و کمپینگ",
+   "color": "#0b7285"
+  },
+  {
+   "id": 1129,
+   "en": "I brought a sleeping mat.",
+   "fa": "زیرانداز خواب آورده‌ام.",
+   "emoji": "⛺",
+   "topic": 0,
+   "lesson": "l012",
+   "category": "کوه و کمپینگ",
+   "color": "#0b7285"
+  },
+  {
+   "id": 1130,
+   "en": "I didn't sleep well last night.",
+   "fa": "دیشب خوب نخوابیدم.",
+   "emoji": "⛺",
+   "topic": 0,
+   "lesson": "l012",
+   "category": "کوه و کمپینگ",
+   "color": "#0b7285"
+  },
+  {
+   "id": 1131,
+   "en": "We heard strange noises outside.",
+   "fa": "بیرون صداهای عجیبی شنیدیم.",
+   "emoji": "⛺",
+   "topic": 0,
+   "lesson": "l012",
+   "category": "کوه و کمپینگ",
+   "color": "#0b7285"
+  },
+  {
+   "id": 1132,
+   "en": "Let's tell stories around the fire.",
+   "fa": "بیا دور آتش قصه بگوییم.",
+   "emoji": "⛺",
+   "topic": 0,
+   "lesson": "l012",
+   "category": "کوه و کمپینگ",
+   "color": "#0b7285"
+  },
+  {
+   "id": 1133,
+   "en": "Look at all the stars!",
+   "fa": "ستاره‌های بی‌شمار را ببین!",
+   "emoji": "⛺",
+   "topic": 0,
+   "lesson": "l012",
+   "category": "کوه و کمپینگ",
+   "color": "#0b7285"
+  },
+  {
+   "id": 1134,
+   "en": "Let's go hiking tomorrow.",
+   "fa": "بیا فردا کوهپیمایی کنیم.",
+   "emoji": "⛺",
+   "topic": 0,
+   "lesson": "l012",
+   "category": "کوه و کمپینگ",
+   "color": "#0b7285"
+  },
+  {
+   "id": 1135,
+   "en": "Which trail should we take?",
+   "fa": "کدام مسیر را برویم؟",
+   "emoji": "⛺",
+   "topic": 0,
+   "lesson": "l012",
+   "category": "کوه و کمپینگ",
+   "color": "#0b7285"
+  },
+  {
+   "id": 1136,
+   "en": "How long is the hike?",
+   "fa": "این پیاده‌روی چقدر طول می‌کشد؟",
+   "emoji": "⛺",
+   "topic": 0,
+   "lesson": "l012",
+   "category": "کوه و کمپینگ",
+   "color": "#0b7285"
+  },
+  {
+   "id": 1137,
+   "en": "It's a five-hour hike.",
+   "fa": "پیاده‌روی پنج‌ساعته است.",
+   "emoji": "⛺",
+   "topic": 0,
+   "lesson": "l012",
+   "category": "کوه و کمپینگ",
+   "color": "#0b7285"
+  },
+  {
+   "id": 1138,
+   "en": "Is the trail difficult?",
+   "fa": "مسیر سخت است؟",
+   "emoji": "⛺",
+   "topic": 0,
+   "lesson": "l012",
+   "category": "کوه و کمپینگ",
+   "color": "#0b7285"
+  },
+  {
+   "id": 1139,
+   "en": "It's suitable for beginners.",
+   "fa": "برای مبتدی‌ها مناسب است.",
+   "emoji": "⛺",
+   "topic": 0,
+   "lesson": "l012",
+   "category": "کوه و کمپینگ",
+   "color": "#0b7285"
+  },
+  {
+   "id": 1140,
+   "en": "It's a steep climb.",
+   "fa": "سربالایی تندی است.",
+   "emoji": "⛺",
+   "topic": 0,
+   "lesson": "l012",
+   "category": "کوه و کمپینگ",
+   "color": "#0b7285"
+  },
+  {
+   "id": 1141,
+   "en": "How high is the mountain?",
+   "fa": "ارتفاع کوه چقدر است؟",
+   "emoji": "⛺",
+   "topic": 0,
+   "lesson": "l012",
+   "category": "کوه و کمپینگ",
+   "color": "#0b7285"
+  },
+  {
+   "id": 1142,
+   "en": "It's three thousand metres above sea level.",
+   "fa": "سه هزار متر از سطح دریا بالاتر است.",
+   "emoji": "⛺",
+   "topic": 0,
+   "lesson": "l012",
+   "category": "کوه و کمپینگ",
+   "color": "#0b7285"
+  },
+  {
+   "id": 1143,
+   "en": "Do you have a map of the trails?",
+   "fa": "نقشه مسیرها را دارید؟",
+   "emoji": "⛺",
+   "topic": 0,
+   "lesson": "l012",
+   "category": "کوه و کمپینگ",
+   "color": "#0b7285"
+  },
+  {
+   "id": 1144,
+   "en": "Let's check the weather forecast.",
+   "fa": "بیا پیش‌بینی هوا را ببینیم.",
+   "emoji": "⛺",
+   "topic": 0,
+   "lesson": "l012",
+   "category": "کوه و کمپینگ",
+   "color": "#0b7285"
+  },
+  {
+   "id": 1145,
+   "en": "The weather may change quickly in the mountains.",
+   "fa": "هوا در کوهستان ممکن است سریع عوض شود.",
+   "emoji": "⛺",
+   "topic": 0,
+   "lesson": "l012",
+   "category": "کوه و کمپینگ",
+   "color": "#0b7285"
+  },
+  {
+   "id": 1146,
+   "en": "Take a waterproof jacket.",
+   "fa": "یک کاپشن ضدآب بردار.",
+   "emoji": "⛺",
+   "topic": 0,
+   "lesson": "l012",
+   "category": "کوه و کمپینگ",
+   "color": "#0b7285"
+  },
+  {
+   "id": 1147,
+   "en": "Wear sturdy boots.",
+   "fa": "پوتین محکم بپوش.",
+   "emoji": "⛺",
+   "topic": 0,
+   "lesson": "l012",
+   "category": "کوه و کمپینگ",
+   "color": "#0b7285"
+  },
+  {
+   "id": 1148,
+   "en": "Bring plenty of water.",
+   "fa": "آب کافی همراه بردار.",
+   "emoji": "⛺",
+   "topic": 0,
+   "lesson": "l012",
+   "category": "کوه و کمپینگ",
+   "color": "#0b7285"
+  },
+  {
+   "id": 1149,
+   "en": "Don't forget the first aid kit.",
+   "fa": "کیت کمک‌های اولیه را فراموش نکن.",
+   "emoji": "⛺",
+   "topic": 0,
+   "lesson": "l012",
+   "category": "کوه و کمپینگ",
+   "color": "#0b7285"
+  },
+  {
+   "id": 1150,
+   "en": "I packed some energy bars.",
+   "fa": "چند تا انرژی‌بار گذاشته‌ام.",
+   "emoji": "⛺",
+   "topic": 0,
+   "lesson": "l012",
+   "category": "کوه و کمپینگ",
+   "color": "#0b7285"
+  },
+  {
+   "id": 1151,
+   "en": "Let's set off early in the morning.",
+   "fa": "بیا صبح زود راه بیفتیم.",
+   "emoji": "⛺",
+   "topic": 0,
+   "lesson": "l012",
+   "category": "کوه و کمپینگ",
+   "color": "#0b7285"
+  },
+  {
+   "id": 1152,
+   "en": "We should be back before dark.",
+   "fa": "باید قبل از تاریکی برگردیم.",
+   "emoji": "⛺",
+   "topic": 0,
+   "lesson": "l012",
+   "category": "کوه و کمپینگ",
+   "color": "#0b7285"
+  },
+  {
+   "id": 1153,
+   "en": "Let's stay together.",
+   "fa": "با هم بمانیم.",
+   "emoji": "⛺",
+   "topic": 0,
+   "lesson": "l012",
+   "category": "کوه و کمپینگ",
+   "color": "#0b7285"
+  },
+  {
+   "id": 1154,
+   "en": "Wait for me, please.",
+   "fa": "لطفاً منتظر من بمانید.",
+   "emoji": "⛺",
+   "topic": 0,
+   "lesson": "l012",
+   "category": "کوه و کمپینگ",
+   "color": "#0b7285"
+  },
+  {
+   "id": 1155,
+   "en": "Slow down, I can't keep up.",
+   "fa": "آهسته‌تر، نمی‌توانم همراهی کنم.",
+   "emoji": "⛺",
+   "topic": 0,
+   "lesson": "l012",
+   "category": "کوه و کمپینگ",
+   "color": "#0b7285"
+  },
+  {
+   "id": 1156,
+   "en": "I need to catch my breath.",
+   "fa": "باید نفس تازه کنم.",
+   "emoji": "⛺",
+   "topic": 0,
+   "lesson": "l012",
+   "category": "کوه و کمپینگ",
+   "color": "#0b7285"
+  },
+  {
+   "id": 1157,
+   "en": "Let's take a short break.",
+   "fa": "بیا یک استراحت کوتاه کنیم.",
+   "emoji": "⛺",
+   "topic": 0,
+   "lesson": "l012",
+   "category": "کوه و کمپینگ",
+   "color": "#0b7285"
+  },
+  {
+   "id": 1158,
+   "en": "My backpack is too heavy.",
+   "fa": "کوله‌پشتی‌ام خیلی سنگین است.",
+   "emoji": "⛺",
+   "topic": 0,
+   "lesson": "l012",
+   "category": "کوه و کمپینگ",
+   "color": "#0b7285"
+  },
+  {
+   "id": 1159,
+   "en": "Could you carry this for me?",
+   "fa": "می‌توانید این را برایم بیاورید؟",
+   "emoji": "⛺",
+   "topic": 0,
+   "lesson": "l012",
+   "category": "کوه و کمپینگ",
+   "color": "#0b7285"
+  },
+  {
+   "id": 1160,
+   "en": "I have a blister on my heel.",
+   "fa": "روی پاشنه‌ام تاول زده است.",
+   "emoji": "⛺",
+   "topic": 0,
+   "lesson": "l012",
+   "category": "کوه و کمپینگ",
+   "color": "#0b7285"
+  },
+  {
+   "id": 1161,
+   "en": "My legs are aching.",
+   "fa": "پاهایم درد می‌کند.",
+   "emoji": "⛺",
+   "topic": 0,
+   "lesson": "l012",
+   "category": "کوه و کمپینگ",
+   "color": "#0b7285"
+  },
+  {
+   "id": 1162,
+   "en": "We're almost at the top.",
+   "fa": "تقریباً به قله رسیده‌ایم.",
+   "emoji": "⛺",
+   "topic": 0,
+   "lesson": "l012",
+   "category": "کوه و کمپینگ",
+   "color": "#0b7285"
+  },
+  {
+   "id": 1163,
+   "en": "We reached the summit!",
+   "fa": "به قله رسیدیم!",
+   "emoji": "⛺",
+   "topic": 0,
+   "lesson": "l012",
+   "category": "کوه و کمپینگ",
+   "color": "#0b7285"
+  },
+  {
+   "id": 1164,
+   "en": "The view from the summit is breathtaking.",
+   "fa": "منظره از قله نفس‌گیر است.",
+   "emoji": "⛺",
+   "topic": 0,
+   "lesson": "l012",
+   "category": "کوه و کمپینگ",
+   "color": "#0b7285"
+  },
+  {
+   "id": 1165,
+   "en": "I can see the whole valley.",
+   "fa": "کل دره را می‌بینم.",
+   "emoji": "⛺",
+   "topic": 0,
+   "lesson": "l012",
+   "category": "کوه و کمپینگ",
+   "color": "#0b7285"
+  },
+  {
+   "id": 1166,
+   "en": "The air is thin up here.",
+   "fa": "هوا اینجا رقیق است.",
+   "emoji": "⛺",
+   "topic": 0,
+   "lesson": "l012",
+   "category": "کوه و کمپینگ",
+   "color": "#0b7285"
+  },
+  {
+   "id": 1167,
+   "en": "I feel a little dizzy.",
+   "fa": "کمی سرگیجه دارم.",
+   "emoji": "⛺",
+   "topic": 0,
+   "lesson": "l012",
+   "category": "کوه و کمپینگ",
+   "color": "#0b7285"
+  },
+  {
+   "id": 1168,
+   "en": "Let's take a group photo at the top.",
+   "fa": "بیا بالای قله عکس گروهی بگیریم.",
+   "emoji": "⛺",
+   "topic": 0,
+   "lesson": "l012",
+   "category": "کوه و کمپینگ",
+   "color": "#0b7285"
+  },
+  {
+   "id": 1169,
+   "en": "Is there a mountain hut nearby?",
+   "fa": "نزدیک اینجا پناهگاه کوهستان هست؟",
+   "emoji": "⛺",
+   "topic": 0,
+   "lesson": "l012",
+   "category": "کوه و کمپینگ",
+   "color": "#0b7285"
+  },
+  {
+   "id": 1170,
+   "en": "We can stay the night at the hut.",
+   "fa": "می‌توانیم شب را در پناهگاه بمانیم.",
+   "emoji": "⛺",
+   "topic": 0,
+   "lesson": "l012",
+   "category": "کوه و کمپینگ",
+   "color": "#0b7285"
+  },
+  {
+   "id": 1171,
+   "en": "Is there a guide for this route?",
+   "fa": "برای این مسیر راهنما هست؟",
+   "emoji": "⛺",
+   "topic": 0,
+   "lesson": "l012",
+   "category": "کوه و کمپینگ",
+   "color": "#0b7285"
+  },
+  {
+   "id": 1172,
+   "en": "Do we need a permit?",
+   "fa": "مجوز لازم داریم؟",
+   "emoji": "⛺",
+   "topic": 0,
+   "lesson": "l012",
+   "category": "کوه و کمپینگ",
+   "color": "#0b7285"
+  },
+  {
+   "id": 1173,
+   "en": "It's too dangerous to continue.",
+   "fa": "ادامه دادن خیلی خطرناک است.",
+   "emoji": "⛺",
+   "topic": 0,
+   "lesson": "l012",
+   "category": "کوه و کمپینگ",
+   "color": "#0b7285"
+  },
+  {
+   "id": 1174,
+   "en": "The path is slippery after the rain.",
+   "fa": "مسیر بعد از باران لغزنده است.",
+   "emoji": "⛺",
+   "topic": 0,
+   "lesson": "l012",
+   "category": "کوه و کمپینگ",
+   "color": "#0b7285"
+  },
+  {
+   "id": 1175,
+   "en": "There's snow on the path.",
+   "fa": "روی مسیر برف است.",
+   "emoji": "⛺",
+   "topic": 0,
+   "lesson": "l012",
+   "category": "کوه و کمپینگ",
+   "color": "#0b7285"
+  },
+  {
+   "id": 1176,
+   "en": "Watch your step.",
+   "fa": "مراقب قدم‌هایتان باشید.",
+   "emoji": "⛺",
+   "topic": 0,
+   "lesson": "l012",
+   "category": "کوه و کمپینگ",
+   "color": "#0b7285"
+  },
+  {
+   "id": 1177,
+   "en": "Let's turn back.",
+   "fa": "برگردیم.",
+   "emoji": "⛺",
+   "topic": 0,
+   "lesson": "l012",
+   "category": "کوه و کمپینگ",
+   "color": "#0b7285"
+  },
+  {
+   "id": 1178,
+   "en": "I think we've lost the trail.",
+   "fa": "فکر می‌کنم مسیر را گم کرده‌ایم.",
+   "emoji": "⛺",
+   "topic": 0,
+   "lesson": "l012",
+   "category": "کوه و کمپینگ",
+   "color": "#0b7285"
+  },
+  {
+   "id": 1179,
+   "en": "Let's check the compass.",
+   "fa": "بیا قطب‌نما را ببینیم.",
+   "emoji": "⛺",
+   "topic": 0,
+   "lesson": "l012",
+   "category": "کوه و کمپینگ",
+   "color": "#0b7285"
+  },
+  {
+   "id": 1180,
+   "en": "My phone has no signal.",
+   "fa": "گوشی‌ام آنتن ندارد.",
+   "emoji": "⛺",
+   "topic": 0,
+   "lesson": "l012",
+   "category": "کوه و کمپینگ",
+   "color": "#0b7285"
+  },
+  {
+   "id": 1181,
+   "en": "We need to call for help.",
+   "fa": "باید کمک بخواهیم.",
+   "emoji": "⛺",
+   "topic": 0,
+   "lesson": "l012",
+   "category": "کوه و کمپینگ",
+   "color": "#0b7285"
+  },
+  {
+   "id": 1182,
+   "en": "Someone has twisted an ankle.",
+   "fa": "یک نفر مچ پایش پیچ خورده است.",
+   "emoji": "⛺",
+   "topic": 0,
+   "lesson": "l012",
+   "category": "کوه و کمپینگ",
+   "color": "#0b7285"
+  },
+  {
+   "id": 1183,
+   "en": "Please call the mountain rescue.",
+   "fa": "لطفاً به امداد کوهستان زنگ بزنید.",
+   "emoji": "⛺",
+   "topic": 0,
+   "lesson": "l012",
+   "category": "کوه و کمپینگ",
+   "color": "#0b7285"
+  },
+  {
+   "id": 1184,
+   "en": "We saw a mountain goat.",
+   "fa": "یک بز کوهی دیدیم.",
+   "emoji": "⛺",
+   "topic": 0,
+   "lesson": "l012",
+   "category": "کوه و کمپینگ",
+   "color": "#0b7285"
+  },
+  {
+   "id": 1185,
+   "en": "We crossed a rocky stream.",
+   "fa": "از یک جویبار سنگلاخی گذشتیم.",
+   "emoji": "⛺",
+   "topic": 0,
+   "lesson": "l012",
+   "category": "کوه و کمپینگ",
+   "color": "#0b7285"
+  },
+  {
+   "id": 1186,
+   "en": "The valley is covered in wildflowers.",
+   "fa": "دره پر از گل‌های وحشی است.",
+   "emoji": "⛺",
+   "topic": 0,
+   "lesson": "l012",
+   "category": "کوه و کمپینگ",
+   "color": "#0b7285"
+  },
+  {
+   "id": 1187,
+   "en": "The sunrise from the mountain was unforgettable.",
+   "fa": "طلوع آفتاب از کوه فراموش‌نشدنی بود.",
+   "emoji": "⛺",
+   "topic": 0,
+   "lesson": "l012",
+   "category": "کوه و کمپینگ",
+   "color": "#0b7285"
+  },
+  {
+   "id": 1188,
+   "en": "We cooked noodles on the stove.",
+   "fa": "روی چراغ‌گاز نودل پختیم.",
+   "emoji": "⛺",
+   "topic": 0,
+   "lesson": "l012",
+   "category": "کوه و کمپینگ",
+   "color": "#0b7285"
+  },
+  {
+   "id": 1189,
+   "en": "Hot tea tastes wonderful outdoors.",
+   "fa": "چای داغ در طبیعت طعم فوق‌العاده‌ای دارد.",
+   "emoji": "⛺",
+   "topic": 0,
+   "lesson": "l012",
+   "category": "کوه و کمپینگ",
+   "color": "#0b7285"
+  },
+  {
+   "id": 1190,
+   "en": "Let's pack up the tent.",
+   "fa": "بیا چادر را جمع کنیم.",
+   "emoji": "⛺",
+   "topic": 0,
+   "lesson": "l012",
+   "category": "کوه و کمپینگ",
+   "color": "#0b7285"
+  },
+  {
+   "id": 1191,
+   "en": "Please take all your rubbish with you.",
+   "fa": "لطفاً همه زباله‌هایتان را با خود ببرید.",
+   "emoji": "⛺",
+   "topic": 0,
+   "lesson": "l012",
+   "category": "کوه و کمپینگ",
+   "color": "#0b7285"
+  },
+  {
+   "id": 1192,
+   "en": "Leave the site as you found it.",
+   "fa": "محل را همان‌طور که دیدید رها کنید.",
+   "emoji": "⛺",
+   "topic": 0,
+   "lesson": "l012",
+   "category": "کوه و کمپینگ",
+   "color": "#0b7285"
+  },
+  {
+   "id": 1193,
+   "en": "We had a fantastic weekend.",
+   "fa": "آخر هفته فوق‌العاده‌ای داشتیم.",
+   "emoji": "⛺",
+   "topic": 0,
+   "lesson": "l012",
+   "category": "کوه و کمپینگ",
+   "color": "#0b7285"
+  },
+  {
+   "id": 1194,
+   "en": "I'm exhausted but happy.",
+   "fa": "خسته‌ام ولی خوشحال.",
+   "emoji": "⛺",
+   "topic": 0,
+   "lesson": "l012",
+   "category": "کوه و کمپینگ",
+   "color": "#0b7285"
+  },
+  {
+   "id": 1195,
+   "en": "I'll sleep like a log tonight.",
+   "fa": "امشب مثل سنگ می‌خوابم.",
+   "emoji": "⛺",
+   "topic": 0,
+   "lesson": "l012",
+   "category": "کوه و کمپینگ",
+   "color": "#0b7285"
+  },
+  {
+   "id": 1196,
+   "en": "My boots are covered in mud.",
+   "fa": "پوتین‌هایم پر از گل است.",
+   "emoji": "⛺",
+   "topic": 0,
+   "lesson": "l012",
+   "category": "کوه و کمپینگ",
+   "color": "#0b7285"
+  },
+  {
+   "id": 1197,
+   "en": "I need a hot shower.",
+   "fa": "یک دوش آب گرم لازم دارم.",
+   "emoji": "⛺",
+   "topic": 0,
+   "lesson": "l012",
+   "category": "کوه و کمپینگ",
+   "color": "#0b7285"
+  },
+  {
+   "id": 1198,
+   "en": "We should do this more often.",
+   "fa": "باید بیشتر این کار را بکنیم.",
+   "emoji": "⛺",
+   "topic": 0,
+   "lesson": "l012",
+   "category": "کوه و کمپینگ",
+   "color": "#0b7285"
+  },
+  {
+   "id": 1199,
+   "en": "Next time, let's climb a higher mountain.",
+   "fa": "دفعه بعد از کوه بلندتری بالا برویم.",
+   "emoji": "⛺",
+   "topic": 0,
+   "lesson": "l012",
+   "category": "کوه و کمپینگ",
+   "color": "#0b7285"
+  },
+  {
+   "id": 1200,
+   "en": "Thanks for the great adventure!",
+   "fa": "بابت ماجراجویی عالی ممنون!",
+   "emoji": "⛺",
+   "topic": 0,
+   "lesson": "l012",
+   "category": "کوه و کمپینگ",
+   "color": "#0b7285"
+  }
+ ]
+}

@@ -1,0 +1,1005 @@
+{
+ "lesson": "l004",
+ "items": [
+  {
+   "id": 301,
+   "en": "Where is the train station?",
+   "fa": "ایستگاه قطار کجاست؟",
+   "emoji": "🧭",
+   "topic": 0,
+   "lesson": "l004",
+   "category": "آدرس‌پرسی و حمل‌ونقل",
+   "color": "#0b7285"
+  },
+  {
+   "id": 302,
+   "en": "I want a ticket to Shiraz.",
+   "fa": "یک بلیت به شیراز می‌خواهم.",
+   "emoji": "🧭",
+   "topic": 0,
+   "lesson": "l004",
+   "category": "آدرس‌پرسی و حمل‌ونقل",
+   "color": "#0b7285"
+  },
+  {
+   "id": 303,
+   "en": "How far is the airport?",
+   "fa": "فرودگاه چقدر دور است؟",
+   "emoji": "🧭",
+   "topic": 0,
+   "lesson": "l004",
+   "category": "آدرس‌پرسی و حمل‌ونقل",
+   "color": "#0b7285"
+  },
+  {
+   "id": 304,
+   "en": "I have a reservation.",
+   "fa": "من رزرو دارم.",
+   "emoji": "🧭",
+   "topic": 0,
+   "lesson": "l004",
+   "category": "آدرس‌پرسی و حمل‌ونقل",
+   "color": "#0b7285"
+  },
+  {
+   "id": 305,
+   "en": "Turn left at the corner.",
+   "fa": "سر چهارراه به چپ بپیچید.",
+   "emoji": "🧭",
+   "topic": 0,
+   "lesson": "l004",
+   "category": "آدرس‌پرسی و حمل‌ونقل",
+   "color": "#0b7285"
+  },
+  {
+   "id": 306,
+   "en": "Is this seat free?",
+   "fa": "این صندلی خالی است؟",
+   "emoji": "🧭",
+   "topic": 0,
+   "lesson": "l004",
+   "category": "آدرس‌پرسی و حمل‌ونقل",
+   "color": "#0b7285"
+  },
+  {
+   "id": 307,
+   "en": "My flight is delayed.",
+   "fa": "پرواز من تأخیر دارد.",
+   "emoji": "🧭",
+   "topic": 0,
+   "lesson": "l004",
+   "category": "آدرس‌پرسی و حمل‌ونقل",
+   "color": "#0b7285"
+  },
+  {
+   "id": 308,
+   "en": "I lost my passport.",
+   "fa": "پاسپورتم را گم کرده‌ام.",
+   "emoji": "🧭",
+   "topic": 0,
+   "lesson": "l004",
+   "category": "آدرس‌پرسی و حمل‌ونقل",
+   "color": "#0b7285"
+  },
+  {
+   "id": 309,
+   "en": "Can you take a photo of us?",
+   "fa": "می‌شود از ما عکس بگیرید؟",
+   "emoji": "🧭",
+   "topic": 0,
+   "lesson": "l004",
+   "category": "آدرس‌پرسی و حمل‌ونقل",
+   "color": "#0b7285"
+  },
+  {
+   "id": 310,
+   "en": "The hotel is near the beach.",
+   "fa": "هتل نزدیک ساحل است.",
+   "emoji": "🧭",
+   "topic": 0,
+   "lesson": "l004",
+   "category": "آدرس‌پرسی و حمل‌ونقل",
+   "color": "#0b7285"
+  },
+  {
+   "id": 311,
+   "en": "Have a safe trip!",
+   "fa": "سفر بخیر!",
+   "emoji": "🧭",
+   "topic": 0,
+   "lesson": "l004",
+   "category": "آدرس‌پرسی و حمل‌ونقل",
+   "color": "#0b7285"
+  },
+  {
+   "id": 312,
+   "en": "Excuse me, where is the bank?",
+   "fa": "ببخشید، بانک کجاست؟",
+   "emoji": "🧭",
+   "topic": 0,
+   "lesson": "l004",
+   "category": "آدرس‌پرسی و حمل‌ونقل",
+   "color": "#0b7285"
+  },
+  {
+   "id": 313,
+   "en": "Could you tell me the way to the museum?",
+   "fa": "می‌توانید راه موزه را بگویید؟",
+   "emoji": "🧭",
+   "topic": 0,
+   "lesson": "l004",
+   "category": "آدرس‌پرسی و حمل‌ونقل",
+   "color": "#0b7285"
+  },
+  {
+   "id": 314,
+   "en": "How do I get to the city centre?",
+   "fa": "چطور به مرکز شهر بروم؟",
+   "emoji": "🧭",
+   "topic": 0,
+   "lesson": "l004",
+   "category": "آدرس‌پرسی و حمل‌ونقل",
+   "color": "#0b7285"
+  },
+  {
+   "id": 315,
+   "en": "Is it far from here?",
+   "fa": "از اینجا دور است؟",
+   "emoji": "🧭",
+   "topic": 0,
+   "lesson": "l004",
+   "category": "آدرس‌پرسی و حمل‌ونقل",
+   "color": "#0b7285"
+  },
+  {
+   "id": 316,
+   "en": "It's about ten minutes on foot.",
+   "fa": "پیاده حدود ده دقیقه است.",
+   "emoji": "🧭",
+   "topic": 0,
+   "lesson": "l004",
+   "category": "آدرس‌پرسی و حمل‌ونقل",
+   "color": "#0b7285"
+  },
+  {
+   "id": 317,
+   "en": "Go straight ahead.",
+   "fa": "مستقیم بروید.",
+   "emoji": "🧭",
+   "topic": 0,
+   "lesson": "l004",
+   "category": "آدرس‌پرسی و حمل‌ونقل",
+   "color": "#0b7285"
+  },
+  {
+   "id": 318,
+   "en": "Turn right at the traffic light.",
+   "fa": "سر چراغ قرمز به راست بپیچید.",
+   "emoji": "🧭",
+   "topic": 0,
+   "lesson": "l004",
+   "category": "آدرس‌پرسی و حمل‌ونقل",
+   "color": "#0b7285"
+  },
+  {
+   "id": 319,
+   "en": "Take the second street on the left.",
+   "fa": "از خیابان دوم سمت چپ بروید.",
+   "emoji": "🧭",
+   "topic": 0,
+   "lesson": "l004",
+   "category": "آدرس‌پرسی و حمل‌ونقل",
+   "color": "#0b7285"
+  },
+  {
+   "id": 320,
+   "en": "It's next to the post office.",
+   "fa": "کنار اداره پست است.",
+   "emoji": "🧭",
+   "topic": 0,
+   "lesson": "l004",
+   "category": "آدرس‌پرسی و حمل‌ونقل",
+   "color": "#0b7285"
+  },
+  {
+   "id": 321,
+   "en": "It's opposite the supermarket.",
+   "fa": "روبه‌روی سوپرمارکت است.",
+   "emoji": "🧭",
+   "topic": 0,
+   "lesson": "l004",
+   "category": "آدرس‌پرسی و حمل‌ونقل",
+   "color": "#0b7285"
+  },
+  {
+   "id": 322,
+   "en": "It's behind the hospital.",
+   "fa": "پشت بیمارستان است.",
+   "emoji": "🧭",
+   "topic": 0,
+   "lesson": "l004",
+   "category": "آدرس‌پرسی و حمل‌ونقل",
+   "color": "#0b7285"
+  },
+  {
+   "id": 323,
+   "en": "It's between the bakery and the bank.",
+   "fa": "بین نانوایی و بانک است.",
+   "emoji": "🧭",
+   "topic": 0,
+   "lesson": "l004",
+   "category": "آدرس‌پرسی و حمل‌ونقل",
+   "color": "#0b7285"
+  },
+  {
+   "id": 324,
+   "en": "You can't miss it.",
+   "fa": "حتماً پیدایش می‌کنید.",
+   "emoji": "🧭",
+   "topic": 0,
+   "lesson": "l004",
+   "category": "آدرس‌پرسی و حمل‌ونقل",
+   "color": "#0b7285"
+  },
+  {
+   "id": 325,
+   "en": "Cross the bridge.",
+   "fa": "از روی پل رد شوید.",
+   "emoji": "🧭",
+   "topic": 0,
+   "lesson": "l004",
+   "category": "آدرس‌پرسی و حمل‌ونقل",
+   "color": "#0b7285"
+  },
+  {
+   "id": 326,
+   "en": "Walk along this street.",
+   "fa": "در امتداد این خیابان بروید.",
+   "emoji": "🧭",
+   "topic": 0,
+   "lesson": "l004",
+   "category": "آدرس‌پرسی و حمل‌ونقل",
+   "color": "#0b7285"
+  },
+  {
+   "id": 327,
+   "en": "Go past the school.",
+   "fa": "از کنار مدرسه رد شوید.",
+   "emoji": "🧭",
+   "topic": 0,
+   "lesson": "l004",
+   "category": "آدرس‌پرسی و حمل‌ونقل",
+   "color": "#0b7285"
+  },
+  {
+   "id": 328,
+   "en": "At the roundabout, take the first exit.",
+   "fa": "در میدان، از خروجی اول بروید.",
+   "emoji": "🧭",
+   "topic": 0,
+   "lesson": "l004",
+   "category": "آدرس‌پرسی و حمل‌ونقل",
+   "color": "#0b7285"
+  },
+  {
+   "id": 329,
+   "en": "Is this the right way to the park?",
+   "fa": "این راه درست به پارک است؟",
+   "emoji": "🧭",
+   "topic": 0,
+   "lesson": "l004",
+   "category": "آدرس‌پرسی و حمل‌ونقل",
+   "color": "#0b7285"
+  },
+  {
+   "id": 330,
+   "en": "I think I'm lost.",
+   "fa": "فکر می‌کنم گم شده‌ام.",
+   "emoji": "🧭",
+   "topic": 0,
+   "lesson": "l004",
+   "category": "آدرس‌پرسی و حمل‌ونقل",
+   "color": "#0b7285"
+  },
+  {
+   "id": 331,
+   "en": "Can you show me on the map?",
+   "fa": "می‌توانید روی نقشه نشانم بدهید؟",
+   "emoji": "🧭",
+   "topic": 0,
+   "lesson": "l004",
+   "category": "آدرس‌پرسی و حمل‌ونقل",
+   "color": "#0b7285"
+  },
+  {
+   "id": 332,
+   "en": "Where are we now?",
+   "fa": "الان کجا هستیم؟",
+   "emoji": "🧭",
+   "topic": 0,
+   "lesson": "l004",
+   "category": "آدرس‌پرسی و حمل‌ونقل",
+   "color": "#0b7285"
+  },
+  {
+   "id": 333,
+   "en": "I'm looking for this address.",
+   "fa": "دنبال این آدرس می‌گردم.",
+   "emoji": "🧭",
+   "topic": 0,
+   "lesson": "l004",
+   "category": "آدرس‌پرسی و حمل‌ونقل",
+   "color": "#0b7285"
+  },
+  {
+   "id": 334,
+   "en": "What is the name of this street?",
+   "fa": "اسم این خیابان چیست؟",
+   "emoji": "🧭",
+   "topic": 0,
+   "lesson": "l004",
+   "category": "آدرس‌پرسی و حمل‌ونقل",
+   "color": "#0b7285"
+  },
+  {
+   "id": 335,
+   "en": "Is there a pharmacy near here?",
+   "fa": "نزدیک اینجا داروخانه هست؟",
+   "emoji": "🧭",
+   "topic": 0,
+   "lesson": "l004",
+   "category": "آدرس‌پرسی و حمل‌ونقل",
+   "color": "#0b7285"
+  },
+  {
+   "id": 336,
+   "en": "Which bus goes to the airport?",
+   "fa": "کدام اتوبوس به فرودگاه می‌رود؟",
+   "emoji": "🧭",
+   "topic": 0,
+   "lesson": "l004",
+   "category": "آدرس‌پرسی و حمل‌ونقل",
+   "color": "#0b7285"
+  },
+  {
+   "id": 337,
+   "en": "Where is the nearest bus stop?",
+   "fa": "نزدیک‌ترین ایستگاه اتوبوس کجاست؟",
+   "emoji": "🧭",
+   "topic": 0,
+   "lesson": "l004",
+   "category": "آدرس‌پرسی و حمل‌ونقل",
+   "color": "#0b7285"
+  },
+  {
+   "id": 338,
+   "en": "How often do the buses run?",
+   "fa": "اتوبوس‌ها هر چند وقت یک‌بار می‌آیند؟",
+   "emoji": "🧭",
+   "topic": 0,
+   "lesson": "l004",
+   "category": "آدرس‌پرسی و حمل‌ونقل",
+   "color": "#0b7285"
+  },
+  {
+   "id": 339,
+   "en": "The next bus comes in five minutes.",
+   "fa": "اتوبوس بعدی پنج دقیقه دیگر می‌آید.",
+   "emoji": "🧭",
+   "topic": 0,
+   "lesson": "l004",
+   "category": "آدرس‌پرسی و حمل‌ونقل",
+   "color": "#0b7285"
+  },
+  {
+   "id": 340,
+   "en": "Does this bus stop at the museum?",
+   "fa": "این اتوبوس جلوی موزه می‌ایستد؟",
+   "emoji": "🧭",
+   "topic": 0,
+   "lesson": "l004",
+   "category": "آدرس‌پرسی و حمل‌ونقل",
+   "color": "#0b7285"
+  },
+  {
+   "id": 341,
+   "en": "Please tell me when we get there.",
+   "fa": "لطفاً وقتی رسیدیم بگویید.",
+   "emoji": "🧭",
+   "topic": 0,
+   "lesson": "l004",
+   "category": "آدرس‌پرسی و حمل‌ونقل",
+   "color": "#0b7285"
+  },
+  {
+   "id": 342,
+   "en": "I'd like to get off at the next stop.",
+   "fa": "می‌خواهم ایستگاه بعد پیاده شوم.",
+   "emoji": "🧭",
+   "topic": 0,
+   "lesson": "l004",
+   "category": "آدرس‌پرسی و حمل‌ونقل",
+   "color": "#0b7285"
+  },
+  {
+   "id": 343,
+   "en": "Where do I change buses?",
+   "fa": "کجا باید اتوبوس عوض کنم؟",
+   "emoji": "🧭",
+   "topic": 0,
+   "lesson": "l004",
+   "category": "آدرس‌پرسی و حمل‌ونقل",
+   "color": "#0b7285"
+  },
+  {
+   "id": 344,
+   "en": "How much is a single ticket?",
+   "fa": "بلیت یک‌بار مصرف چقدر است؟",
+   "emoji": "🧭",
+   "topic": 0,
+   "lesson": "l004",
+   "category": "آدرس‌پرسی و حمل‌ونقل",
+   "color": "#0b7285"
+  },
+  {
+   "id": 345,
+   "en": "Do I buy the ticket on the bus?",
+   "fa": "بلیت را داخل اتوبوس بخرم؟",
+   "emoji": "🧭",
+   "topic": 0,
+   "lesson": "l004",
+   "category": "آدرس‌پرسی و حمل‌ونقل",
+   "color": "#0b7285"
+  },
+  {
+   "id": 346,
+   "en": "I need a day pass.",
+   "fa": "یک بلیت یک‌روزه لازم دارم.",
+   "emoji": "🧭",
+   "topic": 0,
+   "lesson": "l004",
+   "category": "آدرس‌پرسی و حمل‌ونقل",
+   "color": "#0b7285"
+  },
+  {
+   "id": 347,
+   "en": "Where can I buy a ticket?",
+   "fa": "کجا می‌توانم بلیت بخرم؟",
+   "emoji": "🧭",
+   "topic": 0,
+   "lesson": "l004",
+   "category": "آدرس‌پرسی و حمل‌ونقل",
+   "color": "#0b7285"
+  },
+  {
+   "id": 348,
+   "en": "Is there a student discount?",
+   "fa": "تخفیف دانشجویی هست؟",
+   "emoji": "🧭",
+   "topic": 0,
+   "lesson": "l004",
+   "category": "آدرس‌پرسی و حمل‌ونقل",
+   "color": "#0b7285"
+  },
+  {
+   "id": 349,
+   "en": "Please validate your ticket.",
+   "fa": "لطفاً بلیتتان را باطل کنید.",
+   "emoji": "🧭",
+   "topic": 0,
+   "lesson": "l004",
+   "category": "آدرس‌پرسی و حمل‌ونقل",
+   "color": "#0b7285"
+  },
+  {
+   "id": 350,
+   "en": "The bus is full.",
+   "fa": "اتوبوس پر است.",
+   "emoji": "🧭",
+   "topic": 0,
+   "lesson": "l004",
+   "category": "آدرس‌پرسی و حمل‌ونقل",
+   "color": "#0b7285"
+  },
+  {
+   "id": 351,
+   "en": "You can sit here.",
+   "fa": "می‌توانید اینجا بنشینید.",
+   "emoji": "🧭",
+   "topic": 0,
+   "lesson": "l004",
+   "category": "آدرس‌پرسی و حمل‌ونقل",
+   "color": "#0b7285"
+  },
+  {
+   "id": 352,
+   "en": "I'm getting off here.",
+   "fa": "من اینجا پیاده می‌شوم.",
+   "emoji": "🧭",
+   "topic": 0,
+   "lesson": "l004",
+   "category": "آدرس‌پرسی و حمل‌ونقل",
+   "color": "#0b7285"
+  },
+  {
+   "id": 353,
+   "en": "Which platform does the train leave from?",
+   "fa": "قطار از کدام سکو حرکت می‌کند؟",
+   "emoji": "🧭",
+   "topic": 0,
+   "lesson": "l004",
+   "category": "آدرس‌پرسی و حمل‌ونقل",
+   "color": "#0b7285"
+  },
+  {
+   "id": 354,
+   "en": "What time does the next train leave?",
+   "fa": "قطار بعدی چه ساعتی حرکت می‌کند؟",
+   "emoji": "🧭",
+   "topic": 0,
+   "lesson": "l004",
+   "category": "آدرس‌پرسی و حمل‌ونقل",
+   "color": "#0b7285"
+  },
+  {
+   "id": 355,
+   "en": "What time does it arrive?",
+   "fa": "چه ساعتی می‌رسد؟",
+   "emoji": "🧭",
+   "topic": 0,
+   "lesson": "l004",
+   "category": "آدرس‌پرسی و حمل‌ونقل",
+   "color": "#0b7285"
+  },
+  {
+   "id": 356,
+   "en": "Is this the train to Tehran?",
+   "fa": "این قطار تهران است؟",
+   "emoji": "🧭",
+   "topic": 0,
+   "lesson": "l004",
+   "category": "آدرس‌پرسی و حمل‌ونقل",
+   "color": "#0b7285"
+  },
+  {
+   "id": 357,
+   "en": "Could you move your bag, please?",
+   "fa": "می‌توانید کیفتان را جابه‌جا کنید؟",
+   "emoji": "🧭",
+   "topic": 0,
+   "lesson": "l004",
+   "category": "آدرس‌پرسی و حمل‌ونقل",
+   "color": "#0b7285"
+  },
+  {
+   "id": 358,
+   "en": "One ticket to Isfahan, please.",
+   "fa": "یک بلیت به اصفهان، لطفاً.",
+   "emoji": "🧭",
+   "topic": 0,
+   "lesson": "l004",
+   "category": "آدرس‌پرسی و حمل‌ونقل",
+   "color": "#0b7285"
+  },
+  {
+   "id": 359,
+   "en": "A return ticket, please.",
+   "fa": "یک بلیت رفت و برگشت، لطفاً.",
+   "emoji": "🧭",
+   "topic": 0,
+   "lesson": "l004",
+   "category": "آدرس‌پرسی و حمل‌ونقل",
+   "color": "#0b7285"
+  },
+  {
+   "id": 360,
+   "en": "First class or second class?",
+   "fa": "درجه یک یا درجه دو؟",
+   "emoji": "🧭",
+   "topic": 0,
+   "lesson": "l004",
+   "category": "آدرس‌پرسی و حمل‌ونقل",
+   "color": "#0b7285"
+  },
+  {
+   "id": 361,
+   "en": "Is there a direct train?",
+   "fa": "قطار مستقیم هست؟",
+   "emoji": "🧭",
+   "topic": 0,
+   "lesson": "l004",
+   "category": "آدرس‌پرسی و حمل‌ونقل",
+   "color": "#0b7285"
+  },
+  {
+   "id": 362,
+   "en": "I have to change at the next station.",
+   "fa": "باید ایستگاه بعد تعویض کنم.",
+   "emoji": "🧭",
+   "topic": 0,
+   "lesson": "l004",
+   "category": "آدرس‌پرسی و حمل‌ونقل",
+   "color": "#0b7285"
+  },
+  {
+   "id": 363,
+   "en": "The train is on time.",
+   "fa": "قطار سر وقت است.",
+   "emoji": "🧭",
+   "topic": 0,
+   "lesson": "l004",
+   "category": "آدرس‌پرسی و حمل‌ونقل",
+   "color": "#0b7285"
+  },
+  {
+   "id": 364,
+   "en": "The train is running late.",
+   "fa": "قطار تأخیر دارد.",
+   "emoji": "🧭",
+   "topic": 0,
+   "lesson": "l004",
+   "category": "آدرس‌پرسی و حمل‌ونقل",
+   "color": "#0b7285"
+  },
+  {
+   "id": 365,
+   "en": "The last train leaves at midnight.",
+   "fa": "آخرین قطار نیمه‌شب حرکت می‌کند.",
+   "emoji": "🧭",
+   "topic": 0,
+   "lesson": "l004",
+   "category": "آدرس‌پرسی و حمل‌ونقل",
+   "color": "#0b7285"
+  },
+  {
+   "id": 366,
+   "en": "Mind the gap.",
+   "fa": "مراقب فاصله بین قطار و سکو باشید.",
+   "emoji": "🧭",
+   "topic": 0,
+   "lesson": "l004",
+   "category": "آدرس‌پرسی و حمل‌ونقل",
+   "color": "#0b7285"
+  },
+  {
+   "id": 367,
+   "en": "Where is the nearest metro station?",
+   "fa": "نزدیک‌ترین ایستگاه مترو کجاست؟",
+   "emoji": "🧭",
+   "topic": 0,
+   "lesson": "l004",
+   "category": "آدرس‌پرسی و حمل‌ونقل",
+   "color": "#0b7285"
+  },
+  {
+   "id": 368,
+   "en": "Which line should I take?",
+   "fa": "کدام خط را سوار شوم؟",
+   "emoji": "🧭",
+   "topic": 0,
+   "lesson": "l004",
+   "category": "آدرس‌پرسی و حمل‌ونقل",
+   "color": "#0b7285"
+  },
+  {
+   "id": 369,
+   "en": "How many stops is it?",
+   "fa": "چند ایستگاه است؟",
+   "emoji": "🧭",
+   "topic": 0,
+   "lesson": "l004",
+   "category": "آدرس‌پرسی و حمل‌ونقل",
+   "color": "#0b7285"
+  },
+  {
+   "id": 370,
+   "en": "It's three stops from here.",
+   "fa": "سه ایستگاه با اینجا فاصله دارد.",
+   "emoji": "🧭",
+   "topic": 0,
+   "lesson": "l004",
+   "category": "آدرس‌پرسی و حمل‌ونقل",
+   "color": "#0b7285"
+  },
+  {
+   "id": 371,
+   "en": "Which exit is closest to the park?",
+   "fa": "کدام خروجی به پارک نزدیک‌تر است؟",
+   "emoji": "🧭",
+   "topic": 0,
+   "lesson": "l004",
+   "category": "آدرس‌پرسی و حمل‌ونقل",
+   "color": "#0b7285"
+  },
+  {
+   "id": 372,
+   "en": "I'd like to rent a bicycle.",
+   "fa": "می‌خواهم دوچرخه کرایه کنم.",
+   "emoji": "🧭",
+   "topic": 0,
+   "lesson": "l004",
+   "category": "آدرس‌پرسی و حمل‌ونقل",
+   "color": "#0b7285"
+  },
+  {
+   "id": 373,
+   "en": "Is it safe to cycle here?",
+   "fa": "دوچرخه‌سواری اینجا امن است؟",
+   "emoji": "🧭",
+   "topic": 0,
+   "lesson": "l004",
+   "category": "آدرس‌پرسی و حمل‌ونقل",
+   "color": "#0b7285"
+  },
+  {
+   "id": 374,
+   "en": "Can I park here?",
+   "fa": "می‌توانم اینجا پارک کنم؟",
+   "emoji": "🧭",
+   "topic": 0,
+   "lesson": "l004",
+   "category": "آدرس‌پرسی و حمل‌ونقل",
+   "color": "#0b7285"
+  },
+  {
+   "id": 375,
+   "en": "Where is the nearest petrol station?",
+   "fa": "نزدیک‌ترین پمپ بنزین کجاست؟",
+   "emoji": "🧭",
+   "topic": 0,
+   "lesson": "l004",
+   "category": "آدرس‌پرسی و حمل‌ونقل",
+   "color": "#0b7285"
+  },
+  {
+   "id": 376,
+   "en": "Fill it up, please.",
+   "fa": "لطفاً باک را پر کنید.",
+   "emoji": "🧭",
+   "topic": 0,
+   "lesson": "l004",
+   "category": "آدرس‌پرسی و حمل‌ونقل",
+   "color": "#0b7285"
+  },
+  {
+   "id": 377,
+   "en": "The road is closed.",
+   "fa": "جاده بسته است.",
+   "emoji": "🧭",
+   "topic": 0,
+   "lesson": "l004",
+   "category": "آدرس‌پرسی و حمل‌ونقل",
+   "color": "#0b7285"
+  },
+  {
+   "id": 378,
+   "en": "There is a lot of traffic.",
+   "fa": "ترافیک زیادی هست.",
+   "emoji": "🧭",
+   "topic": 0,
+   "lesson": "l004",
+   "category": "آدرس‌پرسی و حمل‌ونقل",
+   "color": "#0b7285"
+  },
+  {
+   "id": 379,
+   "en": "Is there a faster route?",
+   "fa": "مسیر سریع‌تری هست؟",
+   "emoji": "🧭",
+   "topic": 0,
+   "lesson": "l004",
+   "category": "آدرس‌پرسی و حمل‌ونقل",
+   "color": "#0b7285"
+  },
+  {
+   "id": 380,
+   "en": "How long does it take by car?",
+   "fa": "با ماشین چقدر طول می‌کشد؟",
+   "emoji": "🧭",
+   "topic": 0,
+   "lesson": "l004",
+   "category": "آدرس‌پرسی و حمل‌ونقل",
+   "color": "#0b7285"
+  },
+  {
+   "id": 381,
+   "en": "It takes about two hours.",
+   "fa": "حدود دو ساعت طول می‌کشد.",
+   "emoji": "🧭",
+   "topic": 0,
+   "lesson": "l004",
+   "category": "آدرس‌پرسی و حمل‌ونقل",
+   "color": "#0b7285"
+  },
+  {
+   "id": 382,
+   "en": "Is there a toll on this road?",
+   "fa": "این جاده عوارض دارد؟",
+   "emoji": "🧭",
+   "topic": 0,
+   "lesson": "l004",
+   "category": "آدرس‌پرسی و حمل‌ونقل",
+   "color": "#0b7285"
+  },
+  {
+   "id": 383,
+   "en": "Where is the car park?",
+   "fa": "پارکینگ کجاست؟",
+   "emoji": "🧭",
+   "topic": 0,
+   "lesson": "l004",
+   "category": "آدرس‌پرسی و حمل‌ونقل",
+   "color": "#0b7285"
+  },
+  {
+   "id": 384,
+   "en": "Can I walk there?",
+   "fa": "می‌توانم پیاده آنجا بروم؟",
+   "emoji": "🧭",
+   "topic": 0,
+   "lesson": "l004",
+   "category": "آدرس‌پرسی و حمل‌ونقل",
+   "color": "#0b7285"
+  },
+  {
+   "id": 385,
+   "en": "Is it safe to walk there at night?",
+   "fa": "شب پیاده رفتن آنجا امن است؟",
+   "emoji": "🧭",
+   "topic": 0,
+   "lesson": "l004",
+   "category": "آدرس‌پرسی و حمل‌ونقل",
+   "color": "#0b7285"
+  },
+  {
+   "id": 386,
+   "en": "Let's take a taxi.",
+   "fa": "بیا تاکسی بگیریم.",
+   "emoji": "🧭",
+   "topic": 0,
+   "lesson": "l004",
+   "category": "آدرس‌پرسی و حمل‌ونقل",
+   "color": "#0b7285"
+  },
+  {
+   "id": 387,
+   "en": "Which way is north?",
+   "fa": "شمال کدام طرف است؟",
+   "emoji": "🧭",
+   "topic": 0,
+   "lesson": "l004",
+   "category": "آدرس‌پرسی و حمل‌ونقل",
+   "color": "#0b7285"
+  },
+  {
+   "id": 388,
+   "en": "Follow the signs for the airport.",
+   "fa": "تابلوهای فرودگاه را دنبال کنید.",
+   "emoji": "🧭",
+   "topic": 0,
+   "lesson": "l004",
+   "category": "آدرس‌پرسی و حمل‌ونقل",
+   "color": "#0b7285"
+  },
+  {
+   "id": 389,
+   "en": "Keep going until you see a church.",
+   "fa": "ادامه دهید تا یک کلیسا ببینید.",
+   "emoji": "🧭",
+   "topic": 0,
+   "lesson": "l004",
+   "category": "آدرس‌پرسی و حمل‌ونقل",
+   "color": "#0b7285"
+  },
+  {
+   "id": 390,
+   "en": "It's on the corner.",
+   "fa": "سر گوشه است.",
+   "emoji": "🧭",
+   "topic": 0,
+   "lesson": "l004",
+   "category": "آدرس‌پرسی و حمل‌ونقل",
+   "color": "#0b7285"
+  },
+  {
+   "id": 391,
+   "en": "It's on your right.",
+   "fa": "سمت راست شماست.",
+   "emoji": "🧭",
+   "topic": 0,
+   "lesson": "l004",
+   "category": "آدرس‌پرسی و حمل‌ونقل",
+   "color": "#0b7285"
+  },
+  {
+   "id": 392,
+   "en": "It's on your left.",
+   "fa": "سمت چپ شماست.",
+   "emoji": "🧭",
+   "topic": 0,
+   "lesson": "l004",
+   "category": "آدرس‌پرسی و حمل‌ونقل",
+   "color": "#0b7285"
+  },
+  {
+   "id": 393,
+   "en": "Take the stairs to the second floor.",
+   "fa": "از پله‌ها به طبقه دوم بروید.",
+   "emoji": "🧭",
+   "topic": 0,
+   "lesson": "l004",
+   "category": "آدرس‌پرسی و حمل‌ونقل",
+   "color": "#0b7285"
+  },
+  {
+   "id": 394,
+   "en": "Use the underpass.",
+   "fa": "از زیرگذر استفاده کنید.",
+   "emoji": "🧭",
+   "topic": 0,
+   "lesson": "l004",
+   "category": "آدرس‌پرسی و حمل‌ونقل",
+   "color": "#0b7285"
+  },
+  {
+   "id": 395,
+   "en": "Wait for the green light.",
+   "fa": "منتظر چراغ سبز بمانید.",
+   "emoji": "🧭",
+   "topic": 0,
+   "lesson": "l004",
+   "category": "آدرس‌پرسی و حمل‌ونقل",
+   "color": "#0b7285"
+  },
+  {
+   "id": 396,
+   "en": "Be careful when you cross the road.",
+   "fa": "موقع عبور از خیابان مراقب باشید.",
+   "emoji": "🧭",
+   "topic": 0,
+   "lesson": "l004",
+   "category": "آدرس‌پرسی و حمل‌ونقل",
+   "color": "#0b7285"
+  },
+  {
+   "id": 397,
+   "en": "Thank you, that was very helpful.",
+   "fa": "ممنون، خیلی کمک کردید.",
+   "emoji": "🧭",
+   "topic": 0,
+   "lesson": "l004",
+   "category": "آدرس‌پرسی و حمل‌ونقل",
+   "color": "#0b7285"
+  },
+  {
+   "id": 398,
+   "en": "I'm a stranger here.",
+   "fa": "من اینجا غریبه‌ام.",
+   "emoji": "🧭",
+   "topic": 0,
+   "lesson": "l004",
+   "category": "آدرس‌پرسی و حمل‌ونقل",
+   "color": "#0b7285"
+  },
+  {
+   "id": 399,
+   "en": "Do you have a street map?",
+   "fa": "نقشه خیابان دارید؟",
+   "emoji": "🧭",
+   "topic": 0,
+   "lesson": "l004",
+   "category": "آدرس‌پرسی و حمل‌ونقل",
+   "color": "#0b7285"
+  },
+  {
+   "id": 400,
+   "en": "Could you write the address down?",
+   "fa": "می‌توانید آدرس را بنویسید؟",
+   "emoji": "🧭",
+   "topic": 0,
+   "lesson": "l004",
+   "category": "آدرس‌پرسی و حمل‌ونقل",
+   "color": "#0b7285"
+  }
+ ]
+}

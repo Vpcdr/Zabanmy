@@ -1,0 +1,125 @@
+{
+ "lesson": "l081",
+ "items": [
+  {
+   "id": 8001,
+   "en": "Hello, how are you?",
+   "fa": "سلام، حالت چطوره؟",
+   "emoji": "👋",
+   "topic": 4,
+   "lesson": "l081",
+   "category": "سلام و احوالپرسی",
+   "color": "#1e6bd6"
+  },
+  {
+   "id": 8002,
+   "en": "Nice to meet you.",
+   "fa": "از آشنایی با شما خوشحالم.",
+   "emoji": "👋",
+   "topic": 4,
+   "lesson": "l081",
+   "category": "سلام و احوالپرسی",
+   "color": "#1e6bd6"
+  },
+  {
+   "id": 8003,
+   "en": "Good morning!",
+   "fa": "صبح بخیر!",
+   "emoji": "👋",
+   "topic": 4,
+   "lesson": "l081",
+   "category": "سلام و احوالپرسی",
+   "color": "#1e6bd6"
+  },
+  {
+   "id": 8004,
+   "en": "Good evening.",
+   "fa": "عصر بخیر.",
+   "emoji": "👋",
+   "topic": 4,
+   "lesson": "l081",
+   "category": "سلام و احوالپرسی",
+   "color": "#1e6bd6"
+  },
+  {
+   "id": 8005,
+   "en": "Good night, sleep well.",
+   "fa": "شب بخیر، خوب بخوابی.",
+   "emoji": "👋",
+   "topic": 4,
+   "lesson": "l081",
+   "category": "سلام و احوالپرسی",
+   "color": "#1e6bd6"
+  },
+  {
+   "id": 8006,
+   "en": "What is your name?",
+   "fa": "اسم شما چیست؟",
+   "emoji": "👋",
+   "topic": 4,
+   "lesson": "l081",
+   "category": "سلام و احوالپرسی",
+   "color": "#1e6bd6"
+  },
+  {
+   "id": 8007,
+   "en": "My name is Ali.",
+   "fa": "اسم من علی است.",
+   "emoji": "👋",
+   "topic": 4,
+   "lesson": "l081",
+   "category": "سلام و احوالپرسی",
+   "color": "#1e6bd6"
+  },
+  {
+   "id": 8008,
+   "en": "Where are you from?",
+   "fa": "اهل کجا هستید؟",
+   "emoji": "👋",
+   "topic": 4,
+   "lesson": "l081",
+   "category": "سلام و احوالپرسی",
+   "color": "#1e6bd6"
+  },
+  {
+   "id": 8009,
+   "en": "I am from Iran.",
+   "fa": "من اهل ایران هستم.",
+   "emoji": "👋",
+   "topic": 4,
+   "lesson": "l081",
+   "category": "سلام و احوالپرسی",
+   "color": "#1e6bd6"
+  },
+  {
+   "id": 8010,
+   "en": "See you tomorrow.",
+   "fa": "فردا می‌بینمت.",
+   "emoji": "👋",
+   "topic": 4,
+   "lesson": "l081",
+   "category": "سلام و احوالپرسی",
+   "color": "#1e6bd6"
+  },
+  {
+   "id": 8011,
+   "en": "Thank you very much.",
+   "fa": "خیلی ممنون.",
+   "emoji": "👋",
+   "topic": 4,
+   "lesson": "l081",
+   "category": "سلام و احوالپرسی",
+   "color": "#1e6bd6"
+  },
+  {
+   "id": 8012,
+   "en": "You are welcome.",
+   "fa": "خواهش می‌کنم.",
+   "emoji": "👋",
+   "topic": 4,
+   "lesson": "l081",
+   "category": "سلام و احوالپرسی",
+   "color": "#1e6bd6"
+  }
+ ]
+}

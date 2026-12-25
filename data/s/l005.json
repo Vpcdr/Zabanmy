@@ -1,0 +1,1005 @@
+{
+ "lesson": "l005",
+ "items": [
+  {
+   "id": 401,
+   "en": "Where can I find a taxi?",
+   "fa": "کجا می‌توانم تاکسی پیدا کنم؟",
+   "emoji": "🚕",
+   "topic": 0,
+   "lesson": "l005",
+   "category": "تاکسی و مترو",
+   "color": "#0b7285"
+  },
+  {
+   "id": 402,
+   "en": "Are you free?",
+   "fa": "آزادید؟",
+   "emoji": "🚕",
+   "topic": 0,
+   "lesson": "l005",
+   "category": "تاکسی و مترو",
+   "color": "#0b7285"
+  },
+  {
+   "id": 403,
+   "en": "To the airport, please.",
+   "fa": "به فرودگاه، لطفاً.",
+   "emoji": "🚕",
+   "topic": 0,
+   "lesson": "l005",
+   "category": "تاکسی و مترو",
+   "color": "#0b7285"
+  },
+  {
+   "id": 404,
+   "en": "Please take me to this address.",
+   "fa": "لطفاً مرا به این آدرس ببرید.",
+   "emoji": "🚕",
+   "topic": 0,
+   "lesson": "l005",
+   "category": "تاکسی و مترو",
+   "color": "#0b7285"
+  },
+  {
+   "id": 405,
+   "en": "How much will it cost to the city centre?",
+   "fa": "تا مرکز شهر چقدر می‌شود؟",
+   "emoji": "🚕",
+   "topic": 0,
+   "lesson": "l005",
+   "category": "تاکسی و مترو",
+   "color": "#0b7285"
+  },
+  {
+   "id": 406,
+   "en": "Do you use the meter?",
+   "fa": "کرایه‌سنج را می‌اندازید؟",
+   "emoji": "🚕",
+   "topic": 0,
+   "lesson": "l005",
+   "category": "تاکسی و مترو",
+   "color": "#0b7285"
+  },
+  {
+   "id": 407,
+   "en": "Please turn on the meter.",
+   "fa": "لطفاً کرایه‌سنج را روشن کنید.",
+   "emoji": "🚕",
+   "topic": 0,
+   "lesson": "l005",
+   "category": "تاکسی و مترو",
+   "color": "#0b7285"
+  },
+  {
+   "id": 408,
+   "en": "Is there an extra charge for luggage?",
+   "fa": "برای چمدان هزینه اضافه دارد؟",
+   "emoji": "🚕",
+   "topic": 0,
+   "lesson": "l005",
+   "category": "تاکسی و مترو",
+   "color": "#0b7285"
+  },
+  {
+   "id": 409,
+   "en": "How long will it take?",
+   "fa": "چقدر طول می‌کشد؟",
+   "emoji": "🚕",
+   "topic": 0,
+   "lesson": "l005",
+   "category": "تاکسی و مترو",
+   "color": "#0b7285"
+  },
+  {
+   "id": 410,
+   "en": "Could you open the trunk?",
+   "fa": "می‌توانید صندوق عقب را باز کنید؟",
+   "emoji": "🚕",
+   "topic": 0,
+   "lesson": "l005",
+   "category": "تاکسی و مترو",
+   "color": "#0b7285"
+  },
+  {
+   "id": 411,
+   "en": "I'm in a hurry.",
+   "fa": "عجله دارم.",
+   "emoji": "🚕",
+   "topic": 0,
+   "lesson": "l005",
+   "category": "تاکسی و مترو",
+   "color": "#0b7285"
+  },
+  {
+   "id": 412,
+   "en": "Could you drive a bit slower?",
+   "fa": "می‌توانید کمی آهسته‌تر برانید؟",
+   "emoji": "🚕",
+   "topic": 0,
+   "lesson": "l005",
+   "category": "تاکسی و مترو",
+   "color": "#0b7285"
+  },
+  {
+   "id": 413,
+   "en": "Could you turn the air conditioning on?",
+   "fa": "می‌توانید کولر را روشن کنید؟",
+   "emoji": "🚕",
+   "topic": 0,
+   "lesson": "l005",
+   "category": "تاکسی و مترو",
+   "color": "#0b7285"
+  },
+  {
+   "id": 414,
+   "en": "Please stop here.",
+   "fa": "لطفاً اینجا نگه دارید.",
+   "emoji": "🚕",
+   "topic": 0,
+   "lesson": "l005",
+   "category": "تاکسی و مترو",
+   "color": "#0b7285"
+  },
+  {
+   "id": 415,
+   "en": "You can drop me at the corner.",
+   "fa": "می‌توانید سر گوشه پیاده‌ام کنید.",
+   "emoji": "🚕",
+   "topic": 0,
+   "lesson": "l005",
+   "category": "تاکسی و مترو",
+   "color": "#0b7285"
+  },
+  {
+   "id": 416,
+   "en": "Could you wait for me here?",
+   "fa": "می‌توانید اینجا منتظرم بمانید؟",
+   "emoji": "🚕",
+   "topic": 0,
+   "lesson": "l005",
+   "category": "تاکسی و مترو",
+   "color": "#0b7285"
+  },
+  {
+   "id": 417,
+   "en": "I'll be back in ten minutes.",
+   "fa": "ده دقیقه دیگر برمی‌گردم.",
+   "emoji": "🚕",
+   "topic": 0,
+   "lesson": "l005",
+   "category": "تاکسی و مترو",
+   "color": "#0b7285"
+  },
+  {
+   "id": 418,
+   "en": "How much do I owe you?",
+   "fa": "چقدر به شما بدهکارم؟",
+   "emoji": "🚕",
+   "topic": 0,
+   "lesson": "l005",
+   "category": "تاکسی و مترو",
+   "color": "#0b7285"
+  },
+  {
+   "id": 419,
+   "en": "Here is the money.",
+   "fa": "بفرمایید، این هم پول.",
+   "emoji": "🚕",
+   "topic": 0,
+   "lesson": "l005",
+   "category": "تاکسی و مترو",
+   "color": "#0b7285"
+  },
+  {
+   "id": 420,
+   "en": "Could you give me a receipt for the ride?",
+   "fa": "می‌توانید برای این سفر رسید بدهید؟",
+   "emoji": "🚕",
+   "topic": 0,
+   "lesson": "l005",
+   "category": "تاکسی و مترو",
+   "color": "#0b7285"
+  },
+  {
+   "id": 421,
+   "en": "Do you take credit cards?",
+   "fa": "کارت اعتباری قبول می‌کنید؟",
+   "emoji": "🚕",
+   "topic": 0,
+   "lesson": "l005",
+   "category": "تاکسی و مترو",
+   "color": "#0b7285"
+  },
+  {
+   "id": 422,
+   "en": "I only have large notes.",
+   "fa": "فقط اسکناس درشت دارم.",
+   "emoji": "🚕",
+   "topic": 0,
+   "lesson": "l005",
+   "category": "تاکسی و مترو",
+   "color": "#0b7285"
+  },
+  {
+   "id": 423,
+   "en": "Do you have change for fifty?",
+   "fa": "برای پنجاه خرد دارید؟",
+   "emoji": "🚕",
+   "topic": 0,
+   "lesson": "l005",
+   "category": "تاکسی و مترو",
+   "color": "#0b7285"
+  },
+  {
+   "id": 424,
+   "en": "I think we took the wrong way.",
+   "fa": "فکر می‌کنم راه را اشتباه آمدیم.",
+   "emoji": "🚕",
+   "topic": 0,
+   "lesson": "l005",
+   "category": "تاکسی و مترو",
+   "color": "#0b7285"
+  },
+  {
+   "id": 425,
+   "en": "This is not the right address.",
+   "fa": "این آدرس درست نیست.",
+   "emoji": "🚕",
+   "topic": 0,
+   "lesson": "l005",
+   "category": "تاکسی و مترو",
+   "color": "#0b7285"
+  },
+  {
+   "id": 426,
+   "en": "There's a mistake with the fare.",
+   "fa": "در کرایه اشتباهی هست.",
+   "emoji": "🚕",
+   "topic": 0,
+   "lesson": "l005",
+   "category": "تاکسی و مترو",
+   "color": "#0b7285"
+  },
+  {
+   "id": 427,
+   "en": "I'd like to book a taxi for tomorrow morning.",
+   "fa": "می‌خواهم برای فردا صبح تاکسی رزرو کنم.",
+   "emoji": "🚕",
+   "topic": 0,
+   "lesson": "l005",
+   "category": "تاکسی و مترو",
+   "color": "#0b7285"
+  },
+  {
+   "id": 428,
+   "en": "Pick me up at seven o'clock.",
+   "fa": "ساعت هفت مرا سوار کنید.",
+   "emoji": "🚕",
+   "topic": 0,
+   "lesson": "l005",
+   "category": "تاکسی و مترو",
+   "color": "#0b7285"
+  },
+  {
+   "id": 429,
+   "en": "Where should I wait?",
+   "fa": "کجا منتظر بمانم؟",
+   "emoji": "🚕",
+   "topic": 0,
+   "lesson": "l005",
+   "category": "تاکسی و مترو",
+   "color": "#0b7285"
+  },
+  {
+   "id": 430,
+   "en": "The driver is on the way.",
+   "fa": "راننده در راه است.",
+   "emoji": "🚕",
+   "topic": 0,
+   "lesson": "l005",
+   "category": "تاکسی و مترو",
+   "color": "#0b7285"
+  },
+  {
+   "id": 431,
+   "en": "What colour is the car?",
+   "fa": "ماشین چه رنگی است؟",
+   "emoji": "🚕",
+   "topic": 0,
+   "lesson": "l005",
+   "category": "تاکسی و مترو",
+   "color": "#0b7285"
+  },
+  {
+   "id": 432,
+   "en": "Can we share a taxi?",
+   "fa": "می‌توانیم تاکسی را با هم شریک شویم؟",
+   "emoji": "🚕",
+   "topic": 0,
+   "lesson": "l005",
+   "category": "تاکسی و مترو",
+   "color": "#0b7285"
+  },
+  {
+   "id": 433,
+   "en": "I ordered a ride on the app.",
+   "fa": "با اپلیکیشن سفر سفارش دادم.",
+   "emoji": "🚕",
+   "topic": 0,
+   "lesson": "l005",
+   "category": "تاکسی و مترو",
+   "color": "#0b7285"
+  },
+  {
+   "id": 434,
+   "en": "The app shows the driver's location.",
+   "fa": "اپلیکیشن موقعیت راننده را نشان می‌دهد.",
+   "emoji": "🚕",
+   "topic": 0,
+   "lesson": "l005",
+   "category": "تاکسی و مترو",
+   "color": "#0b7285"
+  },
+  {
+   "id": 435,
+   "en": "Please confirm my pickup point.",
+   "fa": "لطفاً مبدأ سوار شدن را تأیید کنید.",
+   "emoji": "🚕",
+   "topic": 0,
+   "lesson": "l005",
+   "category": "تاکسی و مترو",
+   "color": "#0b7285"
+  },
+  {
+   "id": 436,
+   "en": "Can I change the destination?",
+   "fa": "می‌توانم مقصد را عوض کنم؟",
+   "emoji": "🚕",
+   "topic": 0,
+   "lesson": "l005",
+   "category": "تاکسی و مترو",
+   "color": "#0b7285"
+  },
+  {
+   "id": 437,
+   "en": "Please add another stop.",
+   "fa": "لطفاً یک توقف دیگر اضافه کنید.",
+   "emoji": "🚕",
+   "topic": 0,
+   "lesson": "l005",
+   "category": "تاکسی و مترو",
+   "color": "#0b7285"
+  },
+  {
+   "id": 438,
+   "en": "The driver was very polite.",
+   "fa": "راننده بسیار مؤدب بود.",
+   "emoji": "🚕",
+   "topic": 0,
+   "lesson": "l005",
+   "category": "تاکسی و مترو",
+   "color": "#0b7285"
+  },
+  {
+   "id": 439,
+   "en": "I'd like to give a five-star rating.",
+   "fa": "می‌خواهم پنج ستاره بدهم.",
+   "emoji": "🚕",
+   "topic": 0,
+   "lesson": "l005",
+   "category": "تاکسی و مترو",
+   "color": "#0b7285"
+  },
+  {
+   "id": 440,
+   "en": "I left my bag in the taxi.",
+   "fa": "کیفم را در تاکسی جا گذاشتم.",
+   "emoji": "🚕",
+   "topic": 0,
+   "lesson": "l005",
+   "category": "تاکسی و مترو",
+   "color": "#0b7285"
+  },
+  {
+   "id": 441,
+   "en": "Could you call the taxi company?",
+   "fa": "می‌توانید به شرکت تاکسی زنگ بزنید؟",
+   "emoji": "🚕",
+   "topic": 0,
+   "lesson": "l005",
+   "category": "تاکسی و مترو",
+   "color": "#0b7285"
+  },
+  {
+   "id": 442,
+   "en": "Is it okay if I sit in the back?",
+   "fa": "اشکالی ندارد عقب بنشینم؟",
+   "emoji": "🚕",
+   "topic": 0,
+   "lesson": "l005",
+   "category": "تاکسی و مترو",
+   "color": "#0b7285"
+  },
+  {
+   "id": 443,
+   "en": "Is there a metro station nearby?",
+   "fa": "نزدیک اینجا ایستگاه مترو هست؟",
+   "emoji": "🚕",
+   "topic": 0,
+   "lesson": "l005",
+   "category": "تاکسی و مترو",
+   "color": "#0b7285"
+  },
+  {
+   "id": 444,
+   "en": "How do I buy a metro ticket?",
+   "fa": "چطور بلیت مترو بخرم؟",
+   "emoji": "🚕",
+   "topic": 0,
+   "lesson": "l005",
+   "category": "تاکسی و مترو",
+   "color": "#0b7285"
+  },
+  {
+   "id": 445,
+   "en": "Is there a ticket machine?",
+   "fa": "دستگاه بلیت‌فروشی هست؟",
+   "emoji": "🚕",
+   "topic": 0,
+   "lesson": "l005",
+   "category": "تاکسی و مترو",
+   "color": "#0b7285"
+  },
+  {
+   "id": 446,
+   "en": "The machine doesn't accept cash.",
+   "fa": "دستگاه پول نقد قبول نمی‌کند.",
+   "emoji": "🚕",
+   "topic": 0,
+   "lesson": "l005",
+   "category": "تاکسی و مترو",
+   "color": "#0b7285"
+  },
+  {
+   "id": 447,
+   "en": "I need to top up my card.",
+   "fa": "باید کارتم را شارژ کنم.",
+   "emoji": "🚕",
+   "topic": 0,
+   "lesson": "l005",
+   "category": "تاکسی و مترو",
+   "color": "#0b7285"
+  },
+  {
+   "id": 448,
+   "en": "How much credit is left on my card?",
+   "fa": "چقدر اعتبار روی کارتم مانده؟",
+   "emoji": "🚕",
+   "topic": 0,
+   "lesson": "l005",
+   "category": "تاکسی و مترو",
+   "color": "#0b7285"
+  },
+  {
+   "id": 449,
+   "en": "Tap your card on the reader.",
+   "fa": "کارتتان را روی دستگاه بزنید.",
+   "emoji": "🚕",
+   "topic": 0,
+   "lesson": "l005",
+   "category": "تاکسی و مترو",
+   "color": "#0b7285"
+  },
+  {
+   "id": 450,
+   "en": "The gate is not opening.",
+   "fa": "گیت باز نمی‌شود.",
+   "emoji": "🚕",
+   "topic": 0,
+   "lesson": "l005",
+   "category": "تاکسی و مترو",
+   "color": "#0b7285"
+  },
+  {
+   "id": 451,
+   "en": "Which line goes to the stadium?",
+   "fa": "کدام خط به استادیوم می‌رود؟",
+   "emoji": "🚕",
+   "topic": 0,
+   "lesson": "l005",
+   "category": "تاکسی و مترو",
+   "color": "#0b7285"
+  },
+  {
+   "id": 452,
+   "en": "Which direction should I take?",
+   "fa": "کدام سمت را سوار شوم؟",
+   "emoji": "🚕",
+   "topic": 0,
+   "lesson": "l005",
+   "category": "تاکسی و مترو",
+   "color": "#0b7285"
+  },
+  {
+   "id": 453,
+   "en": "Take line two towards the airport.",
+   "fa": "خط دو را به سمت فرودگاه سوار شوید.",
+   "emoji": "🚕",
+   "topic": 0,
+   "lesson": "l005",
+   "category": "تاکسی و مترو",
+   "color": "#0b7285"
+  },
+  {
+   "id": 454,
+   "en": "Change at the next station.",
+   "fa": "ایستگاه بعد عوض کنید.",
+   "emoji": "🚕",
+   "topic": 0,
+   "lesson": "l005",
+   "category": "تاکسی و مترو",
+   "color": "#0b7285"
+  },
+  {
+   "id": 455,
+   "en": "Where is the transfer to line one?",
+   "fa": "محل تعویض به خط یک کجاست؟",
+   "emoji": "🚕",
+   "topic": 0,
+   "lesson": "l005",
+   "category": "تاکسی و مترو",
+   "color": "#0b7285"
+  },
+  {
+   "id": 456,
+   "en": "The next train arrives in two minutes.",
+   "fa": "قطار بعدی دو دقیقه دیگر می‌رسد.",
+   "emoji": "🚕",
+   "topic": 0,
+   "lesson": "l005",
+   "category": "تاکسی و مترو",
+   "color": "#0b7285"
+  },
+  {
+   "id": 457,
+   "en": "The train is very crowded.",
+   "fa": "قطار خیلی شلوغ است.",
+   "emoji": "🚕",
+   "topic": 0,
+   "lesson": "l005",
+   "category": "تاکسی و مترو",
+   "color": "#0b7285"
+  },
+  {
+   "id": 458,
+   "en": "It's rush hour.",
+   "fa": "ساعت اوج ترافیک است.",
+   "emoji": "🚕",
+   "topic": 0,
+   "lesson": "l005",
+   "category": "تاکسی و مترو",
+   "color": "#0b7285"
+  },
+  {
+   "id": 459,
+   "en": "Could you let me through, please?",
+   "fa": "می‌توانید اجازه دهید رد شوم؟",
+   "emoji": "🚕",
+   "topic": 0,
+   "lesson": "l005",
+   "category": "تاکسی و مترو",
+   "color": "#0b7285"
+  },
+  {
+   "id": 460,
+   "en": "Please give up your seat for elderly passengers.",
+   "fa": "لطفاً صندلی را به سالمندان بدهید.",
+   "emoji": "🚕",
+   "topic": 0,
+   "lesson": "l005",
+   "category": "تاکسی و مترو",
+   "color": "#0b7285"
+  },
+  {
+   "id": 461,
+   "en": "Do you want to sit down?",
+   "fa": "می‌خواهید بنشینید؟",
+   "emoji": "🚕",
+   "topic": 0,
+   "lesson": "l005",
+   "category": "تاکسی و مترو",
+   "color": "#0b7285"
+  },
+  {
+   "id": 462,
+   "en": "Hold on to the handrail.",
+   "fa": "دستگیره را بگیرید.",
+   "emoji": "🚕",
+   "topic": 0,
+   "lesson": "l005",
+   "category": "تاکسی و مترو",
+   "color": "#0b7285"
+  },
+  {
+   "id": 463,
+   "en": "Stand behind the yellow line.",
+   "fa": "پشت خط زرد بایستید.",
+   "emoji": "🚕",
+   "topic": 0,
+   "lesson": "l005",
+   "category": "تاکسی و مترو",
+   "color": "#0b7285"
+  },
+  {
+   "id": 464,
+   "en": "The doors are closing.",
+   "fa": "درها در حال بسته شدن‌اند.",
+   "emoji": "🚕",
+   "topic": 0,
+   "lesson": "l005",
+   "category": "تاکسی و مترو",
+   "color": "#0b7285"
+  },
+  {
+   "id": 465,
+   "en": "Please stand clear of the doors.",
+   "fa": "لطفاً از درها فاصله بگیرید.",
+   "emoji": "🚕",
+   "topic": 0,
+   "lesson": "l005",
+   "category": "تاکسی و مترو",
+   "color": "#0b7285"
+  },
+  {
+   "id": 466,
+   "en": "The next stop is Azadi.",
+   "fa": "ایستگاه بعدی آزادی است.",
+   "emoji": "🚕",
+   "topic": 0,
+   "lesson": "l005",
+   "category": "تاکسی و مترو",
+   "color": "#0b7285"
+  },
+  {
+   "id": 467,
+   "en": "This train terminates here.",
+   "fa": "این قطار به اینجا ختم می‌شود.",
+   "emoji": "🚕",
+   "topic": 0,
+   "lesson": "l005",
+   "category": "تاکسی و مترو",
+   "color": "#0b7285"
+  },
+  {
+   "id": 468,
+   "en": "All passengers must leave the train.",
+   "fa": "همه مسافران باید پیاده شوند.",
+   "emoji": "🚕",
+   "topic": 0,
+   "lesson": "l005",
+   "category": "تاکسی و مترو",
+   "color": "#0b7285"
+  },
+  {
+   "id": 469,
+   "en": "I missed my stop.",
+   "fa": "ایستگاهم را رد کردم.",
+   "emoji": "🚕",
+   "topic": 0,
+   "lesson": "l005",
+   "category": "تاکسی و مترو",
+   "color": "#0b7285"
+  },
+  {
+   "id": 470,
+   "en": "How many stops until the park?",
+   "fa": "تا پارک چند ایستگاه مانده؟",
+   "emoji": "🚕",
+   "topic": 0,
+   "lesson": "l005",
+   "category": "تاکسی و مترو",
+   "color": "#0b7285"
+  },
+  {
+   "id": 471,
+   "en": "Is this the right platform?",
+   "fa": "این سکوی درست است؟",
+   "emoji": "🚕",
+   "topic": 0,
+   "lesson": "l005",
+   "category": "تاکسی و مترو",
+   "color": "#0b7285"
+  },
+  {
+   "id": 472,
+   "en": "Is the metro running on weekends?",
+   "fa": "مترو آخر هفته‌ها کار می‌کند؟",
+   "emoji": "🚕",
+   "topic": 0,
+   "lesson": "l005",
+   "category": "تاکسی و مترو",
+   "color": "#0b7285"
+  },
+  {
+   "id": 473,
+   "en": "What time does the metro close?",
+   "fa": "مترو چه ساعتی تعطیل می‌شود؟",
+   "emoji": "🚕",
+   "topic": 0,
+   "lesson": "l005",
+   "category": "تاکسی و مترو",
+   "color": "#0b7285"
+  },
+  {
+   "id": 474,
+   "en": "The metro opens at six in the morning.",
+   "fa": "مترو ساعت شش صبح باز می‌شود.",
+   "emoji": "🚕",
+   "topic": 0,
+   "lesson": "l005",
+   "category": "تاکسی و مترو",
+   "color": "#0b7285"
+  },
+  {
+   "id": 475,
+   "en": "The elevator is out of order.",
+   "fa": "آسانسور خراب است.",
+   "emoji": "🚕",
+   "topic": 0,
+   "lesson": "l005",
+   "category": "تاکسی و مترو",
+   "color": "#0b7285"
+  },
+  {
+   "id": 476,
+   "en": "Is there a lift for wheelchairs?",
+   "fa": "آسانسور برای ویلچر هست؟",
+   "emoji": "🚕",
+   "topic": 0,
+   "lesson": "l005",
+   "category": "تاکسی و مترو",
+   "color": "#0b7285"
+  },
+  {
+   "id": 477,
+   "en": "I lost my metro card.",
+   "fa": "کارت مترویم را گم کرده‌ام.",
+   "emoji": "🚕",
+   "topic": 0,
+   "lesson": "l005",
+   "category": "تاکسی و مترو",
+   "color": "#0b7285"
+  },
+  {
+   "id": 478,
+   "en": "Where is the lost property office?",
+   "fa": "دفتر اشیای گمشده کجاست؟",
+   "emoji": "🚕",
+   "topic": 0,
+   "lesson": "l005",
+   "category": "تاکسی و مترو",
+   "color": "#0b7285"
+  },
+  {
+   "id": 479,
+   "en": "There was a delay on the line.",
+   "fa": "روی این خط تأخیر بود.",
+   "emoji": "🚕",
+   "topic": 0,
+   "lesson": "l005",
+   "category": "تاکسی و مترو",
+   "color": "#0b7285"
+  },
+  {
+   "id": 480,
+   "en": "Service has been suspended.",
+   "fa": "سرویس‌دهی متوقف شده است.",
+   "emoji": "🚕",
+   "topic": 0,
+   "lesson": "l005",
+   "category": "تاکسی و مترو",
+   "color": "#0b7285"
+  },
+  {
+   "id": 481,
+   "en": "We have to take another route.",
+   "fa": "باید از مسیر دیگری برویم.",
+   "emoji": "🚕",
+   "topic": 0,
+   "lesson": "l005",
+   "category": "تاکسی و مترو",
+   "color": "#0b7285"
+  },
+  {
+   "id": 482,
+   "en": "Is there a shuttle bus?",
+   "fa": "اتوبوس جایگزین هست؟",
+   "emoji": "🚕",
+   "topic": 0,
+   "lesson": "l005",
+   "category": "تاکسی و مترو",
+   "color": "#0b7285"
+  },
+  {
+   "id": 483,
+   "en": "Can I take my bike on the metro?",
+   "fa": "می‌توانم دوچرخه‌ام را داخل مترو ببرم؟",
+   "emoji": "🚕",
+   "topic": 0,
+   "lesson": "l005",
+   "category": "تاکسی و مترو",
+   "color": "#0b7285"
+  },
+  {
+   "id": 484,
+   "en": "Are dogs allowed on the train?",
+   "fa": "حیوانات در قطار مجازند؟",
+   "emoji": "🚕",
+   "topic": 0,
+   "lesson": "l005",
+   "category": "تاکسی و مترو",
+   "color": "#0b7285"
+  },
+  {
+   "id": 485,
+   "en": "Where is the ticket office?",
+   "fa": "باجه بلیت کجاست؟",
+   "emoji": "🚕",
+   "topic": 0,
+   "lesson": "l005",
+   "category": "تاکسی و مترو",
+   "color": "#0b7285"
+  },
+  {
+   "id": 486,
+   "en": "I'd like a weekly pass.",
+   "fa": "یک بلیت هفتگی می‌خواهم.",
+   "emoji": "🚕",
+   "topic": 0,
+   "lesson": "l005",
+   "category": "تاکسی و مترو",
+   "color": "#0b7285"
+  },
+  {
+   "id": 487,
+   "en": "Is a monthly pass cheaper?",
+   "fa": "بلیت ماهانه ارزان‌تر است؟",
+   "emoji": "🚕",
+   "topic": 0,
+   "lesson": "l005",
+   "category": "تاکسی و مترو",
+   "color": "#0b7285"
+  },
+  {
+   "id": 488,
+   "en": "Children travel for free.",
+   "fa": "کودکان رایگان سفر می‌کنند.",
+   "emoji": "🚕",
+   "topic": 0,
+   "lesson": "l005",
+   "category": "تاکسی و مترو",
+   "color": "#0b7285"
+  },
+  {
+   "id": 489,
+   "en": "Show your ticket to the inspector.",
+   "fa": "بلیتتان را به بازرس نشان دهید.",
+   "emoji": "🚕",
+   "topic": 0,
+   "lesson": "l005",
+   "category": "تاکسی و مترو",
+   "color": "#0b7285"
+  },
+  {
+   "id": 490,
+   "en": "I got a fine for travelling without a ticket.",
+   "fa": "به‌خاطر سفر بدون بلیت جریمه شدم.",
+   "emoji": "🚕",
+   "topic": 0,
+   "lesson": "l005",
+   "category": "تاکسی و مترو",
+   "color": "#0b7285"
+  },
+  {
+   "id": 491,
+   "en": "The station is very clean.",
+   "fa": "ایستگاه بسیار تمیز است.",
+   "emoji": "🚕",
+   "topic": 0,
+   "lesson": "l005",
+   "category": "تاکسی و مترو",
+   "color": "#0b7285"
+  },
+  {
+   "id": 492,
+   "en": "Follow the signs to the exit.",
+   "fa": "تابلوها را تا خروجی دنبال کنید.",
+   "emoji": "🚕",
+   "topic": 0,
+   "lesson": "l005",
+   "category": "تاکسی و مترو",
+   "color": "#0b7285"
+  },
+  {
+   "id": 493,
+   "en": "Which exit is for the bus terminal?",
+   "fa": "کدام خروجی به ترمینال اتوبوس می‌رود؟",
+   "emoji": "🚕",
+   "topic": 0,
+   "lesson": "l005",
+   "category": "تاکسی و مترو",
+   "color": "#0b7285"
+  },
+  {
+   "id": 494,
+   "en": "It's faster by metro than by taxi.",
+   "fa": "با مترو سریع‌تر از تاکسی است.",
+   "emoji": "🚕",
+   "topic": 0,
+   "lesson": "l005",
+   "category": "تاکسی و مترو",
+   "color": "#0b7285"
+  },
+  {
+   "id": 495,
+   "en": "The metro is cheaper than a taxi.",
+   "fa": "مترو از تاکسی ارزان‌تر است.",
+   "emoji": "🚕",
+   "topic": 0,
+   "lesson": "l005",
+   "category": "تاکسی و مترو",
+   "color": "#0b7285"
+  },
+  {
+   "id": 496,
+   "en": "Traffic is terrible today.",
+   "fa": "امروز ترافیک وحشتناک است.",
+   "emoji": "🚕",
+   "topic": 0,
+   "lesson": "l005",
+   "category": "تاکسی و مترو",
+   "color": "#0b7285"
+  },
+  {
+   "id": 497,
+   "en": "Let's go by metro to avoid traffic.",
+   "fa": "برویم با مترو تا گرفتار ترافیک نشویم.",
+   "emoji": "🚕",
+   "topic": 0,
+   "lesson": "l005",
+   "category": "تاکسی و مترو",
+   "color": "#0b7285"
+  },
+  {
+   "id": 498,
+   "en": "I travel by metro every day.",
+   "fa": "من هر روز با مترو رفت‌وآمد می‌کنم.",
+   "emoji": "🚕",
+   "topic": 0,
+   "lesson": "l005",
+   "category": "تاکسی و مترو",
+   "color": "#0b7285"
+  },
+  {
+   "id": 499,
+   "en": "Is this the last stop?",
+   "fa": "اینجا آخرین ایستگاه است؟",
+   "emoji": "🚕",
+   "topic": 0,
+   "lesson": "l005",
+   "category": "تاکسی و مترو",
+   "color": "#0b7285"
+  },
+  {
+   "id": 500,
+   "en": "Thanks for the ride!",
+   "fa": "بابت سفر ممنون!",
+   "emoji": "🚕",
+   "topic": 0,
+   "lesson": "l005",
+   "category": "تاکسی و مترو",
+   "color": "#0b7285"
+  }
+ ]
+}
