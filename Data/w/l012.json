@@ -1,0 +1,355 @@
+{
+ "lesson": "l012",
+ "items": [
+  {
+   "id": 1,
+   "en": "tent",
+   "fa": "چادر",
+   "emoji": "⛺",
+   "pos": "n"
+  },
+  {
+   "id": 2,
+   "en": "campsite",
+   "fa": "محل کمپ",
+   "emoji": "🏕️",
+   "pos": "n"
+  },
+  {
+   "id": 3,
+   "en": "pitch",
+   "fa": "جای چادر",
+   "emoji": "📍",
+   "pos": "n"
+  },
+  {
+   "id": 4,
+   "en": "peg",
+   "fa": "میخ چادر",
+   "emoji": "📌",
+   "pos": "n"
+  },
+  {
+   "id": 5,
+   "en": "sleeping bag",
+   "fa": "کیسه‌خواب",
+   "emoji": "🛌",
+   "pos": "n"
+  },
+  {
+   "id": 6,
+   "en": "sleeping mat",
+   "fa": "زیرانداز خواب",
+   "emoji": "🟫",
+   "pos": "n"
+  },
+  {
+   "id": 7,
+   "en": "campfire",
+   "fa": "آتش کمپ",
+   "emoji": "🔥",
+   "pos": "n"
+  },
+  {
+   "id": 8,
+   "en": "firewood",
+   "fa": "هیزم",
+   "emoji": "🪵",
+   "pos": "n"
+  },
+  {
+   "id": 9,
+   "en": "matches",
+   "fa": "کبریت",
+   "emoji": "🔥",
+   "pos": "n"
+  },
+  {
+   "id": 10,
+   "en": "torch",
+   "fa": "چراغ‌قوه",
+   "emoji": "🔦",
+   "pos": "n"
+  },
+  {
+   "id": 11,
+   "en": "stove",
+   "fa": "چراغ‌گاز",
+   "emoji": "🍳",
+   "pos": "n"
+  },
+  {
+   "id": 12,
+   "en": "backpack",
+   "fa": "کوله‌پشتی",
+   "emoji": "🎒",
+   "pos": "n"
+  },
+  {
+   "id": 13,
+   "en": "hiking",
+   "fa": "کوهپیمایی",
+   "emoji": "🥾",
+   "pos": "n"
+  },
+  {
+   "id": 14,
+   "en": "summit",
+   "fa": "قله",
+   "emoji": "🏔️",
+   "pos": "n"
+  },
+  {
+   "id": 15,
+   "en": "valley",
+   "fa": "دره",
+   "emoji": "🏞️",
+   "pos": "n"
+  },
+  {
+   "id": 16,
+   "en": "hill",
+   "fa": "تپه",
+   "emoji": "⛰️",
+   "pos": "n"
+  },
+  {
+   "id": 17,
+   "en": "slope",
+   "fa": "شیب",
+   "emoji": "📐",
+   "pos": "n"
+  },
+  {
+   "id": 18,
+   "en": "steep",
+   "fa": "تند (سربالایی)",
+   "emoji": "📈",
+   "pos": "adj"
+  },
+  {
+   "id": 19,
+   "en": "rock",
+   "fa": "سنگ",
+   "emoji": "🪨",
+   "pos": "n"
+  },
+  {
+   "id": 20,
+   "en": "cave",
+   "fa": "غار",
+   "emoji": "🕳️",
+   "pos": "n"
+  },
+  {
+   "id": 21,
+   "en": "compass",
+   "fa": "قطب‌نما",
+   "emoji": "🧭",
+   "pos": "n"
+  },
+  {
+   "id": 22,
+   "en": "boots",
+   "fa": "پوتین",
+   "emoji": "👢",
+   "pos": "n"
+  },
+  {
+   "id": 23,
+   "en": "jacket",
+   "fa": "کاپشن",
+   "emoji": "🧥",
+   "pos": "n"
+  },
+  {
+   "id": 24,
+   "en": "first aid kit",
+   "fa": "کیت کمک‌های اولیه",
+   "emoji": "🩹",
+   "pos": "n"
+  },
+  {
+   "id": 25,
+   "en": "energy bar",
+   "fa": "انرژی‌بار",
+   "emoji": "🍫",
+   "pos": "n"
+  },
+  {
+   "id": 26,
+   "en": "water bottle",
+   "fa": "قمقمه آب",
+   "emoji": "🧴",
+   "pos": "n"
+  },
+  {
+   "id": 27,
+   "en": "blister",
+   "fa": "تاول",
+   "emoji": "🫧",
+   "pos": "n"
+  },
+  {
+   "id": 28,
+   "en": "ankle",
+   "fa": "مچ پا",
+   "emoji": "🦶",
+   "pos": "n"
+  },
+  {
+   "id": 29,
+   "en": "altitude",
+   "fa": "ارتفاع از سطح دریا",
+   "emoji": "📊",
+   "pos": "n"
+  },
+  {
+   "id": 30,
+   "en": "guide",
+   "fa": "راهنما",
+   "emoji": "🧑‍🏫",
+   "pos": "n"
+  },
+  {
+   "id": 31,
+   "en": "hut",
+   "fa": "پناهگاه",
+   "emoji": "🛖",
+   "pos": "n"
+  },
+  {
+   "id": 32,
+   "en": "rescue",
+   "fa": "امداد",
+   "emoji": "🚁",
+   "pos": "n"
+  },
+  {
+   "id": 33,
+   "en": "signal",
+   "fa": "آنتن (سیگنال)",
+   "emoji": "📶",
+   "pos": "n"
+  },
+  {
+   "id": 34,
+   "en": "weather forecast",
+   "fa": "پیش‌بینی هوا",
+   "emoji": "🌤️",
+   "pos": "n"
+  },
+  {
+   "id": 35,
+   "en": "storm",
+   "fa": "طوفان",
+   "emoji": "⛈️",
+   "pos": "n"
+  },
+  {
+   "id": 36,
+   "en": "fog",
+   "fa": "مه",
+   "emoji": "🌫️",
+   "pos": "n"
+  },
+  {
+   "id": 37,
+   "en": "mud",
+   "fa": "گل",
+   "emoji": "🟤",
+   "pos": "n"
+  },
+  {
+   "id": 38,
+   "en": "wildflower",
+   "fa": "گل وحشی",
+   "emoji": "🌼",
+   "pos": "n"
+  },
+  {
+   "id": 39,
+   "en": "goat",
+   "fa": "بز",
+   "emoji": "🐐",
+   "pos": "n"
+  },
+  {
+   "id": 40,
+   "en": "adventure",
+   "fa": "ماجراجویی",
+   "emoji": "🧗",
+   "pos": "n"
+  },
+  {
+   "id": 41,
+   "en": "climb",
+   "fa": "بالا رفتن",
+   "emoji": "🧗",
+   "pos": "v"
+  },
+  {
+   "id": 42,
+   "en": "camp",
+   "fa": "کمپ زدن",
+   "emoji": "🏕️",
+   "pos": "v"
+  },
+  {
+   "id": 43,
+   "en": "set off",
+   "fa": "راه افتادن",
+   "emoji": "🚶",
+   "pos": "v"
+  },
+  {
+   "id": 44,
+   "en": "rest",
+   "fa": "استراحت",
+   "emoji": "😮‍💨",
+   "pos": "n"
+  },
+  {
+   "id": 45,
+   "en": "exhausted",
+   "fa": "خسته و فرسوده",
+   "emoji": "😩",
+   "pos": "adj"
+  },
+  {
+   "id": 46,
+   "en": "dizzy",
+   "fa": "سرگیجه‌دار",
+   "emoji": "😵",
+   "pos": "adj"
+  },
+  {
+   "id": 47,
+   "en": "waterproof",
+   "fa": "ضدآب",
+   "emoji": "☔",
+   "pos": "adj"
+  },
+  {
+   "id": 48,
+   "en": "sturdy",
+   "fa": "محکم",
+   "emoji": "💪",
+   "pos": "adj"
+  },
+  {
+   "id": 49,
+   "en": "slippery",
+   "fa": "لغزنده",
+   "emoji": "⚠️",
+   "pos": "adj"
+  },
+  {
+   "id": 50,
+   "en": "rope",
+   "fa": "طناب",
+   "emoji": "🪢",
+   "pos": "n"
+  }
+ ]
+}
