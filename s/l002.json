@@ -1,0 +1,1005 @@
+{
+ "lesson": "l002",
+ "items": [
+  {
+   "id": 101,
+   "en": "Next, please.",
+   "fa": "نفر بعدی، لطفاً.",
+   "emoji": "🛂",
+   "topic": 0,
+   "lesson": "l002",
+   "category": "گمرک و پاسپورت",
+   "color": "#0b7285"
+  },
+  {
+   "id": 102,
+   "en": "May I see your passport?",
+   "fa": "می‌توانم پاسپورتتان را ببینم؟",
+   "emoji": "🛂",
+   "topic": 0,
+   "lesson": "l002",
+   "category": "گمرک و پاسپورت",
+   "color": "#0b7285"
+  },
+  {
+   "id": 103,
+   "en": "Here you are.",
+   "fa": "بفرمایید.",
+   "emoji": "🛂",
+   "topic": 0,
+   "lesson": "l002",
+   "category": "گمرک و پاسپورت",
+   "color": "#0b7285"
+  },
+  {
+   "id": 104,
+   "en": "What is the purpose of your visit?",
+   "fa": "هدف از سفر شما چیست؟",
+   "emoji": "🛂",
+   "topic": 0,
+   "lesson": "l002",
+   "category": "گمرک و پاسپورت",
+   "color": "#0b7285"
+  },
+  {
+   "id": 105,
+   "en": "I'm here for tourism.",
+   "fa": "برای گردشگری آمده‌ام.",
+   "emoji": "🛂",
+   "topic": 0,
+   "lesson": "l002",
+   "category": "گمرک و پاسپورت",
+   "color": "#0b7285"
+  },
+  {
+   "id": 106,
+   "en": "I'm here on business.",
+   "fa": "برای کار آمده‌ام.",
+   "emoji": "🛂",
+   "topic": 0,
+   "lesson": "l002",
+   "category": "گمرک و پاسپورت",
+   "color": "#0b7285"
+  },
+  {
+   "id": 107,
+   "en": "I'm visiting my family.",
+   "fa": "برای دیدن خانواده‌ام آمده‌ام.",
+   "emoji": "🛂",
+   "topic": 0,
+   "lesson": "l002",
+   "category": "گمرک و پاسپورت",
+   "color": "#0b7285"
+  },
+  {
+   "id": 108,
+   "en": "I'm here to study.",
+   "fa": "برای تحصیل آمده‌ام.",
+   "emoji": "🛂",
+   "topic": 0,
+   "lesson": "l002",
+   "category": "گمرک و پاسپورت",
+   "color": "#0b7285"
+  },
+  {
+   "id": 109,
+   "en": "How long will you stay?",
+   "fa": "چه مدت می‌مانید؟",
+   "emoji": "🛂",
+   "topic": 0,
+   "lesson": "l002",
+   "category": "گمرک و پاسپورت",
+   "color": "#0b7285"
+  },
+  {
+   "id": 110,
+   "en": "I'll stay for two weeks.",
+   "fa": "دو هفته می‌مانم.",
+   "emoji": "🛂",
+   "topic": 0,
+   "lesson": "l002",
+   "category": "گمرک و پاسپورت",
+   "color": "#0b7285"
+  },
+  {
+   "id": 111,
+   "en": "Where will you be staying?",
+   "fa": "کجا اقامت خواهید داشت؟",
+   "emoji": "🛂",
+   "topic": 0,
+   "lesson": "l002",
+   "category": "گمرک و پاسپورت",
+   "color": "#0b7285"
+  },
+  {
+   "id": 112,
+   "en": "I'll be staying at a hotel.",
+   "fa": "در یک هتل اقامت خواهم داشت.",
+   "emoji": "🛂",
+   "topic": 0,
+   "lesson": "l002",
+   "category": "گمرک و پاسپورت",
+   "color": "#0b7285"
+  },
+  {
+   "id": 113,
+   "en": "Here is my hotel reservation.",
+   "fa": "این رزرو هتل من است.",
+   "emoji": "🛂",
+   "topic": 0,
+   "lesson": "l002",
+   "category": "گمرک و پاسپورت",
+   "color": "#0b7285"
+  },
+  {
+   "id": 114,
+   "en": "Do you have a return ticket?",
+   "fa": "بلیت برگشت دارید؟",
+   "emoji": "🛂",
+   "topic": 0,
+   "lesson": "l002",
+   "category": "گمرک و پاسپورت",
+   "color": "#0b7285"
+  },
+  {
+   "id": 115,
+   "en": "Yes, my return flight is on the tenth.",
+   "fa": "بله، پرواز برگشتم روز دهم است.",
+   "emoji": "🛂",
+   "topic": 0,
+   "lesson": "l002",
+   "category": "گمرک و پاسپورت",
+   "color": "#0b7285"
+  },
+  {
+   "id": 116,
+   "en": "Is this your first visit?",
+   "fa": "اولین سفر شماست؟",
+   "emoji": "🛂",
+   "topic": 0,
+   "lesson": "l002",
+   "category": "گمرک و پاسپورت",
+   "color": "#0b7285"
+  },
+  {
+   "id": 117,
+   "en": "Yes, it is my first time here.",
+   "fa": "بله، اولین بار است که اینجا می‌آیم.",
+   "emoji": "🛂",
+   "topic": 0,
+   "lesson": "l002",
+   "category": "گمرک و پاسپورت",
+   "color": "#0b7285"
+  },
+  {
+   "id": 118,
+   "en": "Do you have a visa?",
+   "fa": "ویزا دارید؟",
+   "emoji": "🛂",
+   "topic": 0,
+   "lesson": "l002",
+   "category": "گمرک و پاسپورت",
+   "color": "#0b7285"
+  },
+  {
+   "id": 119,
+   "en": "My visa is valid for three months.",
+   "fa": "ویزای من سه ماه اعتبار دارد.",
+   "emoji": "🛂",
+   "topic": 0,
+   "lesson": "l002",
+   "category": "گمرک و پاسپورت",
+   "color": "#0b7285"
+  },
+  {
+   "id": 120,
+   "en": "Please look at the camera.",
+   "fa": "لطفاً به دوربین نگاه کنید.",
+   "emoji": "🛂",
+   "topic": 0,
+   "lesson": "l002",
+   "category": "گمرک و پاسپورت",
+   "color": "#0b7285"
+  },
+  {
+   "id": 121,
+   "en": "Place your fingers on the scanner.",
+   "fa": "انگشتانتان را روی اسکنر بگذارید.",
+   "emoji": "🛂",
+   "topic": 0,
+   "lesson": "l002",
+   "category": "گمرک و پاسپورت",
+   "color": "#0b7285"
+  },
+  {
+   "id": 122,
+   "en": "Please remove your glasses.",
+   "fa": "لطفاً عینکتان را بردارید.",
+   "emoji": "🛂",
+   "topic": 0,
+   "lesson": "l002",
+   "category": "گمرک و پاسپورت",
+   "color": "#0b7285"
+  },
+  {
+   "id": 123,
+   "en": "Fill out this arrival card.",
+   "fa": "این کارت ورود را پر کنید.",
+   "emoji": "🛂",
+   "topic": 0,
+   "lesson": "l002",
+   "category": "گمرک و پاسپورت",
+   "color": "#0b7285"
+  },
+  {
+   "id": 124,
+   "en": "Where do I get the form?",
+   "fa": "فرم را از کجا بگیرم؟",
+   "emoji": "🛂",
+   "topic": 0,
+   "lesson": "l002",
+   "category": "گمرک و پاسپورت",
+   "color": "#0b7285"
+  },
+  {
+   "id": 125,
+   "en": "Do you have a pen I can borrow?",
+   "fa": "خودکار دارید که قرض بدهید؟",
+   "emoji": "🛂",
+   "topic": 0,
+   "lesson": "l002",
+   "category": "گمرک و پاسپورت",
+   "color": "#0b7285"
+  },
+  {
+   "id": 126,
+   "en": "I don't understand this question.",
+   "fa": "این سؤال را متوجه نمی‌شوم.",
+   "emoji": "🛂",
+   "topic": 0,
+   "lesson": "l002",
+   "category": "گمرک و پاسپورت",
+   "color": "#0b7285"
+  },
+  {
+   "id": 127,
+   "en": "Could you repeat that, please?",
+   "fa": "لطفاً تکرار می‌کنید؟",
+   "emoji": "🛂",
+   "topic": 0,
+   "lesson": "l002",
+   "category": "گمرک و پاسپورت",
+   "color": "#0b7285"
+  },
+  {
+   "id": 128,
+   "en": "Could you speak more slowly?",
+   "fa": "می‌توانید آهسته‌تر صحبت کنید؟",
+   "emoji": "🛂",
+   "topic": 0,
+   "lesson": "l002",
+   "category": "گمرک و پاسپورت",
+   "color": "#0b7285"
+  },
+  {
+   "id": 129,
+   "en": "Do you speak English?",
+   "fa": "انگلیسی صحبت می‌کنید؟",
+   "emoji": "🛂",
+   "topic": 0,
+   "lesson": "l002",
+   "category": "گمرک و پاسپورت",
+   "color": "#0b7285"
+  },
+  {
+   "id": 130,
+   "en": "I need an interpreter, please.",
+   "fa": "لطفاً مترجم لازم دارم.",
+   "emoji": "🛂",
+   "topic": 0,
+   "lesson": "l002",
+   "category": "گمرک و پاسپورت",
+   "color": "#0b7285"
+  },
+  {
+   "id": 131,
+   "en": "My passport expires next year.",
+   "fa": "پاسپورتم سال آینده منقضی می‌شود.",
+   "emoji": "🛂",
+   "topic": 0,
+   "lesson": "l002",
+   "category": "گمرک و پاسپورت",
+   "color": "#0b7285"
+  },
+  {
+   "id": 132,
+   "en": "I have lost my passport.",
+   "fa": "پاسپورتم را گم کرده‌ام.",
+   "emoji": "🛂",
+   "topic": 0,
+   "lesson": "l002",
+   "category": "گمرک و پاسپورت",
+   "color": "#0b7285"
+  },
+  {
+   "id": 133,
+   "en": "My passport is in my bag.",
+   "fa": "پاسپورتم در کیفم است.",
+   "emoji": "🛂",
+   "topic": 0,
+   "lesson": "l002",
+   "category": "گمرک و پاسپورت",
+   "color": "#0b7285"
+  },
+  {
+   "id": 134,
+   "en": "Welcome to the country.",
+   "fa": "به کشور خوش آمدید.",
+   "emoji": "🛂",
+   "topic": 0,
+   "lesson": "l002",
+   "category": "گمرک و پاسپورت",
+   "color": "#0b7285"
+  },
+  {
+   "id": 135,
+   "en": "Enjoy your stay.",
+   "fa": "اقامت خوبی داشته باشید.",
+   "emoji": "🛂",
+   "topic": 0,
+   "lesson": "l002",
+   "category": "گمرک و پاسپورت",
+   "color": "#0b7285"
+  },
+  {
+   "id": 136,
+   "en": "Which line should I join?",
+   "fa": "در کدام صف بایستم؟",
+   "emoji": "🛂",
+   "topic": 0,
+   "lesson": "l002",
+   "category": "گمرک و پاسپورت",
+   "color": "#0b7285"
+  },
+  {
+   "id": 137,
+   "en": "Is this the line for foreign passport holders?",
+   "fa": "این صف دارندگان پاسپورت خارجی است؟",
+   "emoji": "🛂",
+   "topic": 0,
+   "lesson": "l002",
+   "category": "گمرک و پاسپورت",
+   "color": "#0b7285"
+  },
+  {
+   "id": 138,
+   "en": "Do I need to fill in a customs form?",
+   "fa": "باید فرم گمرکی پر کنم؟",
+   "emoji": "🛂",
+   "topic": 0,
+   "lesson": "l002",
+   "category": "گمرک و پاسپورت",
+   "color": "#0b7285"
+  },
+  {
+   "id": 139,
+   "en": "Do you have anything to declare?",
+   "fa": "چیزی برای اظهار دارید؟",
+   "emoji": "🛂",
+   "topic": 0,
+   "lesson": "l002",
+   "category": "گمرک و پاسپورت",
+   "color": "#0b7285"
+  },
+  {
+   "id": 140,
+   "en": "I have nothing to declare.",
+   "fa": "چیزی برای اظهار ندارم.",
+   "emoji": "🛂",
+   "topic": 0,
+   "lesson": "l002",
+   "category": "گمرک و پاسپورت",
+   "color": "#0b7285"
+  },
+  {
+   "id": 141,
+   "en": "I have something to declare.",
+   "fa": "چیزی برای اظهار دارم.",
+   "emoji": "🛂",
+   "topic": 0,
+   "lesson": "l002",
+   "category": "گمرک و پاسپورت",
+   "color": "#0b7285"
+  },
+  {
+   "id": 142,
+   "en": "Please open your suitcase.",
+   "fa": "لطفاً چمدانتان را باز کنید.",
+   "emoji": "🛂",
+   "topic": 0,
+   "lesson": "l002",
+   "category": "گمرک و پاسپورت",
+   "color": "#0b7285"
+  },
+  {
+   "id": 143,
+   "en": "What is in this bag?",
+   "fa": "داخل این کیف چیست؟",
+   "emoji": "🛂",
+   "topic": 0,
+   "lesson": "l002",
+   "category": "گمرک و پاسپورت",
+   "color": "#0b7285"
+  },
+  {
+   "id": 144,
+   "en": "These are personal belongings.",
+   "fa": "اینها وسایل شخصی من هستند.",
+   "emoji": "🛂",
+   "topic": 0,
+   "lesson": "l002",
+   "category": "گمرک و پاسپورت",
+   "color": "#0b7285"
+  },
+  {
+   "id": 145,
+   "en": "These are gifts for my friends.",
+   "fa": "اینها هدیه برای دوستانم هستند.",
+   "emoji": "🛂",
+   "topic": 0,
+   "lesson": "l002",
+   "category": "گمرک و پاسپورت",
+   "color": "#0b7285"
+  },
+  {
+   "id": 146,
+   "en": "I'm carrying some medication.",
+   "fa": "مقداری دارو همراه دارم.",
+   "emoji": "🛂",
+   "topic": 0,
+   "lesson": "l002",
+   "category": "گمرک و پاسپورت",
+   "color": "#0b7285"
+  },
+  {
+   "id": 147,
+   "en": "I have a prescription for it.",
+   "fa": "برایش نسخه دارم.",
+   "emoji": "🛂",
+   "topic": 0,
+   "lesson": "l002",
+   "category": "گمرک و پاسپورت",
+   "color": "#0b7285"
+  },
+  {
+   "id": 148,
+   "en": "Are you carrying any fruit or meat?",
+   "fa": "میوه یا گوشت همراه دارید؟",
+   "emoji": "🛂",
+   "topic": 0,
+   "lesson": "l002",
+   "category": "گمرک و پاسپورت",
+   "color": "#0b7285"
+  },
+  {
+   "id": 149,
+   "en": "No, I'm only carrying clothes.",
+   "fa": "نه، فقط لباس همراه دارم.",
+   "emoji": "🛂",
+   "topic": 0,
+   "lesson": "l002",
+   "category": "گمرک و پاسپورت",
+   "color": "#0b7285"
+  },
+  {
+   "id": 150,
+   "en": "How much cash are you carrying?",
+   "fa": "چقدر پول نقد همراه دارید؟",
+   "emoji": "🛂",
+   "topic": 0,
+   "lesson": "l002",
+   "category": "گمرک و پاسپورت",
+   "color": "#0b7285"
+  },
+  {
+   "id": 151,
+   "en": "I have about five hundred dollars.",
+   "fa": "حدود پانصد دلار دارم.",
+   "emoji": "🛂",
+   "topic": 0,
+   "lesson": "l002",
+   "category": "گمرک و پاسپورت",
+   "color": "#0b7285"
+  },
+  {
+   "id": 152,
+   "en": "You must declare amounts over ten thousand.",
+   "fa": "مبالغ بالای ده هزار را باید اعلام کنید.",
+   "emoji": "🛂",
+   "topic": 0,
+   "lesson": "l002",
+   "category": "گمرک و پاسپورت",
+   "color": "#0b7285"
+  },
+  {
+   "id": 153,
+   "en": "Is there a limit on cigarettes?",
+   "fa": "برای سیگار محدودیت هست؟",
+   "emoji": "🛂",
+   "topic": 0,
+   "lesson": "l002",
+   "category": "گمرک و پاسپورت",
+   "color": "#0b7285"
+  },
+  {
+   "id": 154,
+   "en": "How many bottles of perfume can I bring?",
+   "fa": "چند بطری عطر می‌توانم وارد کنم؟",
+   "emoji": "🛂",
+   "topic": 0,
+   "lesson": "l002",
+   "category": "گمرک و پاسپورت",
+   "color": "#0b7285"
+  },
+  {
+   "id": 155,
+   "en": "Do I have to pay duty on this?",
+   "fa": "برای این باید عوارض گمرکی بدهم؟",
+   "emoji": "🛂",
+   "topic": 0,
+   "lesson": "l002",
+   "category": "گمرک و پاسپورت",
+   "color": "#0b7285"
+  },
+  {
+   "id": 156,
+   "en": "How much is the customs duty?",
+   "fa": "عوارض گمرکی چقدر است؟",
+   "emoji": "🛂",
+   "topic": 0,
+   "lesson": "l002",
+   "category": "گمرک و پاسپورت",
+   "color": "#0b7285"
+  },
+  {
+   "id": 157,
+   "en": "Where can I pay?",
+   "fa": "کجا می‌توانم پرداخت کنم؟",
+   "emoji": "🛂",
+   "topic": 0,
+   "lesson": "l002",
+   "category": "گمرک و پاسپورت",
+   "color": "#0b7285"
+  },
+  {
+   "id": 158,
+   "en": "Here is the receipt.",
+   "fa": "این هم رسید.",
+   "emoji": "🛂",
+   "topic": 0,
+   "lesson": "l002",
+   "category": "گمرک و پاسپورت",
+   "color": "#0b7285"
+  },
+  {
+   "id": 159,
+   "en": "This laptop is for my own use.",
+   "fa": "این لپ‌تاپ برای استفاده شخصی من است.",
+   "emoji": "🛂",
+   "topic": 0,
+   "lesson": "l002",
+   "category": "گمرک و پاسپورت",
+   "color": "#0b7285"
+  },
+  {
+   "id": 160,
+   "en": "I'll take it back with me.",
+   "fa": "آن را با خودم برمی‌گردانم.",
+   "emoji": "🛂",
+   "topic": 0,
+   "lesson": "l002",
+   "category": "گمرک و پاسپورت",
+   "color": "#0b7285"
+  },
+  {
+   "id": 161,
+   "en": "Is this item prohibited?",
+   "fa": "این کالا ممنوع است؟",
+   "emoji": "🛂",
+   "topic": 0,
+   "lesson": "l002",
+   "category": "گمرک و پاسپورت",
+   "color": "#0b7285"
+  },
+  {
+   "id": 162,
+   "en": "You can't bring that into the country.",
+   "fa": "نمی‌توانید آن را وارد کشور کنید.",
+   "emoji": "🛂",
+   "topic": 0,
+   "lesson": "l002",
+   "category": "گمرک و پاسپورت",
+   "color": "#0b7285"
+  },
+  {
+   "id": 163,
+   "en": "It will be kept until you leave.",
+   "fa": "تا زمان خروج شما نگهداری می‌شود.",
+   "emoji": "🛂",
+   "topic": 0,
+   "lesson": "l002",
+   "category": "گمرک و پاسپورت",
+   "color": "#0b7285"
+  },
+  {
+   "id": 164,
+   "en": "Please follow me.",
+   "fa": "لطفاً دنبال من بیایید.",
+   "emoji": "🛂",
+   "topic": 0,
+   "lesson": "l002",
+   "category": "گمرک و پاسپورت",
+   "color": "#0b7285"
+  },
+  {
+   "id": 165,
+   "en": "We need to check your luggage.",
+   "fa": "باید چمدانتان را بررسی کنیم.",
+   "emoji": "🛂",
+   "topic": 0,
+   "lesson": "l002",
+   "category": "گمرک و پاسپورت",
+   "color": "#0b7285"
+  },
+  {
+   "id": 166,
+   "en": "It will only take a few minutes.",
+   "fa": "فقط چند دقیقه طول می‌کشد.",
+   "emoji": "🛂",
+   "topic": 0,
+   "lesson": "l002",
+   "category": "گمرک و پاسپورت",
+   "color": "#0b7285"
+  },
+  {
+   "id": 167,
+   "en": "Am I free to go?",
+   "fa": "می‌توانم بروم؟",
+   "emoji": "🛂",
+   "topic": 0,
+   "lesson": "l002",
+   "category": "گمرک و پاسپورت",
+   "color": "#0b7285"
+  },
+  {
+   "id": 168,
+   "en": "You may go now.",
+   "fa": "حالا می‌توانید بروید.",
+   "emoji": "🛂",
+   "topic": 0,
+   "lesson": "l002",
+   "category": "گمرک و پاسپورت",
+   "color": "#0b7285"
+  },
+  {
+   "id": 169,
+   "en": "Where is the exit?",
+   "fa": "خروجی کجاست؟",
+   "emoji": "🛂",
+   "topic": 0,
+   "lesson": "l002",
+   "category": "گمرک و پاسپورت",
+   "color": "#0b7285"
+  },
+  {
+   "id": 170,
+   "en": "Where is the green channel?",
+   "fa": "مسیر سبز (بدون اظهار) کجاست؟",
+   "emoji": "🛂",
+   "topic": 0,
+   "lesson": "l002",
+   "category": "گمرک و پاسپورت",
+   "color": "#0b7285"
+  },
+  {
+   "id": 171,
+   "en": "Where is the red channel?",
+   "fa": "مسیر قرمز (دارای اظهار) کجاست؟",
+   "emoji": "🛂",
+   "topic": 0,
+   "lesson": "l002",
+   "category": "گمرک و پاسپورت",
+   "color": "#0b7285"
+  },
+  {
+   "id": 172,
+   "en": "I'd like to apply for a visa extension.",
+   "fa": "می‌خواهم برای تمدید ویزا درخواست بدهم.",
+   "emoji": "🛂",
+   "topic": 0,
+   "lesson": "l002",
+   "category": "گمرک و پاسپورت",
+   "color": "#0b7285"
+  },
+  {
+   "id": 173,
+   "en": "Which documents do I need?",
+   "fa": "به چه مدارکی نیاز دارم؟",
+   "emoji": "🛂",
+   "topic": 0,
+   "lesson": "l002",
+   "category": "گمرک و پاسپورت",
+   "color": "#0b7285"
+  },
+  {
+   "id": 174,
+   "en": "I need a photocopy of my passport.",
+   "fa": "یک کپی از پاسپورتم لازم دارم.",
+   "emoji": "🛂",
+   "topic": 0,
+   "lesson": "l002",
+   "category": "گمرک و پاسپورت",
+   "color": "#0b7285"
+  },
+  {
+   "id": 175,
+   "en": "I have two passport photos.",
+   "fa": "دو عکس پاسپورتی دارم.",
+   "emoji": "🛂",
+   "topic": 0,
+   "lesson": "l002",
+   "category": "گمرک و پاسپورت",
+   "color": "#0b7285"
+  },
+  {
+   "id": 176,
+   "en": "How long does the process take?",
+   "fa": "این کار چقدر طول می‌کشد؟",
+   "emoji": "🛂",
+   "topic": 0,
+   "lesson": "l002",
+   "category": "گمرک و پاسپورت",
+   "color": "#0b7285"
+  },
+  {
+   "id": 177,
+   "en": "Is there a fee for the visa?",
+   "fa": "برای ویزا هزینه‌ای هست؟",
+   "emoji": "🛂",
+   "topic": 0,
+   "lesson": "l002",
+   "category": "گمرک و پاسپورت",
+   "color": "#0b7285"
+  },
+  {
+   "id": 178,
+   "en": "I have a transit visa.",
+   "fa": "ویزای ترانزیت دارم.",
+   "emoji": "🛂",
+   "topic": 0,
+   "lesson": "l002",
+   "category": "گمرک و پاسپورت",
+   "color": "#0b7285"
+  },
+  {
+   "id": 179,
+   "en": "I'm only passing through.",
+   "fa": "فقط در حال عبور هستم.",
+   "emoji": "🛂",
+   "topic": 0,
+   "lesson": "l002",
+   "category": "گمرک و پاسپورت",
+   "color": "#0b7285"
+  },
+  {
+   "id": 180,
+   "en": "My connecting flight is in three hours.",
+   "fa": "پرواز بعدی‌ام سه ساعت دیگر است.",
+   "emoji": "🛂",
+   "topic": 0,
+   "lesson": "l002",
+   "category": "گمرک و پاسپورت",
+   "color": "#0b7285"
+  },
+  {
+   "id": 181,
+   "en": "I'm travelling with my family.",
+   "fa": "با خانواده‌ام سفر می‌کنم.",
+   "emoji": "🛂",
+   "topic": 0,
+   "lesson": "l002",
+   "category": "گمرک و پاسپورت",
+   "color": "#0b7285"
+  },
+  {
+   "id": 182,
+   "en": "This is my wife and these are my children.",
+   "fa": "این همسرم است و اینها فرزندانم هستند.",
+   "emoji": "🛂",
+   "topic": 0,
+   "lesson": "l002",
+   "category": "گمرک و پاسپورت",
+   "color": "#0b7285"
+  },
+  {
+   "id": 183,
+   "en": "Here are their passports.",
+   "fa": "پاسپورت‌های آنها اینجاست.",
+   "emoji": "🛂",
+   "topic": 0,
+   "lesson": "l002",
+   "category": "گمرک و پاسپورت",
+   "color": "#0b7285"
+  },
+  {
+   "id": 184,
+   "en": "My son is under twelve.",
+   "fa": "پسرم زیر دوازده سال است.",
+   "emoji": "🛂",
+   "topic": 0,
+   "lesson": "l002",
+   "category": "گمرک و پاسپورت",
+   "color": "#0b7285"
+  },
+  {
+   "id": 185,
+   "en": "Do children need a separate form?",
+   "fa": "کودکان فرم جداگانه لازم دارند؟",
+   "emoji": "🛂",
+   "topic": 0,
+   "lesson": "l002",
+   "category": "گمرک و پاسپورت",
+   "color": "#0b7285"
+  },
+  {
+   "id": 186,
+   "en": "I'm a resident of this country.",
+   "fa": "من ساکن این کشور هستم.",
+   "emoji": "🛂",
+   "topic": 0,
+   "lesson": "l002",
+   "category": "گمرک و پاسپورت",
+   "color": "#0b7285"
+  },
+  {
+   "id": 187,
+   "en": "I'm a citizen.",
+   "fa": "من شهروند هستم.",
+   "emoji": "🛂",
+   "topic": 0,
+   "lesson": "l002",
+   "category": "گمرک و پاسپورت",
+   "color": "#0b7285"
+  },
+  {
+   "id": 188,
+   "en": "Here is my residence permit.",
+   "fa": "این اجازه اقامت من است.",
+   "emoji": "🛂",
+   "topic": 0,
+   "lesson": "l002",
+   "category": "گمرک و پاسپورت",
+   "color": "#0b7285"
+  },
+  {
+   "id": 189,
+   "en": "My name is spelled differently on the ticket.",
+   "fa": "اسم من روی بلیت جور دیگری نوشته شده.",
+   "emoji": "🛂",
+   "topic": 0,
+   "lesson": "l002",
+   "category": "گمرک و پاسپورت",
+   "color": "#0b7285"
+  },
+  {
+   "id": 190,
+   "en": "There is a mistake in my date of birth.",
+   "fa": "در تاریخ تولدم اشتباهی هست.",
+   "emoji": "🛂",
+   "topic": 0,
+   "lesson": "l002",
+   "category": "گمرک و پاسپورت",
+   "color": "#0b7285"
+  },
+  {
+   "id": 191,
+   "en": "Please correct this error.",
+   "fa": "لطفاً این اشتباه را اصلاح کنید.",
+   "emoji": "🛂",
+   "topic": 0,
+   "lesson": "l002",
+   "category": "گمرک و پاسپورت",
+   "color": "#0b7285"
+  },
+  {
+   "id": 192,
+   "en": "Could I speak to a supervisor?",
+   "fa": "می‌توانم با سرپرست صحبت کنم؟",
+   "emoji": "🛂",
+   "topic": 0,
+   "lesson": "l002",
+   "category": "گمرک و پاسپورت",
+   "color": "#0b7285"
+  },
+  {
+   "id": 193,
+   "en": "Is there an immigration office here?",
+   "fa": "اینجا دفتر مهاجرت هست؟",
+   "emoji": "🛂",
+   "topic": 0,
+   "lesson": "l002",
+   "category": "گمرک و پاسپورت",
+   "color": "#0b7285"
+  },
+  {
+   "id": 194,
+   "en": "Where is the information desk?",
+   "fa": "میز اطلاعات کجاست؟",
+   "emoji": "🛂",
+   "topic": 0,
+   "lesson": "l002",
+   "category": "گمرک و پاسپورت",
+   "color": "#0b7285"
+  },
+  {
+   "id": 195,
+   "en": "Is there a currency exchange nearby?",
+   "fa": "صرافی این نزدیکی هست؟",
+   "emoji": "🛂",
+   "topic": 0,
+   "lesson": "l002",
+   "category": "گمرک و پاسپورت",
+   "color": "#0b7285"
+  },
+  {
+   "id": 196,
+   "en": "I'd like to exchange some money.",
+   "fa": "می‌خواهم مقداری پول تبدیل کنم.",
+   "emoji": "🛂",
+   "topic": 0,
+   "lesson": "l002",
+   "category": "گمرک و پاسپورت",
+   "color": "#0b7285"
+  },
+  {
+   "id": 197,
+   "en": "Thank you for your help.",
+   "fa": "بابت کمکتان ممنونم.",
+   "emoji": "🛂",
+   "topic": 0,
+   "lesson": "l002",
+   "category": "گمرک و پاسپورت",
+   "color": "#0b7285"
+  },
+  {
+   "id": 198,
+   "en": "Sorry for the delay.",
+   "fa": "بابت تأخیر معذرت می‌خواهم.",
+   "emoji": "🛂",
+   "topic": 0,
+   "lesson": "l002",
+   "category": "گمرک و پاسپورت",
+   "color": "#0b7285"
+  },
+  {
+   "id": 199,
+   "en": "Have a pleasant trip.",
+   "fa": "سفر خوشی داشته باشید.",
+   "emoji": "🛂",
+   "topic": 0,
+   "lesson": "l002",
+   "category": "گمرک و پاسپورت",
+   "color": "#0b7285"
+  },
+  {
+   "id": 200,
+   "en": "Welcome, and thank you.",
+   "fa": "خوش آمدید و ممنون.",
+   "emoji": "🛂",
+   "topic": 0,
+   "lesson": "l002",
+   "category": "گمرک و پاسپورت",
+   "color": "#0b7285"
+  }
+ ]
+}

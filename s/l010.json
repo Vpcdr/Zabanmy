@@ -1,0 +1,1005 @@
+{
+ "lesson": "l010",
+ "items": [
+  {
+   "id": 901,
+   "en": "Would you mind taking a picture of the two of us?",
+   "fa": "زحمتی نیست از ما دو نفر عکس بگیرید؟",
+   "emoji": "📸",
+   "topic": 0,
+   "lesson": "l010",
+   "category": "عکاسی و یادگاری",
+   "color": "#0b7285"
+  },
+  {
+   "id": 902,
+   "en": "Just press this button.",
+   "fa": "فقط این دکمه را بزنید.",
+   "emoji": "📸",
+   "topic": 0,
+   "lesson": "l010",
+   "category": "عکاسی و یادگاری",
+   "color": "#0b7285"
+  },
+  {
+   "id": 903,
+   "en": "Could you take one more, just in case?",
+   "fa": "می‌توانید یکی دیگر هم بگیرید، محض احتیاط؟",
+   "emoji": "📸",
+   "topic": 0,
+   "lesson": "l010",
+   "category": "عکاسی و یادگاری",
+   "color": "#0b7285"
+  },
+  {
+   "id": 904,
+   "en": "Could you take it vertically?",
+   "fa": "می‌توانید عمودی بگیرید؟",
+   "emoji": "📸",
+   "topic": 0,
+   "lesson": "l010",
+   "category": "عکاسی و یادگاری",
+   "color": "#0b7285"
+  },
+  {
+   "id": 905,
+   "en": "Please get the whole building in the picture.",
+   "fa": "لطفاً کل ساختمان در عکس باشد.",
+   "emoji": "📸",
+   "topic": 0,
+   "lesson": "l010",
+   "category": "عکاسی و یادگاری",
+   "color": "#0b7285"
+  },
+  {
+   "id": 906,
+   "en": "Could you step back a little?",
+   "fa": "می‌توانید کمی عقب بروید؟",
+   "emoji": "📸",
+   "topic": 0,
+   "lesson": "l010",
+   "category": "عکاسی و یادگاری",
+   "color": "#0b7285"
+  },
+  {
+   "id": 907,
+   "en": "Let's stand in front of the fountain.",
+   "fa": "بیا جلوی فواره بایستیم.",
+   "emoji": "📸",
+   "topic": 0,
+   "lesson": "l010",
+   "category": "عکاسی و یادگاری",
+   "color": "#0b7285"
+  },
+  {
+   "id": 908,
+   "en": "Everyone ready?",
+   "fa": "همه آماده‌اید؟",
+   "emoji": "📸",
+   "topic": 0,
+   "lesson": "l010",
+   "category": "عکاسی و یادگاری",
+   "color": "#0b7285"
+  },
+  {
+   "id": 909,
+   "en": "Smile, please!",
+   "fa": "لبخند بزنید!",
+   "emoji": "📸",
+   "topic": 0,
+   "lesson": "l010",
+   "category": "عکاسی و یادگاری",
+   "color": "#0b7285"
+  },
+  {
+   "id": 910,
+   "en": "One, two, three, smile!",
+   "fa": "یک، دو، سه، لبخند!",
+   "emoji": "📸",
+   "topic": 0,
+   "lesson": "l010",
+   "category": "عکاسی و یادگاری",
+   "color": "#0b7285"
+  },
+  {
+   "id": 911,
+   "en": "That's a great shot.",
+   "fa": "عکس عالی‌ای شد.",
+   "emoji": "📸",
+   "topic": 0,
+   "lesson": "l010",
+   "category": "عکاسی و یادگاری",
+   "color": "#0b7285"
+  },
+  {
+   "id": 912,
+   "en": "Could I see it?",
+   "fa": "می‌توانم ببینمش؟",
+   "emoji": "📸",
+   "topic": 0,
+   "lesson": "l010",
+   "category": "عکاسی و یادگاری",
+   "color": "#0b7285"
+  },
+  {
+   "id": 913,
+   "en": "I blinked in that one.",
+   "fa": "توی این یکی چشمم بسته شد.",
+   "emoji": "📸",
+   "topic": 0,
+   "lesson": "l010",
+   "category": "عکاسی و یادگاری",
+   "color": "#0b7285"
+  },
+  {
+   "id": 914,
+   "en": "Let's take another one.",
+   "fa": "یکی دیگر بگیریم.",
+   "emoji": "📸",
+   "topic": 0,
+   "lesson": "l010",
+   "category": "عکاسی و یادگاری",
+   "color": "#0b7285"
+  },
+  {
+   "id": 915,
+   "en": "Let's take a group photo.",
+   "fa": "یک عکس گروهی بگیریم.",
+   "emoji": "📸",
+   "topic": 0,
+   "lesson": "l010",
+   "category": "عکاسی و یادگاری",
+   "color": "#0b7285"
+  },
+  {
+   "id": 916,
+   "en": "Everyone, get closer together.",
+   "fa": "همه نزدیک‌تر بایستید.",
+   "emoji": "📸",
+   "topic": 0,
+   "lesson": "l010",
+   "category": "عکاسی و یادگاری",
+   "color": "#0b7285"
+  },
+  {
+   "id": 917,
+   "en": "Let's take a selfie.",
+   "fa": "بیا سلفی بگیریم.",
+   "emoji": "📸",
+   "topic": 0,
+   "lesson": "l010",
+   "category": "عکاسی و یادگاری",
+   "color": "#0b7285"
+  },
+  {
+   "id": 918,
+   "en": "I'll use the selfie stick.",
+   "fa": "از مونوپاد استفاده می‌کنم.",
+   "emoji": "📸",
+   "topic": 0,
+   "lesson": "l010",
+   "category": "عکاسی و یادگاری",
+   "color": "#0b7285"
+  },
+  {
+   "id": 919,
+   "en": "Hold the camera steady.",
+   "fa": "دوربین را ثابت نگه دارید.",
+   "emoji": "📸",
+   "topic": 0,
+   "lesson": "l010",
+   "category": "عکاسی و یادگاری",
+   "color": "#0b7285"
+  },
+  {
+   "id": 920,
+   "en": "The light is perfect here.",
+   "fa": "نور اینجا عالی است.",
+   "emoji": "📸",
+   "topic": 0,
+   "lesson": "l010",
+   "category": "عکاسی و یادگاری",
+   "color": "#0b7285"
+  },
+  {
+   "id": 921,
+   "en": "The sunset is beautiful tonight.",
+   "fa": "غروب امشب زیباست.",
+   "emoji": "📸",
+   "topic": 0,
+   "lesson": "l010",
+   "category": "عکاسی و یادگاری",
+   "color": "#0b7285"
+  },
+  {
+   "id": 922,
+   "en": "Let's come back at sunrise.",
+   "fa": "بیا هنگام طلوع برگردیم.",
+   "emoji": "📸",
+   "topic": 0,
+   "lesson": "l010",
+   "category": "عکاسی و یادگاری",
+   "color": "#0b7285"
+  },
+  {
+   "id": 923,
+   "en": "Is it okay to take photos here?",
+   "fa": "گرفتن عکس اینجا اشکالی ندارد؟",
+   "emoji": "📸",
+   "topic": 0,
+   "lesson": "l010",
+   "category": "عکاسی و یادگاری",
+   "color": "#0b7285"
+  },
+  {
+   "id": 924,
+   "en": "May I take a picture of you?",
+   "fa": "می‌توانم از شما عکس بگیرم؟",
+   "emoji": "📸",
+   "topic": 0,
+   "lesson": "l010",
+   "category": "عکاسی و یادگاری",
+   "color": "#0b7285"
+  },
+  {
+   "id": 925,
+   "en": "Do you mind if I take a photo of your shop?",
+   "fa": "اشکالی دارد از مغازه‌تان عکس بگیرم؟",
+   "emoji": "📸",
+   "topic": 0,
+   "lesson": "l010",
+   "category": "عکاسی و یادگاری",
+   "color": "#0b7285"
+  },
+  {
+   "id": 926,
+   "en": "Please don't post this online.",
+   "fa": "لطفاً این را آنلاین منتشر نکنید.",
+   "emoji": "📸",
+   "topic": 0,
+   "lesson": "l010",
+   "category": "عکاسی و یادگاری",
+   "color": "#0b7285"
+  },
+  {
+   "id": 927,
+   "en": "I'll send you the photos later.",
+   "fa": "عکس‌ها را بعداً برایتان می‌فرستم.",
+   "emoji": "📸",
+   "topic": 0,
+   "lesson": "l010",
+   "category": "عکاسی و یادگاری",
+   "color": "#0b7285"
+  },
+  {
+   "id": 928,
+   "en": "What is your email address?",
+   "fa": "آدرس ایمیل شما چیست؟",
+   "emoji": "📸",
+   "topic": 0,
+   "lesson": "l010",
+   "category": "عکاسی و یادگاری",
+   "color": "#0b7285"
+  },
+  {
+   "id": 929,
+   "en": "Can you send them to me on WhatsApp?",
+   "fa": "می‌توانید در واتساپ برایم بفرستید؟",
+   "emoji": "📸",
+   "topic": 0,
+   "lesson": "l010",
+   "category": "عکاسی و یادگاری",
+   "color": "#0b7285"
+  },
+  {
+   "id": 930,
+   "en": "Let's share the photos with the group.",
+   "fa": "عکس‌ها را با گروه به اشتراک بگذاریم.",
+   "emoji": "📸",
+   "topic": 0,
+   "lesson": "l010",
+   "category": "عکاسی و یادگاری",
+   "color": "#0b7285"
+  },
+  {
+   "id": 931,
+   "en": "My phone battery is low.",
+   "fa": "باتری گوشی‌ام کم است.",
+   "emoji": "📸",
+   "topic": 0,
+   "lesson": "l010",
+   "category": "عکاسی و یادگاری",
+   "color": "#0b7285"
+  },
+  {
+   "id": 932,
+   "en": "My memory card is full.",
+   "fa": "حافظه‌ام پر شده است.",
+   "emoji": "📸",
+   "topic": 0,
+   "lesson": "l010",
+   "category": "عکاسی و یادگاری",
+   "color": "#0b7285"
+  },
+  {
+   "id": 933,
+   "en": "I need to delete some photos.",
+   "fa": "باید چند عکس را پاک کنم.",
+   "emoji": "📸",
+   "topic": 0,
+   "lesson": "l010",
+   "category": "عکاسی و یادگاری",
+   "color": "#0b7285"
+  },
+  {
+   "id": 934,
+   "en": "I need a new memory card.",
+   "fa": "یک کارت حافظه جدید لازم دارم.",
+   "emoji": "📸",
+   "topic": 0,
+   "lesson": "l010",
+   "category": "عکاسی و یادگاری",
+   "color": "#0b7285"
+  },
+  {
+   "id": 935,
+   "en": "Where can I print my photos?",
+   "fa": "کجا می‌توانم عکس‌هایم را چاپ کنم؟",
+   "emoji": "📸",
+   "topic": 0,
+   "lesson": "l010",
+   "category": "عکاسی و یادگاری",
+   "color": "#0b7285"
+  },
+  {
+   "id": 936,
+   "en": "I'd like to print these photos.",
+   "fa": "می‌خواهم این عکس‌ها را چاپ کنم.",
+   "emoji": "📸",
+   "topic": 0,
+   "lesson": "l010",
+   "category": "عکاسی و یادگاری",
+   "color": "#0b7285"
+  },
+  {
+   "id": 937,
+   "en": "What size would you like?",
+   "fa": "چه اندازه‌ای می‌خواهید؟",
+   "emoji": "📸",
+   "topic": 0,
+   "lesson": "l010",
+   "category": "عکاسی و یادگاری",
+   "color": "#0b7285"
+  },
+  {
+   "id": 938,
+   "en": "Could you put them in an album?",
+   "fa": "می‌توانید در آلبوم بگذارید؟",
+   "emoji": "📸",
+   "topic": 0,
+   "lesson": "l010",
+   "category": "عکاسی و یادگاری",
+   "color": "#0b7285"
+  },
+  {
+   "id": 939,
+   "en": "I'd like a photo frame.",
+   "fa": "یک قاب عکس می‌خواهم.",
+   "emoji": "📸",
+   "topic": 0,
+   "lesson": "l010",
+   "category": "عکاسی و یادگاری",
+   "color": "#0b7285"
+  },
+  {
+   "id": 940,
+   "en": "I'm looking for a souvenir for my mother.",
+   "fa": "دنبال سوغاتی برای مادرم می‌گردم.",
+   "emoji": "📸",
+   "topic": 0,
+   "lesson": "l010",
+   "category": "عکاسی و یادگاری",
+   "color": "#0b7285"
+  },
+  {
+   "id": 941,
+   "en": "What do people usually buy here?",
+   "fa": "مردم معمولاً اینجا چه می‌خرند؟",
+   "emoji": "📸",
+   "topic": 0,
+   "lesson": "l010",
+   "category": "عکاسی و یادگاری",
+   "color": "#0b7285"
+  },
+  {
+   "id": 942,
+   "en": "Is this handmade?",
+   "fa": "این دست‌ساز است؟",
+   "emoji": "📸",
+   "topic": 0,
+   "lesson": "l010",
+   "category": "عکاسی و یادگاری",
+   "color": "#0b7285"
+  },
+  {
+   "id": 943,
+   "en": "Is it made locally?",
+   "fa": "محلی ساخته شده؟",
+   "emoji": "📸",
+   "topic": 0,
+   "lesson": "l010",
+   "category": "عکاسی و یادگاری",
+   "color": "#0b7285"
+  },
+  {
+   "id": 944,
+   "en": "What is this made of?",
+   "fa": "این از چه ساخته شده؟",
+   "emoji": "📸",
+   "topic": 0,
+   "lesson": "l010",
+   "category": "عکاسی و یادگاری",
+   "color": "#0b7285"
+  },
+  {
+   "id": 945,
+   "en": "It's a traditional craft.",
+   "fa": "یک صنعت دستی سنتی است.",
+   "emoji": "📸",
+   "topic": 0,
+   "lesson": "l010",
+   "category": "عکاسی و یادگاری",
+   "color": "#0b7285"
+  },
+  {
+   "id": 946,
+   "en": "How much is this magnet?",
+   "fa": "این آهن‌ربای یخچالی چند است؟",
+   "emoji": "📸",
+   "topic": 0,
+   "lesson": "l010",
+   "category": "عکاسی و یادگاری",
+   "color": "#0b7285"
+  },
+  {
+   "id": 947,
+   "en": "I'd like a postcard.",
+   "fa": "یک کارت‌پستال می‌خواهم.",
+   "emoji": "📸",
+   "topic": 0,
+   "lesson": "l010",
+   "category": "عکاسی و یادگاری",
+   "color": "#0b7285"
+  },
+  {
+   "id": 948,
+   "en": "Do you sell stamps?",
+   "fa": "تمبر می‌فروشید؟",
+   "emoji": "📸",
+   "topic": 0,
+   "lesson": "l010",
+   "category": "عکاسی و یادگاری",
+   "color": "#0b7285"
+  },
+  {
+   "id": 949,
+   "en": "I'd like to send this postcard to Iran.",
+   "fa": "می‌خواهم این کارت‌پستال را به ایران بفرستم.",
+   "emoji": "📸",
+   "topic": 0,
+   "lesson": "l010",
+   "category": "عکاسی و یادگاری",
+   "color": "#0b7285"
+  },
+  {
+   "id": 950,
+   "en": "Could you wrap it as a gift?",
+   "fa": "می‌توانید کادو کنید؟",
+   "emoji": "📸",
+   "topic": 0,
+   "lesson": "l010",
+   "category": "عکاسی و یادگاری",
+   "color": "#0b7285"
+  },
+  {
+   "id": 951,
+   "en": "It's a gift for a friend.",
+   "fa": "هدیه‌ای برای یک دوست است.",
+   "emoji": "📸",
+   "topic": 0,
+   "lesson": "l010",
+   "category": "عکاسی و یادگاری",
+   "color": "#0b7285"
+  },
+  {
+   "id": 952,
+   "en": "Do you have a smaller version?",
+   "fa": "نسخه کوچک‌تر دارید؟",
+   "emoji": "📸",
+   "topic": 0,
+   "lesson": "l010",
+   "category": "عکاسی و یادگاری",
+   "color": "#0b7285"
+  },
+  {
+   "id": 953,
+   "en": "Is there a discount if I buy three?",
+   "fa": "اگر سه تا بخرم تخفیف دارد؟",
+   "emoji": "📸",
+   "topic": 0,
+   "lesson": "l010",
+   "category": "عکاسی و یادگاری",
+   "color": "#0b7285"
+  },
+  {
+   "id": 954,
+   "en": "I'll take two of these.",
+   "fa": "دو تا از این‌ها را می‌گیرم.",
+   "emoji": "📸",
+   "topic": 0,
+   "lesson": "l010",
+   "category": "عکاسی و یادگاری",
+   "color": "#0b7285"
+  },
+  {
+   "id": 955,
+   "en": "Could you pack it carefully?",
+   "fa": "می‌توانید با دقت بسته‌بندی کنید؟",
+   "emoji": "📸",
+   "topic": 0,
+   "lesson": "l010",
+   "category": "عکاسی و یادگاری",
+   "color": "#0b7285"
+  },
+  {
+   "id": 956,
+   "en": "It's fragile.",
+   "fa": "شکستنی است.",
+   "emoji": "📸",
+   "topic": 0,
+   "lesson": "l010",
+   "category": "عکاسی و یادگاری",
+   "color": "#0b7285"
+  },
+  {
+   "id": 957,
+   "en": "Will it fit in my suitcase?",
+   "fa": "در چمدانم جا می‌شود؟",
+   "emoji": "📸",
+   "topic": 0,
+   "lesson": "l010",
+   "category": "عکاسی و یادگاری",
+   "color": "#0b7285"
+  },
+  {
+   "id": 958,
+   "en": "Can I take this on the plane?",
+   "fa": "می‌توانم این را با هواپیما ببرم؟",
+   "emoji": "📸",
+   "topic": 0,
+   "lesson": "l010",
+   "category": "عکاسی و یادگاری",
+   "color": "#0b7285"
+  },
+  {
+   "id": 959,
+   "en": "Do I have to pay tax on this?",
+   "fa": "باید برای این مالیات بدهم؟",
+   "emoji": "📸",
+   "topic": 0,
+   "lesson": "l010",
+   "category": "عکاسی و یادگاری",
+   "color": "#0b7285"
+  },
+  {
+   "id": 960,
+   "en": "Can I get a tax refund?",
+   "fa": "می‌توانم مالیات را پس بگیرم؟",
+   "emoji": "📸",
+   "topic": 0,
+   "lesson": "l010",
+   "category": "عکاسی و یادگاری",
+   "color": "#0b7285"
+  },
+  {
+   "id": 961,
+   "en": "I'd like to keep a journal of my trip.",
+   "fa": "می‌خواهم از سفرم دفترچه خاطرات بنویسم.",
+   "emoji": "📸",
+   "topic": 0,
+   "lesson": "l010",
+   "category": "عکاسی و یادگاری",
+   "color": "#0b7285"
+  },
+  {
+   "id": 962,
+   "en": "I write down everything I see.",
+   "fa": "هر چه می‌بینم یادداشت می‌کنم.",
+   "emoji": "📸",
+   "topic": 0,
+   "lesson": "l010",
+   "category": "عکاسی و یادگاری",
+   "color": "#0b7285"
+  },
+  {
+   "id": 963,
+   "en": "I'll never forget this day.",
+   "fa": "این روز را هرگز فراموش نمی‌کنم.",
+   "emoji": "📸",
+   "topic": 0,
+   "lesson": "l010",
+   "category": "عکاسی و یادگاری",
+   "color": "#0b7285"
+  },
+  {
+   "id": 964,
+   "en": "This is a memory I'll keep forever.",
+   "fa": "این خاطره‌ای است که همیشه نگه می‌دارم.",
+   "emoji": "📸",
+   "topic": 0,
+   "lesson": "l010",
+   "category": "عکاسی و یادگاری",
+   "color": "#0b7285"
+  },
+  {
+   "id": 965,
+   "en": "I want to capture this moment.",
+   "fa": "می‌خواهم این لحظه را ثبت کنم.",
+   "emoji": "📸",
+   "topic": 0,
+   "lesson": "l010",
+   "category": "عکاسی و یادگاری",
+   "color": "#0b7285"
+  },
+  {
+   "id": 966,
+   "en": "Look at that view!",
+   "fa": "به آن منظره نگاه کن!",
+   "emoji": "📸",
+   "topic": 0,
+   "lesson": "l010",
+   "category": "عکاسی و یادگاری",
+   "color": "#0b7285"
+  },
+  {
+   "id": 967,
+   "en": "It looks even better in person.",
+   "fa": "از نزدیک حتی قشنگ‌تر است.",
+   "emoji": "📸",
+   "topic": 0,
+   "lesson": "l010",
+   "category": "عکاسی و یادگاری",
+   "color": "#0b7285"
+  },
+  {
+   "id": 968,
+   "en": "The colours are incredible.",
+   "fa": "رنگ‌ها باورنکردنی‌اند.",
+   "emoji": "📸",
+   "topic": 0,
+   "lesson": "l010",
+   "category": "عکاسی و یادگاری",
+   "color": "#0b7285"
+  },
+  {
+   "id": 969,
+   "en": "This will make a great postcard.",
+   "fa": "این یک کارت‌پستال عالی می‌شود.",
+   "emoji": "📸",
+   "topic": 0,
+   "lesson": "l010",
+   "category": "عکاسی و یادگاری",
+   "color": "#0b7285"
+  },
+  {
+   "id": 970,
+   "en": "Let's take a panoramic photo.",
+   "fa": "بیا عکس پانوراما بگیریم.",
+   "emoji": "📸",
+   "topic": 0,
+   "lesson": "l010",
+   "category": "عکاسی و یادگاری",
+   "color": "#0b7285"
+  },
+  {
+   "id": 971,
+   "en": "I'm recording a video.",
+   "fa": "دارم ویدیو ضبط می‌کنم.",
+   "emoji": "📸",
+   "topic": 0,
+   "lesson": "l010",
+   "category": "عکاسی و یادگاری",
+   "color": "#0b7285"
+  },
+  {
+   "id": 972,
+   "en": "Let's film the street performers.",
+   "fa": "بیا هنرمندان خیابانی را فیلم بگیریم.",
+   "emoji": "📸",
+   "topic": 0,
+   "lesson": "l010",
+   "category": "عکاسی و یادگاری",
+   "color": "#0b7285"
+  },
+  {
+   "id": 973,
+   "en": "Can I take a video here?",
+   "fa": "می‌توانم اینجا فیلم بگیرم؟",
+   "emoji": "📸",
+   "topic": 0,
+   "lesson": "l010",
+   "category": "عکاسی و یادگاری",
+   "color": "#0b7285"
+  },
+  {
+   "id": 974,
+   "en": "I'm going to post this on social media.",
+   "fa": "می‌خواهم این را در شبکه‌های اجتماعی بگذارم.",
+   "emoji": "📸",
+   "topic": 0,
+   "lesson": "l010",
+   "category": "عکاسی و یادگاری",
+   "color": "#0b7285"
+  },
+  {
+   "id": 975,
+   "en": "I'll tag you in the photo.",
+   "fa": "شما را در عکس تگ می‌کنم.",
+   "emoji": "📸",
+   "topic": 0,
+   "lesson": "l010",
+   "category": "عکاسی و یادگاری",
+   "color": "#0b7285"
+  },
+  {
+   "id": 976,
+   "en": "Please share the location with me.",
+   "fa": "لطفاً موقعیت مکانی را برایم بفرستید.",
+   "emoji": "📸",
+   "topic": 0,
+   "lesson": "l010",
+   "category": "عکاسی و یادگاری",
+   "color": "#0b7285"
+  },
+  {
+   "id": 977,
+   "en": "My drone is not allowed here.",
+   "fa": "پهپاد من اینجا مجاز نیست.",
+   "emoji": "📸",
+   "topic": 0,
+   "lesson": "l010",
+   "category": "عکاسی و یادگاری",
+   "color": "#0b7285"
+  },
+  {
+   "id": 978,
+   "en": "Is it allowed to use a tripod?",
+   "fa": "استفاده از سه‌پایه مجاز است؟",
+   "emoji": "📸",
+   "topic": 0,
+   "lesson": "l010",
+   "category": "عکاسی و یادگاری",
+   "color": "#0b7285"
+  },
+  {
+   "id": 979,
+   "en": "I need to charge my camera.",
+   "fa": "باید دوربینم را شارژ کنم.",
+   "emoji": "📸",
+   "topic": 0,
+   "lesson": "l010",
+   "category": "عکاسی و یادگاری",
+   "color": "#0b7285"
+  },
+  {
+   "id": 980,
+   "en": "Do you sell batteries?",
+   "fa": "باتری می‌فروشید؟",
+   "emoji": "📸",
+   "topic": 0,
+   "lesson": "l010",
+   "category": "عکاسی و یادگاری",
+   "color": "#0b7285"
+  },
+  {
+   "id": 981,
+   "en": "Could you recommend a photo spot?",
+   "fa": "می‌توانید یک نقطه خوب برای عکاسی پیشنهاد کنید؟",
+   "emoji": "📸",
+   "topic": 0,
+   "lesson": "l010",
+   "category": "عکاسی و یادگاری",
+   "color": "#0b7285"
+  },
+  {
+   "id": 982,
+   "en": "Where is the best place for sunset photos?",
+   "fa": "بهترین جا برای عکس غروب کجاست؟",
+   "emoji": "📸",
+   "topic": 0,
+   "lesson": "l010",
+   "category": "عکاسی و یادگاری",
+   "color": "#0b7285"
+  },
+  {
+   "id": 983,
+   "en": "I lost my camera.",
+   "fa": "دوربینم را گم کرده‌ام.",
+   "emoji": "📸",
+   "topic": 0,
+   "lesson": "l010",
+   "category": "عکاسی و یادگاری",
+   "color": "#0b7285"
+  },
+  {
+   "id": 984,
+   "en": "Someone has stolen my phone.",
+   "fa": "کسی گوشی‌ام را دزدیده است.",
+   "emoji": "📸",
+   "topic": 0,
+   "lesson": "l010",
+   "category": "عکاسی و یادگاری",
+   "color": "#0b7285"
+  },
+  {
+   "id": 985,
+   "en": "I need to report a theft.",
+   "fa": "باید دزدی را گزارش کنم.",
+   "emoji": "📸",
+   "topic": 0,
+   "lesson": "l010",
+   "category": "عکاسی و یادگاری",
+   "color": "#0b7285"
+  },
+  {
+   "id": 986,
+   "en": "I left my camera on the bus.",
+   "fa": "دوربینم را در اتوبوس جا گذاشته‌ام.",
+   "emoji": "📸",
+   "topic": 0,
+   "lesson": "l010",
+   "category": "عکاسی و یادگاری",
+   "color": "#0b7285"
+  },
+  {
+   "id": 987,
+   "en": "My photos are backed up in the cloud.",
+   "fa": "عکس‌هایم در فضای ابری پشتیبان‌گیری شده است.",
+   "emoji": "📸",
+   "topic": 0,
+   "lesson": "l010",
+   "category": "عکاسی و یادگاری",
+   "color": "#0b7285"
+  },
+  {
+   "id": 988,
+   "en": "I'll edit them when I get home.",
+   "fa": "وقتی رسیدم خانه ویرایششان می‌کنم.",
+   "emoji": "📸",
+   "topic": 0,
+   "lesson": "l010",
+   "category": "عکاسی و یادگاری",
+   "color": "#0b7285"
+  },
+  {
+   "id": 989,
+   "en": "I took over five hundred photos.",
+   "fa": "بیش از پانصد عکس گرفتم.",
+   "emoji": "📸",
+   "topic": 0,
+   "lesson": "l010",
+   "category": "عکاسی و یادگاری",
+   "color": "#0b7285"
+  },
+  {
+   "id": 990,
+   "en": "Let me show you my favourite one.",
+   "fa": "بگذار عکس موردعلاقه‌ام را نشانت بدهم.",
+   "emoji": "📸",
+   "topic": 0,
+   "lesson": "l010",
+   "category": "عکاسی و یادگاری",
+   "color": "#0b7285"
+  },
+  {
+   "id": 991,
+   "en": "You look great in this picture.",
+   "fa": "در این عکس عالی افتاده‌ای.",
+   "emoji": "📸",
+   "topic": 0,
+   "lesson": "l010",
+   "category": "عکاسی و یادگاری",
+   "color": "#0b7285"
+  },
+  {
+   "id": 992,
+   "en": "This one is blurry.",
+   "fa": "این یکی تار است.",
+   "emoji": "📸",
+   "topic": 0,
+   "lesson": "l010",
+   "category": "عکاسی و یادگاری",
+   "color": "#0b7285"
+  },
+  {
+   "id": 993,
+   "en": "This is out of focus.",
+   "fa": "این فوکوس نیست.",
+   "emoji": "📸",
+   "topic": 0,
+   "lesson": "l010",
+   "category": "عکاسی و یادگاری",
+   "color": "#0b7285"
+  },
+  {
+   "id": 994,
+   "en": "It's too dark.",
+   "fa": "خیلی تاریک است.",
+   "emoji": "📸",
+   "topic": 0,
+   "lesson": "l010",
+   "category": "عکاسی و یادگاری",
+   "color": "#0b7285"
+  },
+  {
+   "id": 995,
+   "en": "It's too bright.",
+   "fa": "خیلی روشن است.",
+   "emoji": "📸",
+   "topic": 0,
+   "lesson": "l010",
+   "category": "عکاسی و یادگاری",
+   "color": "#0b7285"
+  },
+  {
+   "id": 996,
+   "en": "We should print this one.",
+   "fa": "باید این یکی را چاپ کنیم.",
+   "emoji": "📸",
+   "topic": 0,
+   "lesson": "l010",
+   "category": "عکاسی و یادگاری",
+   "color": "#0b7285"
+  },
+  {
+   "id": 997,
+   "en": "Let's make a photo album of our trip.",
+   "fa": "بیا از سفرمان آلبوم عکس درست کنیم.",
+   "emoji": "📸",
+   "topic": 0,
+   "lesson": "l010",
+   "category": "عکاسی و یادگاری",
+   "color": "#0b7285"
+  },
+  {
+   "id": 998,
+   "en": "I'll remember this trip for a long time.",
+   "fa": "این سفر را مدت‌ها به یاد خواهم داشت.",
+   "emoji": "📸",
+   "topic": 0,
+   "lesson": "l010",
+   "category": "عکاسی و یادگاری",
+   "color": "#0b7285"
+  },
+  {
+   "id": 999,
+   "en": "Thank you for everything.",
+   "fa": "بابت همه‌چیز ممنون.",
+   "emoji": "📸",
+   "topic": 0,
+   "lesson": "l010",
+   "category": "عکاسی و یادگاری",
+   "color": "#0b7285"
+  },
+  {
+   "id": 1000,
+   "en": "Until next time!",
+   "fa": "تا دفعه بعد!",
+   "emoji": "📸",
+   "topic": 0,
+   "lesson": "l010",
+   "category": "عکاسی و یادگاری",
+   "color": "#0b7285"
+  }
+ ]
+}

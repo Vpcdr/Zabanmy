@@ -1,0 +1,115 @@
+{
+ "lesson": "l057",
+ "items": [
+  {
+   "id": 5601,
+   "en": "I work in an office.",
+   "fa": "من در یک اداره کار می‌کنم.",
+   "emoji": "🏫",
+   "topic": 2,
+   "lesson": "l057",
+   "category": "کلاس درس",
+   "color": "#5f3dc4"
+  },
+  {
+   "id": 5602,
+   "en": "I have a meeting at ten.",
+   "fa": "ساعت ده جلسه دارم.",
+   "emoji": "🏫",
+   "topic": 2,
+   "lesson": "l057",
+   "category": "کلاس درس",
+   "color": "#5f3dc4"
+  },
+  {
+   "id": 5603,
+   "en": "She is a good student.",
+   "fa": "او دانش‌آموز خوبی است.",
+   "emoji": "🏫",
+   "topic": 2,
+   "lesson": "l057",
+   "category": "کلاس درس",
+   "color": "#5f3dc4"
+  },
+  {
+   "id": 5604,
+   "en": "Open your books, please.",
+   "fa": "لطفاً کتاب‌هایتان را باز کنید.",
+   "emoji": "🏫",
+   "topic": 2,
+   "lesson": "l057",
+   "category": "کلاس درس",
+   "color": "#5f3dc4"
+  },
+  {
+   "id": 5605,
+   "en": "I need to finish my homework.",
+   "fa": "باید تکلیفم را تمام کنم.",
+   "emoji": "🏫",
+   "topic": 2,
+   "lesson": "l057",
+   "category": "کلاس درس",
+   "color": "#5f3dc4"
+  },
+  {
+   "id": 5606,
+   "en": "Can you help me with this?",
+   "fa": "می‌توانی در این مورد کمکم کنی؟",
+   "emoji": "🏫",
+   "topic": 2,
+   "lesson": "l057",
+   "category": "کلاس درس",
+   "color": "#5f3dc4"
+  },
+  {
+   "id": 5607,
+   "en": "The exam is tomorrow.",
+   "fa": "امتحان فردا است.",
+   "emoji": "🏫",
+   "topic": 2,
+   "lesson": "l057",
+   "category": "کلاس درس",
+   "color": "#5f3dc4"
+  },
+  {
+   "id": 5608,
+   "en": "I am learning English.",
+   "fa": "من در حال یادگیری انگلیسی هستم.",
+   "emoji": "🏫",
+   "topic": 2,
+   "lesson": "l057",
+   "category": "کلاس درس",
+   "color": "#5f3dc4"
+  },
+  {
+   "id": 5609,
+   "en": "My boss is very kind.",
+   "fa": "رئیسم خیلی مهربان است.",
+   "emoji": "🏫",
+   "topic": 2,
+   "lesson": "l057",
+   "category": "کلاس درس",
+   "color": "#5f3dc4"
+  },
+  {
+   "id": 5610,
+   "en": "Please send me the file.",
+   "fa": "لطفاً فایل را برایم بفرستید.",
+   "emoji": "🏫",
+   "topic": 2,
+   "lesson": "l057",
+   "category": "کلاس درس",
+   "color": "#5f3dc4"
+  },
+  {
+   "id": 5611,
+   "en": "I study every night.",
+   "fa": "هر شب درس می‌خوانم.",
+   "emoji": "🏫",
+   "topic": 2,
+   "lesson": "l057",
+   "category": "کلاس درس",
+   "color": "#5f3dc4"
+  }
+ ]
+}

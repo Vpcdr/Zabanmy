@@ -1,0 +1,115 @@
+{
+ "lesson": "l083",
+ "items": [
+  {
+   "id": 8201,
+   "en": "This is my mother.",
+   "fa": "این مادر من است.",
+   "emoji": "👨‍👩‍👧",
+   "topic": 4,
+   "lesson": "l083",
+   "category": "خانواده",
+   "color": "#1e6bd6"
+  },
+  {
+   "id": 8202,
+   "en": "My father works hard.",
+   "fa": "پدرم سخت کار می‌کند.",
+   "emoji": "👨‍👩‍👧",
+   "topic": 4,
+   "lesson": "l083",
+   "category": "خانواده",
+   "color": "#1e6bd6"
+  },
+  {
+   "id": 8203,
+   "en": "I have two brothers.",
+   "fa": "من دو برادر دارم.",
+   "emoji": "👨‍👩‍👧",
+   "topic": 4,
+   "lesson": "l083",
+   "category": "خانواده",
+   "color": "#1e6bd6"
+  },
+  {
+   "id": 8204,
+   "en": "My sister is a teacher.",
+   "fa": "خواهرم معلم است.",
+   "emoji": "👨‍👩‍👧",
+   "topic": 4,
+   "lesson": "l083",
+   "category": "خانواده",
+   "color": "#1e6bd6"
+  },
+  {
+   "id": 8205,
+   "en": "We are a big family.",
+   "fa": "ما یک خانواده بزرگ هستیم.",
+   "emoji": "👨‍👩‍👧",
+   "topic": 4,
+   "lesson": "l083",
+   "category": "خانواده",
+   "color": "#1e6bd6"
+  },
+  {
+   "id": 8206,
+   "en": "My grandmother cooks well.",
+   "fa": "مادربزرگم خوب آشپزی می‌کند.",
+   "emoji": "👨‍👩‍👧",
+   "topic": 4,
+   "lesson": "l083",
+   "category": "خانواده",
+   "color": "#1e6bd6"
+  },
+  {
+   "id": 8207,
+   "en": "He is my best friend.",
+   "fa": "او بهترین دوست من است.",
+   "emoji": "👨‍👩‍👧",
+   "topic": 4,
+   "lesson": "l083",
+   "category": "خانواده",
+   "color": "#1e6bd6"
+  },
+  {
+   "id": 8208,
+   "en": "My son is five years old.",
+   "fa": "پسرم پنج ساله است.",
+   "emoji": "👨‍👩‍👧",
+   "topic": 4,
+   "lesson": "l083",
+   "category": "خانواده",
+   "color": "#1e6bd6"
+  },
+  {
+   "id": 8209,
+   "en": "I love my family.",
+   "fa": "من خانواده‌ام را دوست دارم.",
+   "emoji": "👨‍👩‍👧",
+   "topic": 4,
+   "lesson": "l083",
+   "category": "خانواده",
+   "color": "#1e6bd6"
+  },
+  {
+   "id": 8210,
+   "en": "My uncle lives in Tehran.",
+   "fa": "عمویم در تهران زندگی می‌کند.",
+   "emoji": "👨‍👩‍👧",
+   "topic": 4,
+   "lesson": "l083",
+   "category": "خانواده",
+   "color": "#1e6bd6"
+  },
+  {
+   "id": 8211,
+   "en": "They are my neighbors.",
+   "fa": "آن‌ها همسایه‌های من هستند.",
+   "emoji": "👨‍👩‍👧",
+   "topic": 4,
+   "lesson": "l083",
+   "category": "خانواده",
+   "color": "#1e6bd6"
+  }
+ ]
+}

@@ -1,0 +1,1005 @@
+{
+ "lesson": "l011",
+ "items": [
+  {
+   "id": 1001,
+   "en": "Let's go to the beach today.",
+   "fa": "بیا امروز به ساحل برویم.",
+   "emoji": "🏖️",
+   "topic": 0,
+   "lesson": "l011",
+   "category": "ساحل و طبیعت",
+   "color": "#0b7285"
+  },
+  {
+   "id": 1002,
+   "en": "How far is the beach from here?",
+   "fa": "ساحل از اینجا چقدر فاصله دارد؟",
+   "emoji": "🏖️",
+   "topic": 0,
+   "lesson": "l011",
+   "category": "ساحل و طبیعت",
+   "color": "#0b7285"
+  },
+  {
+   "id": 1003,
+   "en": "Is it a sandy beach or a pebble beach?",
+   "fa": "ساحل شنی است یا سنگ‌ریزه‌ای؟",
+   "emoji": "🏖️",
+   "topic": 0,
+   "lesson": "l011",
+   "category": "ساحل و طبیعت",
+   "color": "#0b7285"
+  },
+  {
+   "id": 1004,
+   "en": "The sand is very hot.",
+   "fa": "شن خیلی داغ است.",
+   "emoji": "🏖️",
+   "topic": 0,
+   "lesson": "l011",
+   "category": "ساحل و طبیعت",
+   "color": "#0b7285"
+  },
+  {
+   "id": 1005,
+   "en": "Is it safe to swim here?",
+   "fa": "شنا کردن اینجا امن است؟",
+   "emoji": "🏖️",
+   "topic": 0,
+   "lesson": "l011",
+   "category": "ساحل و طبیعت",
+   "color": "#0b7285"
+  },
+  {
+   "id": 1006,
+   "en": "Are there any lifeguards on duty?",
+   "fa": "نجات‌غریق در محل هست؟",
+   "emoji": "🏖️",
+   "topic": 0,
+   "lesson": "l011",
+   "category": "ساحل و طبیعت",
+   "color": "#0b7285"
+  },
+  {
+   "id": 1007,
+   "en": "What does the red flag mean?",
+   "fa": "پرچم قرمز یعنی چه؟",
+   "emoji": "🏖️",
+   "topic": 0,
+   "lesson": "l011",
+   "category": "ساحل و طبیعت",
+   "color": "#0b7285"
+  },
+  {
+   "id": 1008,
+   "en": "Swimming is not allowed today.",
+   "fa": "امروز شنا ممنوع است.",
+   "emoji": "🏖️",
+   "topic": 0,
+   "lesson": "l011",
+   "category": "ساحل و طبیعت",
+   "color": "#0b7285"
+  },
+  {
+   "id": 1009,
+   "en": "The water is crystal clear.",
+   "fa": "آب کاملاً شفاف است.",
+   "emoji": "🏖️",
+   "topic": 0,
+   "lesson": "l011",
+   "category": "ساحل و طبیعت",
+   "color": "#0b7285"
+  },
+  {
+   "id": 1010,
+   "en": "The water is freezing!",
+   "fa": "آب یخ‌زده است!",
+   "emoji": "🏖️",
+   "topic": 0,
+   "lesson": "l011",
+   "category": "ساحل و طبیعت",
+   "color": "#0b7285"
+  },
+  {
+   "id": 1011,
+   "en": "How deep is the water here?",
+   "fa": "عمق آب اینجا چقدر است؟",
+   "emoji": "🏖️",
+   "topic": 0,
+   "lesson": "l011",
+   "category": "ساحل و طبیعت",
+   "color": "#0b7285"
+  },
+  {
+   "id": 1012,
+   "en": "The waves are quite big today.",
+   "fa": "امروز موج‌ها نسبتاً بزرگ‌اند.",
+   "emoji": "🏖️",
+   "topic": 0,
+   "lesson": "l011",
+   "category": "ساحل و طبیعت",
+   "color": "#0b7285"
+  },
+  {
+   "id": 1013,
+   "en": "There's a strong current.",
+   "fa": "جریان آب قوی است.",
+   "emoji": "🏖️",
+   "topic": 0,
+   "lesson": "l011",
+   "category": "ساحل و طبیعت",
+   "color": "#0b7285"
+  },
+  {
+   "id": 1014,
+   "en": "Let's swim near the shore.",
+   "fa": "بیا نزدیک ساحل شنا کنیم.",
+   "emoji": "🏖️",
+   "topic": 0,
+   "lesson": "l011",
+   "category": "ساحل و طبیعت",
+   "color": "#0b7285"
+  },
+  {
+   "id": 1015,
+   "en": "I can't swim very well.",
+   "fa": "خوب شنا بلد نیستم.",
+   "emoji": "🏖️",
+   "topic": 0,
+   "lesson": "l011",
+   "category": "ساحل و طبیعت",
+   "color": "#0b7285"
+  },
+  {
+   "id": 1016,
+   "en": "Could you watch my bag?",
+   "fa": "می‌توانید حواستان به کیفم باشد؟",
+   "emoji": "🏖️",
+   "topic": 0,
+   "lesson": "l011",
+   "category": "ساحل و طبیعت",
+   "color": "#0b7285"
+  },
+  {
+   "id": 1017,
+   "en": "Where can I rent a sunbed?",
+   "fa": "کجا می‌توانم تخت آفتاب کرایه کنم؟",
+   "emoji": "🏖️",
+   "topic": 0,
+   "lesson": "l011",
+   "category": "ساحل و طبیعت",
+   "color": "#0b7285"
+  },
+  {
+   "id": 1018,
+   "en": "How much is an umbrella for the day?",
+   "fa": "چتر آفتابی برای یک روز چقدر است؟",
+   "emoji": "🏖️",
+   "topic": 0,
+   "lesson": "l011",
+   "category": "ساحل و طبیعت",
+   "color": "#0b7285"
+  },
+  {
+   "id": 1019,
+   "en": "I'd like to rent a snorkel and mask.",
+   "fa": "می‌خواهم ماسک و اسنورکل کرایه کنم.",
+   "emoji": "🏖️",
+   "topic": 0,
+   "lesson": "l011",
+   "category": "ساحل و طبیعت",
+   "color": "#0b7285"
+  },
+  {
+   "id": 1020,
+   "en": "Is there a good place to snorkel?",
+   "fa": "جای خوبی برای غواصی سطحی هست؟",
+   "emoji": "🏖️",
+   "topic": 0,
+   "lesson": "l011",
+   "category": "ساحل و طبیعت",
+   "color": "#0b7285"
+  },
+  {
+   "id": 1021,
+   "en": "Can we rent a kayak?",
+   "fa": "می‌توانیم کایاک کرایه کنیم؟",
+   "emoji": "🏖️",
+   "topic": 0,
+   "lesson": "l011",
+   "category": "ساحل و طبیعت",
+   "color": "#0b7285"
+  },
+  {
+   "id": 1022,
+   "en": "I'd like to try surfing.",
+   "fa": "می‌خواهم موج‌سواری را امتحان کنم.",
+   "emoji": "🏖️",
+   "topic": 0,
+   "lesson": "l011",
+   "category": "ساحل و طبیعت",
+   "color": "#0b7285"
+  },
+  {
+   "id": 1023,
+   "en": "Is there a boat to the island?",
+   "fa": "قایقی به جزیره هست؟",
+   "emoji": "🏖️",
+   "topic": 0,
+   "lesson": "l011",
+   "category": "ساحل و طبیعت",
+   "color": "#0b7285"
+  },
+  {
+   "id": 1024,
+   "en": "What time is the last boat back?",
+   "fa": "آخرین قایق برگشت چه ساعتی است؟",
+   "emoji": "🏖️",
+   "topic": 0,
+   "lesson": "l011",
+   "category": "ساحل و طبیعت",
+   "color": "#0b7285"
+  },
+  {
+   "id": 1025,
+   "en": "Let's build a sandcastle.",
+   "fa": "بیا قلعه شنی بسازیم.",
+   "emoji": "🏖️",
+   "topic": 0,
+   "lesson": "l011",
+   "category": "ساحل و طبیعت",
+   "color": "#0b7285"
+  },
+  {
+   "id": 1026,
+   "en": "The children are collecting shells.",
+   "fa": "بچه‌ها صدف جمع می‌کنند.",
+   "emoji": "🏖️",
+   "topic": 0,
+   "lesson": "l011",
+   "category": "ساحل و طبیعت",
+   "color": "#0b7285"
+  },
+  {
+   "id": 1027,
+   "en": "I found a beautiful shell.",
+   "fa": "صدف قشنگی پیدا کردم.",
+   "emoji": "🏖️",
+   "topic": 0,
+   "lesson": "l011",
+   "category": "ساحل و طبیعت",
+   "color": "#0b7285"
+  },
+  {
+   "id": 1028,
+   "en": "Look at the seagulls!",
+   "fa": "مرغ‌های دریایی را نگاه کن!",
+   "emoji": "🏖️",
+   "topic": 0,
+   "lesson": "l011",
+   "category": "ساحل و طبیعت",
+   "color": "#0b7285"
+  },
+  {
+   "id": 1029,
+   "en": "Don't forget the sunscreen.",
+   "fa": "کرم ضدآفتاب را فراموش نکن.",
+   "emoji": "🏖️",
+   "topic": 0,
+   "lesson": "l011",
+   "category": "ساحل و طبیعت",
+   "color": "#0b7285"
+  },
+  {
+   "id": 1030,
+   "en": "I need a higher SPF.",
+   "fa": "ضدآفتاب با SPF بالاتر لازم دارم.",
+   "emoji": "🏖️",
+   "topic": 0,
+   "lesson": "l011",
+   "category": "ساحل و طبیعت",
+   "color": "#0b7285"
+  },
+  {
+   "id": 1031,
+   "en": "Put your hat on.",
+   "fa": "کلاهت را بگذار.",
+   "emoji": "🏖️",
+   "topic": 0,
+   "lesson": "l011",
+   "category": "ساحل و طبیعت",
+   "color": "#0b7285"
+  },
+  {
+   "id": 1032,
+   "en": "I'm getting sunburnt.",
+   "fa": "دارم آفتاب‌سوخته می‌شوم.",
+   "emoji": "🏖️",
+   "topic": 0,
+   "lesson": "l011",
+   "category": "ساحل و طبیعت",
+   "color": "#0b7285"
+  },
+  {
+   "id": 1033,
+   "en": "Let's sit in the shade.",
+   "fa": "بیا در سایه بنشینیم.",
+   "emoji": "🏖️",
+   "topic": 0,
+   "lesson": "l011",
+   "category": "ساحل و طبیعت",
+   "color": "#0b7285"
+  },
+  {
+   "id": 1034,
+   "en": "It's too hot to stay out in the sun.",
+   "fa": "هوا برای ماندن زیر آفتاب خیلی گرم است.",
+   "emoji": "🏖️",
+   "topic": 0,
+   "lesson": "l011",
+   "category": "ساحل و طبیعت",
+   "color": "#0b7285"
+  },
+  {
+   "id": 1035,
+   "en": "Could I have a cold drink, please?",
+   "fa": "می‌توانم یک نوشیدنی خنک بگیرم؟",
+   "emoji": "🏖️",
+   "topic": 0,
+   "lesson": "l011",
+   "category": "ساحل و طبیعت",
+   "color": "#0b7285"
+  },
+  {
+   "id": 1036,
+   "en": "Where are the changing rooms?",
+   "fa": "رختکن‌ها کجاست؟",
+   "emoji": "🏖️",
+   "topic": 0,
+   "lesson": "l011",
+   "category": "ساحل و طبیعت",
+   "color": "#0b7285"
+  },
+  {
+   "id": 1037,
+   "en": "Is there a shower on the beach?",
+   "fa": "روی ساحل دوش هست؟",
+   "emoji": "🏖️",
+   "topic": 0,
+   "lesson": "l011",
+   "category": "ساحل و طبیعت",
+   "color": "#0b7285"
+  },
+  {
+   "id": 1038,
+   "en": "Where can I rinse off the sand?",
+   "fa": "کجا می‌توانم شن را بشویم؟",
+   "emoji": "🏖️",
+   "topic": 0,
+   "lesson": "l011",
+   "category": "ساحل و طبیعت",
+   "color": "#0b7285"
+  },
+  {
+   "id": 1039,
+   "en": "Please don't leave any litter.",
+   "fa": "لطفاً زباله نگذارید.",
+   "emoji": "🏖️",
+   "topic": 0,
+   "lesson": "l011",
+   "category": "ساحل و طبیعت",
+   "color": "#0b7285"
+  },
+  {
+   "id": 1040,
+   "en": "Please use the bins.",
+   "fa": "لطفاً از سطل زباله استفاده کنید.",
+   "emoji": "🏖️",
+   "topic": 0,
+   "lesson": "l011",
+   "category": "ساحل و طبیعت",
+   "color": "#0b7285"
+  },
+  {
+   "id": 1041,
+   "en": "Let's have a picnic on the beach.",
+   "fa": "بیا در ساحل پیک‌نیک کنیم.",
+   "emoji": "🏖️",
+   "topic": 0,
+   "lesson": "l011",
+   "category": "ساحل و طبیعت",
+   "color": "#0b7285"
+  },
+  {
+   "id": 1042,
+   "en": "We brought a blanket and some snacks.",
+   "fa": "پتو و کمی تنقلات آورده‌ایم.",
+   "emoji": "🏖️",
+   "topic": 0,
+   "lesson": "l011",
+   "category": "ساحل و طبیعت",
+   "color": "#0b7285"
+  },
+  {
+   "id": 1043,
+   "en": "Can we light a barbecue here?",
+   "fa": "می‌توانیم اینجا کباب درست کنیم؟",
+   "emoji": "🏖️",
+   "topic": 0,
+   "lesson": "l011",
+   "category": "ساحل و طبیعت",
+   "color": "#0b7285"
+  },
+  {
+   "id": 1044,
+   "en": "Fires are not allowed on this beach.",
+   "fa": "روشن کردن آتش در این ساحل ممنوع است.",
+   "emoji": "🏖️",
+   "topic": 0,
+   "lesson": "l011",
+   "category": "ساحل و طبیعت",
+   "color": "#0b7285"
+  },
+  {
+   "id": 1045,
+   "en": "Let's go for a walk along the coast.",
+   "fa": "بیا کنار ساحل قدم بزنیم.",
+   "emoji": "🏖️",
+   "topic": 0,
+   "lesson": "l011",
+   "category": "ساحل و طبیعت",
+   "color": "#0b7285"
+  },
+  {
+   "id": 1046,
+   "en": "The cliffs are spectacular.",
+   "fa": "صخره‌ها دیدنی‌اند.",
+   "emoji": "🏖️",
+   "topic": 0,
+   "lesson": "l011",
+   "category": "ساحل و طبیعت",
+   "color": "#0b7285"
+  },
+  {
+   "id": 1047,
+   "en": "Be careful near the edge.",
+   "fa": "کنار لبه مراقب باشید.",
+   "emoji": "🏖️",
+   "topic": 0,
+   "lesson": "l011",
+   "category": "ساحل و طبیعت",
+   "color": "#0b7285"
+  },
+  {
+   "id": 1048,
+   "en": "Is there a path through the forest?",
+   "fa": "مسیری از میان جنگل هست؟",
+   "emoji": "🏖️",
+   "topic": 0,
+   "lesson": "l011",
+   "category": "ساحل و طبیعت",
+   "color": "#0b7285"
+  },
+  {
+   "id": 1049,
+   "en": "Let's follow the trail.",
+   "fa": "بیا مسیر را دنبال کنیم.",
+   "emoji": "🏖️",
+   "topic": 0,
+   "lesson": "l011",
+   "category": "ساحل و طبیعت",
+   "color": "#0b7285"
+  },
+  {
+   "id": 1050,
+   "en": "The forest is very quiet.",
+   "fa": "جنگل بسیار آرام است.",
+   "emoji": "🏖️",
+   "topic": 0,
+   "lesson": "l011",
+   "category": "ساحل و طبیعت",
+   "color": "#0b7285"
+  },
+  {
+   "id": 1051,
+   "en": "The trees are so tall here.",
+   "fa": "درخت‌ها اینجا خیلی بلندند.",
+   "emoji": "🏖️",
+   "topic": 0,
+   "lesson": "l011",
+   "category": "ساحل و طبیعت",
+   "color": "#0b7285"
+  },
+  {
+   "id": 1052,
+   "en": "What kind of tree is this?",
+   "fa": "این چه نوع درختی است؟",
+   "emoji": "🏖️",
+   "topic": 0,
+   "lesson": "l011",
+   "category": "ساحل و طبیعت",
+   "color": "#0b7285"
+  },
+  {
+   "id": 1053,
+   "en": "The flowers smell wonderful.",
+   "fa": "گل‌ها بوی فوق‌العاده‌ای دارند.",
+   "emoji": "🏖️",
+   "topic": 0,
+   "lesson": "l011",
+   "category": "ساحل و طبیعت",
+   "color": "#0b7285"
+  },
+  {
+   "id": 1054,
+   "en": "Please don't pick the flowers.",
+   "fa": "لطفاً گل نچینید.",
+   "emoji": "🏖️",
+   "topic": 0,
+   "lesson": "l011",
+   "category": "ساحل و طبیعت",
+   "color": "#0b7285"
+  },
+  {
+   "id": 1055,
+   "en": "Look at that butterfly!",
+   "fa": "آن پروانه را ببین!",
+   "emoji": "🏖️",
+   "topic": 0,
+   "lesson": "l011",
+   "category": "ساحل و طبیعت",
+   "color": "#0b7285"
+  },
+  {
+   "id": 1056,
+   "en": "I can hear birds singing.",
+   "fa": "صدای آواز پرنده‌ها را می‌شنوم.",
+   "emoji": "🏖️",
+   "topic": 0,
+   "lesson": "l011",
+   "category": "ساحل و طبیعت",
+   "color": "#0b7285"
+  },
+  {
+   "id": 1057,
+   "en": "Is that a rare bird?",
+   "fa": "آن پرنده نادر است؟",
+   "emoji": "🏖️",
+   "topic": 0,
+   "lesson": "l011",
+   "category": "ساحل و طبیعت",
+   "color": "#0b7285"
+  },
+  {
+   "id": 1058,
+   "en": "Are there any dangerous animals here?",
+   "fa": "اینجا حیوان خطرناکی هست؟",
+   "emoji": "🏖️",
+   "topic": 0,
+   "lesson": "l011",
+   "category": "ساحل و طبیعت",
+   "color": "#0b7285"
+  },
+  {
+   "id": 1059,
+   "en": "Watch out for snakes.",
+   "fa": "مراقب مارها باشید.",
+   "emoji": "🏖️",
+   "topic": 0,
+   "lesson": "l011",
+   "category": "ساحل و طبیعت",
+   "color": "#0b7285"
+  },
+  {
+   "id": 1060,
+   "en": "Don't feed the animals.",
+   "fa": "به حیوانات غذا ندهید.",
+   "emoji": "🏖️",
+   "topic": 0,
+   "lesson": "l011",
+   "category": "ساحل و طبیعت",
+   "color": "#0b7285"
+  },
+  {
+   "id": 1061,
+   "en": "We saw a deer by the river.",
+   "fa": "کنار رودخانه یک گوزن دیدیم.",
+   "emoji": "🏖️",
+   "topic": 0,
+   "lesson": "l011",
+   "category": "ساحل و طبیعت",
+   "color": "#0b7285"
+  },
+  {
+   "id": 1062,
+   "en": "The river is very wide.",
+   "fa": "رودخانه خیلی پهن است.",
+   "emoji": "🏖️",
+   "topic": 0,
+   "lesson": "l011",
+   "category": "ساحل و طبیعت",
+   "color": "#0b7285"
+  },
+  {
+   "id": 1063,
+   "en": "Is it safe to drink this water?",
+   "fa": "نوشیدن این آب امن است؟",
+   "emoji": "🏖️",
+   "topic": 0,
+   "lesson": "l011",
+   "category": "ساحل و طبیعت",
+   "color": "#0b7285"
+  },
+  {
+   "id": 1064,
+   "en": "Let's cross the bridge over the stream.",
+   "fa": "بیا از پل روی جویبار رد شویم.",
+   "emoji": "🏖️",
+   "topic": 0,
+   "lesson": "l011",
+   "category": "ساحل و طبیعت",
+   "color": "#0b7285"
+  },
+  {
+   "id": 1065,
+   "en": "The waterfall is beautiful.",
+   "fa": "آبشار زیباست.",
+   "emoji": "🏖️",
+   "topic": 0,
+   "lesson": "l011",
+   "category": "ساحل و طبیعت",
+   "color": "#0b7285"
+  },
+  {
+   "id": 1066,
+   "en": "Let's take a picture by the waterfall.",
+   "fa": "بیا کنار آبشار عکس بگیریم.",
+   "emoji": "🏖️",
+   "topic": 0,
+   "lesson": "l011",
+   "category": "ساحل و طبیعت",
+   "color": "#0b7285"
+  },
+  {
+   "id": 1067,
+   "en": "The lake looks like a mirror.",
+   "fa": "دریاچه مثل آینه است.",
+   "emoji": "🏖️",
+   "topic": 0,
+   "lesson": "l011",
+   "category": "ساحل و طبیعت",
+   "color": "#0b7285"
+  },
+  {
+   "id": 1068,
+   "en": "Can we swim in the lake?",
+   "fa": "می‌توانیم در دریاچه شنا کنیم؟",
+   "emoji": "🏖️",
+   "topic": 0,
+   "lesson": "l011",
+   "category": "ساحل و طبیعت",
+   "color": "#0b7285"
+  },
+  {
+   "id": 1069,
+   "en": "Let's rent a rowing boat.",
+   "fa": "بیا یک قایق پارویی کرایه کنیم.",
+   "emoji": "🏖️",
+   "topic": 0,
+   "lesson": "l011",
+   "category": "ساحل و طبیعت",
+   "color": "#0b7285"
+  },
+  {
+   "id": 1070,
+   "en": "Do you have life jackets for children?",
+   "fa": "برای کودکان جلیقه نجات دارید؟",
+   "emoji": "🏖️",
+   "topic": 0,
+   "lesson": "l011",
+   "category": "ساحل و طبیعت",
+   "color": "#0b7285"
+  },
+  {
+   "id": 1071,
+   "en": "It's a nature reserve.",
+   "fa": "این یک منطقه حفاظت‌شده طبیعی است.",
+   "emoji": "🏖️",
+   "topic": 0,
+   "lesson": "l011",
+   "category": "ساحل و طبیعت",
+   "color": "#0b7285"
+  },
+  {
+   "id": 1072,
+   "en": "Is the park free to enter?",
+   "fa": "ورود به پارک رایگان است؟",
+   "emoji": "🏖️",
+   "topic": 0,
+   "lesson": "l011",
+   "category": "ساحل و طبیعت",
+   "color": "#0b7285"
+  },
+  {
+   "id": 1073,
+   "en": "Please stay on the marked paths.",
+   "fa": "لطفاً در مسیرهای علامت‌گذاری‌شده بمانید.",
+   "emoji": "🏖️",
+   "topic": 0,
+   "lesson": "l011",
+   "category": "ساحل و طبیعت",
+   "color": "#0b7285"
+  },
+  {
+   "id": 1074,
+   "en": "Take only photos, leave only footprints.",
+   "fa": "فقط عکس بگیرید، فقط رد پا بگذارید.",
+   "emoji": "🏖️",
+   "topic": 0,
+   "lesson": "l011",
+   "category": "ساحل و طبیعت",
+   "color": "#0b7285"
+  },
+  {
+   "id": 1075,
+   "en": "We should protect the environment.",
+   "fa": "باید از محیط زیست محافظت کنیم.",
+   "emoji": "🏖️",
+   "topic": 0,
+   "lesson": "l011",
+   "category": "ساحل و طبیعت",
+   "color": "#0b7285"
+  },
+  {
+   "id": 1076,
+   "en": "Recycling is important.",
+   "fa": "بازیافت مهم است.",
+   "emoji": "🏖️",
+   "topic": 0,
+   "lesson": "l011",
+   "category": "ساحل و طبیعت",
+   "color": "#0b7285"
+  },
+  {
+   "id": 1077,
+   "en": "The air is so fresh here.",
+   "fa": "هوا اینجا خیلی تازه است.",
+   "emoji": "🏖️",
+   "topic": 0,
+   "lesson": "l011",
+   "category": "ساحل و طبیعت",
+   "color": "#0b7285"
+  },
+  {
+   "id": 1078,
+   "en": "I love the smell of the sea.",
+   "fa": "بوی دریا را دوست دارم.",
+   "emoji": "🏖️",
+   "topic": 0,
+   "lesson": "l011",
+   "category": "ساحل و طبیعت",
+   "color": "#0b7285"
+  },
+  {
+   "id": 1079,
+   "en": "Listen to the sound of the waves.",
+   "fa": "به صدای موج‌ها گوش کن.",
+   "emoji": "🏖️",
+   "topic": 0,
+   "lesson": "l011",
+   "category": "ساحل و طبیعت",
+   "color": "#0b7285"
+  },
+  {
+   "id": 1080,
+   "en": "The sunset over the sea is gorgeous.",
+   "fa": "غروب بالای دریا باشکوه است.",
+   "emoji": "🏖️",
+   "topic": 0,
+   "lesson": "l011",
+   "category": "ساحل و طبیعت",
+   "color": "#0b7285"
+  },
+  {
+   "id": 1081,
+   "en": "The tide is coming in.",
+   "fa": "آب در حال بالا آمدن (مد) است.",
+   "emoji": "🏖️",
+   "topic": 0,
+   "lesson": "l011",
+   "category": "ساحل و طبیعت",
+   "color": "#0b7285"
+  },
+  {
+   "id": 1082,
+   "en": "The tide is going out.",
+   "fa": "آب در حال پایین رفتن (جزر) است.",
+   "emoji": "🏖️",
+   "topic": 0,
+   "lesson": "l011",
+   "category": "ساحل و طبیعت",
+   "color": "#0b7285"
+  },
+  {
+   "id": 1083,
+   "en": "Be back before high tide.",
+   "fa": "قبل از مد برگردید.",
+   "emoji": "🏖️",
+   "topic": 0,
+   "lesson": "l011",
+   "category": "ساحل و طبیعت",
+   "color": "#0b7285"
+  },
+  {
+   "id": 1084,
+   "en": "Let's watch the stars tonight.",
+   "fa": "بیا امشب ستاره‌ها را تماشا کنیم.",
+   "emoji": "🏖️",
+   "topic": 0,
+   "lesson": "l011",
+   "category": "ساحل و طبیعت",
+   "color": "#0b7285"
+  },
+  {
+   "id": 1085,
+   "en": "The sky is full of stars.",
+   "fa": "آسمان پر از ستاره است.",
+   "emoji": "🏖️",
+   "topic": 0,
+   "lesson": "l011",
+   "category": "ساحل و طبیعت",
+   "color": "#0b7285"
+  },
+  {
+   "id": 1086,
+   "en": "There's a full moon tonight.",
+   "fa": "امشب ماه کامل است.",
+   "emoji": "🏖️",
+   "topic": 0,
+   "lesson": "l011",
+   "category": "ساحل و طبیعت",
+   "color": "#0b7285"
+  },
+  {
+   "id": 1087,
+   "en": "It might rain later.",
+   "fa": "ممکن است بعداً باران ببارد.",
+   "emoji": "🏖️",
+   "topic": 0,
+   "lesson": "l011",
+   "category": "ساحل و طبیعت",
+   "color": "#0b7285"
+  },
+  {
+   "id": 1088,
+   "en": "It looks like a storm is coming.",
+   "fa": "به نظر می‌رسد طوفان می‌آید.",
+   "emoji": "🏖️",
+   "topic": 0,
+   "lesson": "l011",
+   "category": "ساحل و طبیعت",
+   "color": "#0b7285"
+  },
+  {
+   "id": 1089,
+   "en": "Let's go back before it gets dark.",
+   "fa": "بیا قبل از تاریک شدن برگردیم.",
+   "emoji": "🏖️",
+   "topic": 0,
+   "lesson": "l011",
+   "category": "ساحل و طبیعت",
+   "color": "#0b7285"
+  },
+  {
+   "id": 1090,
+   "en": "I'm covered in sand.",
+   "fa": "پر از شن شده‌ام.",
+   "emoji": "🏖️",
+   "topic": 0,
+   "lesson": "l011",
+   "category": "ساحل و طبیعت",
+   "color": "#0b7285"
+  },
+  {
+   "id": 1091,
+   "en": "My feet are tired from walking on the sand.",
+   "fa": "پاهایم از راه رفتن روی شن خسته شده است.",
+   "emoji": "🏖️",
+   "topic": 0,
+   "lesson": "l011",
+   "category": "ساحل و طبیعت",
+   "color": "#0b7285"
+  },
+  {
+   "id": 1092,
+   "en": "I love walking barefoot on the grass.",
+   "fa": "دوست دارم پابرهنه روی چمن راه بروم.",
+   "emoji": "🏖️",
+   "topic": 0,
+   "lesson": "l011",
+   "category": "ساحل و طبیعت",
+   "color": "#0b7285"
+  },
+  {
+   "id": 1093,
+   "en": "Let's lie on the grass and relax.",
+   "fa": "بیا روی چمن دراز بکشیم و استراحت کنیم.",
+   "emoji": "🏖️",
+   "topic": 0,
+   "lesson": "l011",
+   "category": "ساحل و طبیعت",
+   "color": "#0b7285"
+  },
+  {
+   "id": 1094,
+   "en": "This place is so peaceful.",
+   "fa": "اینجا خیلی آرام است.",
+   "emoji": "🏖️",
+   "topic": 0,
+   "lesson": "l011",
+   "category": "ساحل و طبیعت",
+   "color": "#0b7285"
+  },
+  {
+   "id": 1095,
+   "en": "I feel so relaxed here.",
+   "fa": "اینجا خیلی آرامش دارم.",
+   "emoji": "🏖️",
+   "topic": 0,
+   "lesson": "l011",
+   "category": "ساحل و طبیعت",
+   "color": "#0b7285"
+  },
+  {
+   "id": 1096,
+   "en": "Nature is the best medicine.",
+   "fa": "طبیعت بهترین دارو است.",
+   "emoji": "🏖️",
+   "topic": 0,
+   "lesson": "l011",
+   "category": "ساحل و طبیعت",
+   "color": "#0b7285"
+  },
+  {
+   "id": 1097,
+   "en": "We had a lovely day at the beach.",
+   "fa": "روز دلپذیری در ساحل داشتیم.",
+   "emoji": "🏖️",
+   "topic": 0,
+   "lesson": "l011",
+   "category": "ساحل و طبیعت",
+   "color": "#0b7285"
+  },
+  {
+   "id": 1098,
+   "en": "I got a nice tan.",
+   "fa": "برنزه خوبی شدم.",
+   "emoji": "🏖️",
+   "topic": 0,
+   "lesson": "l011",
+   "category": "ساحل و طبیعت",
+   "color": "#0b7285"
+  },
+  {
+   "id": 1099,
+   "en": "I'll miss the sea.",
+   "fa": "دلم برای دریا تنگ می‌شود.",
+   "emoji": "🏖️",
+   "topic": 0,
+   "lesson": "l011",
+   "category": "ساحل و طبیعت",
+   "color": "#0b7285"
+  },
+  {
+   "id": 1100,
+   "en": "Let's come back again next summer.",
+   "fa": "بیا تابستان بعد دوباره بیاییم.",
+   "emoji": "🏖️",
+   "topic": 0,
+   "lesson": "l011",
+   "category": "ساحل و طبیعت",
+   "color": "#0b7285"
+  }
+ ]
+}
