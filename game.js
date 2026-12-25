@@ -1,4 +1,4 @@
-/* eng3000 ver114Meta — game.js : گیمیفیکیشن (زنجیره، سپر، XP، هدف روزانه)، خانه نئونی، مرور، پیشرفت، بیشتر، SRS، مکالمه سریع */
+/* eng3000 ver115Meta — game.js : گیمیفیکیشن (زنجیره، سپر، XP، هدف روزانه)، خانه نئونی، مرور، پیشرفت، بیشتر، SRS، مکالمه سریع */
 var KG={xp:'eng3000_xp',streak:'eng3000_streak',daily:'eng3000_daily',goal:'eng3000_goal',srs:'eng3000_srs',rate:'eng3000_rate'};
 var TSHORT=['سفر','خرید','کار','سلامت','اجتماعی'];
 TITLES.review='مرور';TITLES.progress='پیشرفت';TITLES.more='بیشتر';TITLES.srs='مرور لغات';TITLES.roleplay='مکالمه سریع';

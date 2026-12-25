@@ -1,4 +1,4 @@
-/* eng3000 ver114Meta — import.js : افزودن محتوا (جمله/واژه) از متن یا فایل، بدون دست‌زدن به کد */
+/* eng3000 ver115Meta — import.js : افزودن محتوا (جمله/واژه) از متن یا فایل، بدون دست‌زدن به کد */
 SEC_TITLES['import']='افزودن محتوا';
 var KU='eng3000_user',_uApplied=false;
 function userData(){var u=Store.get(KU,{s:{},w:{}});u.s=u.s||{};u.w=u.w||{};return u;}
@@ -31,14 +31,14 @@ function dl(name,text,type){var a=document.createElement('a');a.href=URL.createO
 Sections['import']=function(el){
   var C=window.CUR||{topics:[],lessons:[]};
   el.innerHTML='<p class="muted" style="font-size:13px">هر خط یک مورد: <b dir="ltr">English | فارسی</b> (برای واژه: <span dir="ltr">English | فارسی | ایموجی | نوع</span>). از Excel هم می‌توانید کپی کنید.</p>'+
-  '<select id="il">'+C.lessons.map(function(l){return '<option value="'+l.code+'">'+fa(l.no)+'. '+l.name+' ('+TSHORT[l.t]+') — '+fa(l.n)+' جمله</option>';}).join('')+'</select>'+
+  '<label class="muted" style="font-size:13px">درس مقصد: شماره را تایپ کنید یا از فهرست انتخاب کنید</label><input id="in" type="number" inputmode="numeric" min="1" max="100" placeholder="شماره درس (۱ تا ۱۰۰)"><div class="r2" style="margin-top:8px"><select id="itp">'+C.topics.map(function(t,i){return '<option value="'+i+'">'+t.name+'</option>';}).join('')+'</select><select id="il"></select></div><div id="iname" style="margin:6px 0 4px;font-weight:700;font-size:14px"></div>'+
   '<div class="r2" style="margin-top:8px"><select id="ik"><option value="s">نوع: جمله</option><option value="w">نوع: واژه</option></select><label class="btn3d alt" style="min-height:44px;padding:6px 14px">📂 فایل<input type="file" id="if" accept=".txt,.csv,.tsv,text/plain" hidden></label></div>'+
-  '<textarea id="it" rows="7" dir="ltr" placeholder="Where is the gate? | گیت کجاست؟" style="margin-top:8px"></textarea>'+
+  '<textarea id="it" rows="8" dir="ltr" placeholder="Where is the gate? | گیت کجاست؟" style="margin-top:8px"></textarea>'+
   '<div class="acts"><button class="btn3d alt" id="ic" style="flex:1">بررسی</button><button class="btn3d" id="ia" style="flex:1">افزودن به برنامه</button></div><div id="ir" style="margin-top:10px;font-size:13px"></div>'+
   '<hr style="border:0;border-top:1px solid var(--border);margin:14px 0"><div class="muted" style="font-size:13px;margin-bottom:6px">ابزارها</div><div class="acts"><button class="mini" id="it1">قالب نمونه</button><button class="mini" id="it2">پرامپت برای هوش مصنوعی</button></div>'+
   '<div class="muted" style="font-size:13px;margin:12px 0 6px">انتشار دائمی برای همه (آپلود در گیت‌هاب)</div><div class="acts"><button class="mini" id="ie1">فایل جمله‌های درس</button><button class="mini" id="ie2">فایل واژه‌های درس</button><button class="mini" id="ie3">curriculum.json</button></div>'+
   '<div class="acts" style="margin-top:12px"><button class="mini" id="id" style="background:#b3261e;color:#fff">حذف افزوده‌های این درس</button></div>';
-  var L=function(){return C.lessons.filter(function(l){return l.code===$('#il',el).value;})[0];},K_=function(){return $('#ik',el).value;};
+  var cur=C.lessons[0],L=function(){return cur;},K_=function(){return $('#ik',el).value;};
   var existing=function(l){return DATA.filter(function(x){return x.lesson===l.code;}).map(function(x){return x.en.toLowerCase();});};
   function check(){
     var l=L(),r=parseLines($('#it',el).value,K_()),seen={},dup=0,items=[];
@@ -66,4 +66,15 @@ Sections['import']=function(el){
   $('#ie1',el).onclick=function(){var l=L();dl(l.code+'.json',JSON.stringify({lesson:l.code,items:DATA.filter(function(x){return x.lesson===l.code;})},null,1));};
   $('#ie2',el).onclick=function(){var l=L();fetch('data/w/'+l.code+'.json').then(function(r){return r.json();}).catch(function(){return{items:[]};}).then(function(j){dl(l.code+'.json',JSON.stringify({lesson:l.code,items:(j.items||[]).concat(userWords(l.code))},null,1));});};
   $('#ie3',el).onclick=function(){dl('curriculum.json',JSON.stringify(C,null,1));};
+  function setLesson(no,keepInput){
+    no=Math.max(1,Math.min(C.lessons.length,no||1));cur=C.lessons[no-1];
+    if(!keepInput)$('#in',el).value=no;
+    $('#itp',el).value=cur.t;
+    $('#il',el).innerHTML=C.lessons.filter(function(l){return l.t===cur.t;}).map(function(l){return '<option value="'+l.no+'"'+(l.no===cur.no?' selected':'')+'>'+fa(l.no)+'. '+l.name+'</option>';}).join('');
+    $('#iname',el).textContent=cur.emoji+' درس '+fa(cur.no)+': '+cur.name+' — '+fa(cur.n)+' جمله، '+fa(cur.w)+' واژه';
+  }
+  $('#in',el).oninput=function(){var v=parseInt(this.value,10);if(v>=1&&v<=C.lessons.length)setLesson(v,true);};
+  $('#itp',el).onchange=function(){var f=C.lessons.filter(function(l){return l.t===+$('#itp',el).value;})[0];setLesson(f.no);};
+  $('#il',el).onchange=function(){setLesson(+$('#il',el).value);};
+  var first=C.lessons.filter(function(l){return l.n<100;})[0]||C.lessons[0];setLesson(first.no);
 };
