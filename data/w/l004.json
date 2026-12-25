@@ -1,0 +1,355 @@
+{
+ "lesson": "l004",
+ "items": [
+  {
+   "id": 1,
+   "en": "street",
+   "fa": "خیابان",
+   "emoji": "🛣️",
+   "pos": "n"
+  },
+  {
+   "id": 2,
+   "en": "road",
+   "fa": "جاده",
+   "emoji": "🛤️",
+   "pos": "n"
+  },
+  {
+   "id": 3,
+   "en": "corner",
+   "fa": "گوشه",
+   "emoji": "📐",
+   "pos": "n"
+  },
+  {
+   "id": 4,
+   "en": "intersection",
+   "fa": "چهارراه",
+   "emoji": "➕",
+   "pos": "n"
+  },
+  {
+   "id": 5,
+   "en": "traffic light",
+   "fa": "چراغ راهنما",
+   "emoji": "🚦",
+   "pos": "n"
+  },
+  {
+   "id": 6,
+   "en": "roundabout",
+   "fa": "میدان (دوربرگردان)",
+   "emoji": "🔄",
+   "pos": "n"
+  },
+  {
+   "id": 7,
+   "en": "bridge",
+   "fa": "پل",
+   "emoji": "🌉",
+   "pos": "n"
+  },
+  {
+   "id": 8,
+   "en": "map",
+   "fa": "نقشه",
+   "emoji": "🗺️",
+   "pos": "n"
+  },
+  {
+   "id": 9,
+   "en": "address",
+   "fa": "آدرس",
+   "emoji": "📍",
+   "pos": "n"
+  },
+  {
+   "id": 10,
+   "en": "direction",
+   "fa": "جهت",
+   "emoji": "🧭",
+   "pos": "n"
+  },
+  {
+   "id": 11,
+   "en": "left",
+   "fa": "چپ",
+   "emoji": "⬅️",
+   "pos": "adj"
+  },
+  {
+   "id": 12,
+   "en": "right",
+   "fa": "راست",
+   "emoji": "➡️",
+   "pos": "adj"
+  },
+  {
+   "id": 13,
+   "en": "straight",
+   "fa": "مستقیم",
+   "emoji": "⬆️",
+   "pos": "adv"
+  },
+  {
+   "id": 14,
+   "en": "north",
+   "fa": "شمال",
+   "emoji": "🔼",
+   "pos": "n"
+  },
+  {
+   "id": 15,
+   "en": "south",
+   "fa": "جنوب",
+   "emoji": "🔽",
+   "pos": "n"
+  },
+  {
+   "id": 16,
+   "en": "east",
+   "fa": "شرق",
+   "emoji": "▶️",
+   "pos": "n"
+  },
+  {
+   "id": 17,
+   "en": "west",
+   "fa": "غرب",
+   "emoji": "◀️",
+   "pos": "n"
+  },
+  {
+   "id": 18,
+   "en": "near",
+   "fa": "نزدیک",
+   "emoji": "📌",
+   "pos": "adj"
+  },
+  {
+   "id": 19,
+   "en": "far",
+   "fa": "دور",
+   "emoji": "🔭",
+   "pos": "adj"
+  },
+  {
+   "id": 20,
+   "en": "next to",
+   "fa": "کنار",
+   "emoji": "↔️",
+   "pos": "prep"
+  },
+  {
+   "id": 21,
+   "en": "opposite",
+   "fa": "روبه‌رو",
+   "emoji": "🔀",
+   "pos": "prep"
+  },
+  {
+   "id": 22,
+   "en": "behind",
+   "fa": "پشت",
+   "emoji": "🔙",
+   "pos": "prep"
+  },
+  {
+   "id": 23,
+   "en": "between",
+   "fa": "بین",
+   "emoji": "⏸️",
+   "pos": "prep"
+  },
+  {
+   "id": 24,
+   "en": "bus",
+   "fa": "اتوبوس",
+   "emoji": "🚌",
+   "pos": "n"
+  },
+  {
+   "id": 25,
+   "en": "bus stop",
+   "fa": "ایستگاه اتوبوس",
+   "emoji": "🚏",
+   "pos": "n"
+  },
+  {
+   "id": 26,
+   "en": "train",
+   "fa": "قطار",
+   "emoji": "🚆",
+   "pos": "n"
+  },
+  {
+   "id": 27,
+   "en": "platform",
+   "fa": "سکو",
+   "emoji": "🚉",
+   "pos": "n"
+  },
+  {
+   "id": 28,
+   "en": "station",
+   "fa": "ایستگاه",
+   "emoji": "🏢",
+   "pos": "n"
+  },
+  {
+   "id": 29,
+   "en": "ticket office",
+   "fa": "باجه بلیت",
+   "emoji": "🎫",
+   "pos": "n"
+  },
+  {
+   "id": 30,
+   "en": "timetable",
+   "fa": "جدول زمانی",
+   "emoji": "🗓️",
+   "pos": "n"
+  },
+  {
+   "id": 31,
+   "en": "bicycle",
+   "fa": "دوچرخه",
+   "emoji": "🚲",
+   "pos": "n"
+  },
+  {
+   "id": 32,
+   "en": "car park",
+   "fa": "پارکینگ",
+   "emoji": "🅿️",
+   "pos": "n"
+  },
+  {
+   "id": 33,
+   "en": "petrol station",
+   "fa": "پمپ بنزین",
+   "emoji": "⛽",
+   "pos": "n"
+  },
+  {
+   "id": 34,
+   "en": "pedestrian",
+   "fa": "عابر پیاده",
+   "emoji": "🚶",
+   "pos": "n"
+  },
+  {
+   "id": 35,
+   "en": "sidewalk",
+   "fa": "پیاده‌رو",
+   "emoji": "🚸",
+   "pos": "n"
+  },
+  {
+   "id": 36,
+   "en": "crossing",
+   "fa": "گذرگاه عابر",
+   "emoji": "🚧",
+   "pos": "n"
+  },
+  {
+   "id": 37,
+   "en": "distance",
+   "fa": "فاصله",
+   "emoji": "📏",
+   "pos": "n"
+  },
+  {
+   "id": 38,
+   "en": "landmark",
+   "fa": "مکان شاخص",
+   "emoji": "🏛️",
+   "pos": "n"
+  },
+  {
+   "id": 39,
+   "en": "traffic jam",
+   "fa": "راه‌بندان",
+   "emoji": "🚗",
+   "pos": "n"
+  },
+  {
+   "id": 40,
+   "en": "toll",
+   "fa": "عوارض",
+   "emoji": "💵",
+   "pos": "n"
+  },
+  {
+   "id": 41,
+   "en": "highway",
+   "fa": "بزرگراه",
+   "emoji": "🛣️",
+   "pos": "n"
+  },
+  {
+   "id": 42,
+   "en": "tunnel",
+   "fa": "تونل",
+   "emoji": "🚇",
+   "pos": "n"
+  },
+  {
+   "id": 43,
+   "en": "turn",
+   "fa": "پیچیدن",
+   "emoji": "↪️",
+   "pos": "v"
+  },
+  {
+   "id": 44,
+   "en": "cross",
+   "fa": "عبور کردن",
+   "emoji": "🚸",
+   "pos": "v"
+  },
+  {
+   "id": 45,
+   "en": "get off",
+   "fa": "پیاده شدن",
+   "emoji": "⬇️",
+   "pos": "v"
+  },
+  {
+   "id": 46,
+   "en": "get on",
+   "fa": "سوار شدن",
+   "emoji": "⬆️",
+   "pos": "v"
+  },
+  {
+   "id": 47,
+   "en": "lost",
+   "fa": "گم‌شده",
+   "emoji": "❓",
+   "pos": "adj"
+  },
+  {
+   "id": 48,
+   "en": "minute",
+   "fa": "دقیقه",
+   "emoji": "⏱️",
+   "pos": "n"
+  },
+  {
+   "id": 49,
+   "en": "stranger",
+   "fa": "غریبه",
+   "emoji": "🧑",
+   "pos": "n"
+  },
+  {
+   "id": 50,
+   "en": "signpost",
+   "fa": "تابلوی راهنما",
+   "emoji": "🪧",
+   "pos": "n"
+  }
+ ]
+}

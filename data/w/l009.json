@@ -1,0 +1,355 @@
+{
+ "lesson": "l009",
+ "items": [
+  {
+   "id": 1,
+   "en": "attraction",
+   "fa": "جاذبه گردشگری",
+   "emoji": "🎡",
+   "pos": "n"
+  },
+  {
+   "id": 2,
+   "en": "sightseeing",
+   "fa": "گشت‌وگذار دیدنی‌ها",
+   "emoji": "🗺️",
+   "pos": "n"
+  },
+  {
+   "id": 3,
+   "en": "tour",
+   "fa": "تور",
+   "emoji": "🚌",
+   "pos": "n"
+  },
+  {
+   "id": 4,
+   "en": "tour guide",
+   "fa": "راهنمای تور",
+   "emoji": "🧑‍🏫",
+   "pos": "n"
+  },
+  {
+   "id": 5,
+   "en": "audio guide",
+   "fa": "راهنمای صوتی",
+   "emoji": "🎧",
+   "pos": "n"
+  },
+  {
+   "id": 6,
+   "en": "brochure",
+   "fa": "بروشور",
+   "emoji": "📰",
+   "pos": "n"
+  },
+  {
+   "id": 7,
+   "en": "museum",
+   "fa": "موزه",
+   "emoji": "🏛️",
+   "pos": "n"
+  },
+  {
+   "id": 8,
+   "en": "gallery",
+   "fa": "گالری",
+   "emoji": "🖼️",
+   "pos": "n"
+  },
+  {
+   "id": 9,
+   "en": "palace",
+   "fa": "کاخ",
+   "emoji": "👑",
+   "pos": "n"
+  },
+  {
+   "id": 10,
+   "en": "castle",
+   "fa": "قلعه",
+   "emoji": "🏰",
+   "pos": "n"
+  },
+  {
+   "id": 11,
+   "en": "temple",
+   "fa": "معبد",
+   "emoji": "⛩️",
+   "pos": "n"
+  },
+  {
+   "id": 12,
+   "en": "mosque",
+   "fa": "مسجد",
+   "emoji": "🕌",
+   "pos": "n"
+  },
+  {
+   "id": 13,
+   "en": "church",
+   "fa": "کلیسا",
+   "emoji": "⛪",
+   "pos": "n"
+  },
+  {
+   "id": 14,
+   "en": "monument",
+   "fa": "بنای یادبود",
+   "emoji": "🗽",
+   "pos": "n"
+  },
+  {
+   "id": 15,
+   "en": "statue",
+   "fa": "مجسمه",
+   "emoji": "🗿",
+   "pos": "n"
+  },
+  {
+   "id": 16,
+   "en": "ruins",
+   "fa": "ویرانه‌های باستانی",
+   "emoji": "🏺",
+   "pos": "n"
+  },
+  {
+   "id": 17,
+   "en": "heritage",
+   "fa": "میراث",
+   "emoji": "📜",
+   "pos": "n"
+  },
+  {
+   "id": 18,
+   "en": "history",
+   "fa": "تاریخ",
+   "emoji": "📚",
+   "pos": "n"
+  },
+  {
+   "id": 19,
+   "en": "architecture",
+   "fa": "معماری",
+   "emoji": "🏗️",
+   "pos": "n"
+  },
+  {
+   "id": 20,
+   "en": "painting",
+   "fa": "نقاشی",
+   "emoji": "🎨",
+   "pos": "n"
+  },
+  {
+   "id": 21,
+   "en": "exhibition",
+   "fa": "نمایشگاه",
+   "emoji": "🖼️",
+   "pos": "n"
+  },
+  {
+   "id": 22,
+   "en": "exhibit",
+   "fa": "اثر نمایشی",
+   "emoji": "🔍",
+   "pos": "n"
+  },
+  {
+   "id": 23,
+   "en": "souvenir",
+   "fa": "سوغات",
+   "emoji": "🎁",
+   "pos": "n"
+  },
+  {
+   "id": 24,
+   "en": "gift shop",
+   "fa": "فروشگاه سوغات",
+   "emoji": "🛍️",
+   "pos": "n"
+  },
+  {
+   "id": 25,
+   "en": "gate",
+   "fa": "درِ ورودی",
+   "emoji": "🚪",
+   "pos": "n"
+  },
+  {
+   "id": 26,
+   "en": "admission fee",
+   "fa": "ورودیه",
+   "emoji": "🎟️",
+   "pos": "n"
+  },
+  {
+   "id": 27,
+   "en": "cloakroom",
+   "fa": "اتاق امانات",
+   "emoji": "🧥",
+   "pos": "n"
+  },
+  {
+   "id": 28,
+   "en": "show",
+   "fa": "نمایش",
+   "emoji": "🎭",
+   "pos": "n"
+  },
+  {
+   "id": 29,
+   "en": "performance",
+   "fa": "اجرا",
+   "emoji": "🎤",
+   "pos": "n"
+  },
+  {
+   "id": 30,
+   "en": "concert",
+   "fa": "کنسرت",
+   "emoji": "🎶",
+   "pos": "n"
+  },
+  {
+   "id": 31,
+   "en": "festival",
+   "fa": "جشنواره",
+   "emoji": "🎉",
+   "pos": "n"
+  },
+  {
+   "id": 32,
+   "en": "theatre",
+   "fa": "تئاتر",
+   "emoji": "🎬",
+   "pos": "n"
+  },
+  {
+   "id": 33,
+   "en": "interval",
+   "fa": "زنگ تفریح (میان‌پرده)",
+   "emoji": "⏸️",
+   "pos": "n"
+  },
+  {
+   "id": 34,
+   "en": "zoo",
+   "fa": "باغ وحش",
+   "emoji": "🦁",
+   "pos": "n"
+  },
+  {
+   "id": 35,
+   "en": "aquarium",
+   "fa": "آکواریوم",
+   "emoji": "🐠",
+   "pos": "n"
+  },
+  {
+   "id": 36,
+   "en": "garden",
+   "fa": "باغ",
+   "emoji": "🌳",
+   "pos": "n"
+  },
+  {
+   "id": 37,
+   "en": "park",
+   "fa": "پارک",
+   "emoji": "🏞️",
+   "pos": "n"
+  },
+  {
+   "id": 38,
+   "en": "lake",
+   "fa": "دریاچه",
+   "emoji": "🛶",
+   "pos": "n"
+  },
+  {
+   "id": 39,
+   "en": "cable car",
+   "fa": "تله‌کابین",
+   "emoji": "🚡",
+   "pos": "n"
+  },
+  {
+   "id": 40,
+   "en": "crowd",
+   "fa": "جمعیت",
+   "emoji": "👥",
+   "pos": "n"
+  },
+  {
+   "id": 41,
+   "en": "century",
+   "fa": "قرن",
+   "emoji": "🕰️",
+   "pos": "n"
+  },
+  {
+   "id": 42,
+   "en": "ancient",
+   "fa": "باستانی",
+   "emoji": "🏺",
+   "pos": "adj"
+  },
+  {
+   "id": 43,
+   "en": "historic",
+   "fa": "تاریخی",
+   "emoji": "🏯",
+   "pos": "adj"
+  },
+  {
+   "id": 44,
+   "en": "famous",
+   "fa": "مشهور",
+   "emoji": "🌟",
+   "pos": "adj"
+  },
+  {
+   "id": 45,
+   "en": "popular",
+   "fa": "محبوب",
+   "emoji": "👍",
+   "pos": "adj"
+  },
+  {
+   "id": 46,
+   "en": "worth",
+   "fa": "ارزش‌داشتن",
+   "emoji": "💎",
+   "pos": "adj"
+  },
+  {
+   "id": 47,
+   "en": "sold out",
+   "fa": "تمام‌شده (فروش رفته)",
+   "emoji": "🚫",
+   "pos": "adj"
+  },
+  {
+   "id": 48,
+   "en": "pickpocket",
+   "fa": "جیب‌بر",
+   "emoji": "🕵️",
+   "pos": "n"
+  },
+  {
+   "id": 49,
+   "en": "valuables",
+   "fa": "اشیای باارزش",
+   "emoji": "💍",
+   "pos": "n"
+  },
+  {
+   "id": 50,
+   "en": "must-see",
+   "fa": "دیدنی‌ترین",
+   "emoji": "✅",
+   "pos": "n"
+  }
+ ]
+}
